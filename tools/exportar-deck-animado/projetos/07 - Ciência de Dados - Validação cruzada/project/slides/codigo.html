@@ -1,0 +1,31 @@
+<section id="codigo" data-transition="fade">
+<div class="cd-split">
+<div class="cd-info"><div class="es-head rise"><p class="eyebrow">FALAR É FÁCIL</p><h2 class="title">Me mostre<br><span class="hl">o código!</span></h2></div>
+<div class="cd-steps rise" style="--i:1"><div class="cd-step"><p class="cd-n">01</p><p class="cd-t">Separe um teste final e não mexa nele</p></div><div class="cd-step"><p class="cd-n">02</p><p class="cd-t">Compare modelos com validação cruzada no treino</p></div><div class="cd-step"><p class="cd-n">03</p><p class="cd-t">Avalie o escolhido uma única vez no teste</p></div></div>
+<div class="lg lg-neu rise" style="--i:2"><p class="lg-k">LEGENDA</p><p class="lg-i"><b>X</b> = variáveis preditoras; <b>y</b> = variável alvo</p><p class="lg-i"><b>neg_</b>: o scikit-learn devolve o MSE com sinal negativo</p></div></div>
+<div class="cd-card rise" style="--i:1">
+<p class="cd-l" style="--i:0"><span class="cd-k">from</span> sklearn.model_selection <span class="cd-k">import</span> train_test_split</p>
+<p class="cd-l" style="--i:1"><span class="cd-k">from</span> sklearn.model_selection <span class="cd-k">import</span> KFold, cross_val_score</p>
+<p class="cd-l" style="--i:2"><span class="cd-k">from</span> sklearn.neighbors <span class="cd-k">import</span> KNeighborsRegressor</p>
+<p class="cd-l" style="--i:3"><span class="cd-k">from</span> sklearn.metrics <span class="cd-k">import</span> mean_squared_error</p>
+<p class="cd-l" style="--i:4">&nbsp;</p>
+<p class="cd-l" style="--i:5"><span class="cd-c"># 1. separa um teste final e não mexe nele</span></p>
+<p class="cd-l" style="--i:6">X_tr, X_te, y_tr, y_te = train_test_split(</p>
+<p class="cd-l" style="--i:7">&nbsp;&nbsp;&nbsp;&nbsp;X, y, test_size=0.2, random_state=42)</p>
+<p class="cd-l" style="--i:8">&nbsp;</p>
+<p class="cd-l" style="--i:9"><span class="cd-c"># 2. compara modelos com k-fold só no treino</span></p>
+<p class="cd-l" style="--i:10">kf = KFold(n_splits=5, shuffle=True, random_state=42)</p>
+<p class="cd-l" style="--i:11"><span class="cd-k">for</span> k <span class="cd-k">in</span> [1, 5, 25]:</p>
+<p class="cd-l" style="--i:12">&nbsp;&nbsp;&nbsp;&nbsp;knn = KNeighborsRegressor(n_neighbors=k)</p>
+<p class="cd-l" style="--i:13">&nbsp;&nbsp;&nbsp;&nbsp;mse = -cross_val_score(knn, X_tr, y_tr, cv=kf,</p>
+<p class="cd-l" style="--i:14">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;scoring=<span class="cd-s">"neg_mean_squared_error"</span>)</p>
+<p class="cd-l" style="--i:15">&nbsp;&nbsp;&nbsp;&nbsp;print(k, mse.mean())</p>
+<p class="cd-l" style="--i:16">&nbsp;</p>
+<p class="cd-l" style="--i:17"><span class="cd-c"># 3. avalia o escolhido uma única vez no teste</span></p>
+<p class="cd-l" style="--i:18">knn = KNeighborsRegressor(n_neighbors=5).fit(X_tr, y_tr)</p>
+<p class="cd-l" style="--i:19">print(mean_squared_error(y_te, knn.predict(X_te)))<span class="cd-cur"></span></p>
+</div>
+</div>
+<div class="foot"><p class="ft">Ciência de dados · Aprendizado de Máquina</p><p class="pg"></p></div>
+<aside>Exemplo prático com o scikit-learn, em três passos. Primeiro, train_test_split separa 20% dos dados como teste final, que não é usado para escolher nada. Segundo, KFold com 5 grupos embaralhados e cross_val_score comparam três KNN de regressão (k = 1, 5 e 25) só nos dados de treino; o scoring "neg_mean_squared_error" devolve o MSE com sinal negativo, porque o scikit-learn sempre maximiza a pontuação, por isso o sinal de menos na frente. Terceiro, o modelo escolhido é treinado com todo o treino e avaliado uma única vez no teste. Para classificação, troque o regressor por um classificador e use as métricas da aula: accuracy_score, recall_score, precision_score, f1_score e confusion_matrix, ou classification_report, que mostra todas de uma vez. Em dados com ordem no tempo, troque o KFold por TimeSeriesSplit.</aside>
+</section>

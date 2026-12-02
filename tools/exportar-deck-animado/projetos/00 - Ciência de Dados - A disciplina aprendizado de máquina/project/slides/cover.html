@@ -1,0 +1,43 @@
+<section id="cover" class="cover" data-transition="fade">
+<x-embed style="position:absolute;left:1000px;top:60px;width:880px;height:960px"><style>html,body{margin:0;width:100%;height:100%;overflow:hidden;background:transparent}canvas{display:block;width:100%;height:100%}</style><canvas id="c"></canvas><script>var c=document.getElementById('c'),g=c.getContext('2d'),W=0,H=0,D=1;
+function rs(){D=Math.min(window.devicePixelRatio||1,2);W=c.clientWidth;H=c.clientHeight;c.width=Math.round(W*D);c.height=Math.round(H*D);g.setTransform(D,0,0,D,0,0);}
+window.addEventListener('resize',rs);rs();
+var cam={fov:40,dist:7,yaw:0,pitch:0.3,cx:0.5,cy:0.5};
+function P(x,y,z){var cy=Math.cos(cam.yaw),sy=Math.sin(cam.yaw),X=x*cy+z*sy,Z=-x*sy+z*cy;var cp=Math.cos(cam.pitch),sp=Math.sin(cam.pitch),Y=y*cp-Z*sp;Z=y*sp+Z*cp;var d=cam.dist-Z;if(0.2>d)return null;var f=(H*0.5)/Math.tan(cam.fov*Math.PI/360)/d;return [W*cam.cx+X*f,H*cam.cy-Y*f,d,f];}
+function camPos(){var cy=Math.cos(cam.yaw),sy=Math.sin(cam.yaw),cp=Math.cos(cam.pitch),sp=Math.sin(cam.pitch);return [-cam.dist*cp*sy,cam.dist*sp,cam.dist*cp*cy];}
+function rnd(s){return function(){s=s+0x6D2B79F5|0;var t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+function gauss(R){var u=R()||1e-6,v=R();return Math.sqrt(-2*Math.log(u))*Math.cos(6.2832*v);}
+function fog(d,a,b){var k=(d-a)/(b-a);k=Math.max(0,Math.min(1,k));return 1-0.78*k;}
+function rgba(cl,a){return 'rgba('+cl[0]+','+cl[1]+','+cl[2]+','+a.toFixed(3)+')';}
+function mix(a,b,k){return [Math.round(a[0]+(b[0]-a[0])*k),Math.round(a[1]+(b[1]-a[1])*k),Math.round(a[2]+(b[2]-a[2])*k)];}
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches,t0=performance.now();
+function frame(now){var t=(now-t0)/1000;g.clearRect(0,0,W,H);draw(t);requestAnimationFrame(frame);}
+function start(still){if(reduce){g.clearRect(0,0,W,H);draw(still);}else requestAnimationFrame(frame);}
+/* Esfera de dados: pontos de Fibonacci + rede de destaques + órbitas */
+var WHITE=[255,255,255],CYAN=[11,244,227];
+var R=rnd(11),N=1200,pts=[],hub=[],i,j;
+for(i=0;N>i;i++){var y=1-2*(i+0.5)/N,r=Math.sqrt(1-y*y),a=i*2.399963;var p=[Math.cos(a)*r*2.1,y*2.1,Math.sin(a)*r*2.1,R()>0.93?1:0];pts.push(p);if(p[3])hub.push(p);}
+var links=[];
+for(i=0;hub.length>i;i++){var best=[1e9,1e9],bi=[-1,-1];for(j=0;hub.length>j;j++){if(i===j)continue;var dx=hub[i][0]-hub[j][0],dy=hub[i][1]-hub[j][1],dz=hub[i][2]-hub[j][2],dd=dx*dx+dy*dy+dz*dz;if(best[0]>dd){best[1]=best[0];bi[1]=bi[0];best[0]=dd;bi[0]=j;}else if(best[1]>dd){best[1]=dd;bi[1]=j;}}links.push([i,bi[0]]);if(bi[1]>=0)links.push([i,bi[1]]);}
+cam.fov=36;cam.dist=8;cam.pitch=0.28;
+function orbit(a,rad,tx,tz){var x=Math.cos(a)*rad,z=Math.sin(a)*rad,y=0;var c1=Math.cos(tx),s1=Math.sin(tx),y2=y*c1-z*s1,z2=y*s1+z*c1;var c2=Math.cos(tz),s2=Math.sin(tz);return [x*c2-y2*s2,x*s2+y2*c2,z2];}
+function draw(t){
+cam.yaw=t*0.11;var L=[],k,q,sw=1+0.03*Math.sin(t*0.8);
+for(i=0;N>i;i++){var p=pts[i];q=P(p[0]*sw,p[1]*sw,p[2]*sw);if(q)L.push([q[0],q[1],q[2],q[3],p[3]]);}
+for(k=0;2>k;k++){var rad=k?3.3:2.8,sp=k?-0.22:0.3;for(i=0;96>i;i++){var o=orbit(i/96*6.2832+t*sp,rad,k?1.1:0.45,k?-0.35:0.5);q=P(o[0],o[1],o[2]);if(q)L.push([q[0],q[1],q[2],q[3],2]);}}
+var a0=cam.dist-3.5,b0=cam.dist+3.5;
+g.lineWidth=1.2;
+for(i=0;links.length>i;i++){var A=hub[links[i][0]],B=hub[links[i][1]];var qa=P(A[0]*sw,A[1]*sw,A[2]*sw),qb=P(B[0]*sw,B[1]*sw,B[2]*sw);if(!qa||!qb)continue;g.strokeStyle=rgba(CYAN,0.5*fog((qa[2]+qb[2])/2,a0,b0));g.beginPath();g.moveTo(qa[0],qa[1]);g.lineTo(qb[0],qb[1]);g.stroke();}
+L.sort(function(u,v){return v[2]-u[2];});
+for(i=0;L.length>i;i++){var e=L[i],al=fog(e[2],a0,b0),rr;
+if(e[4]===1){rr=0.045*e[3];g.fillStyle=rgba(CYAN,al);}else if(e[4]===2){rr=0.02*e[3];g.fillStyle=rgba(CYAN,al*0.8);}else{rr=0.02*e[3];g.fillStyle=rgba(WHITE,al*0.9);}
+g.beginPath();g.arc(e[0],e[1],rr,0,6.2832);g.fill();}
+}
+start(3);
+</script></x-embed>
+<p class="eyebrow rise">CIÊNCIA DE DADOS - APRENDIZADO DE MÁQUINA</p>
+<h1 class="display rise" style="--i:1;font-size:60px" data-fit="grow">ESPECIALIZAÇÃO EM SEGURANÇA CIBERNETICA COM FOCO EM DEVOPS</h1>
+<p class="pill pill-cyan rise" style="--i:2">Aula 00</p>
+<div class="foot foot-dark"><p class="ft">Ciência de dados · Aprendizado de Máquina</p><p class="pg"></p></div>
+<aside>Abertura da aula 00. A esfera de pontos representa um conjunto de dados: cada ponto é uma observação, e os pontos em ciano, ligados entre si, são os padrões que vamos aprender a encontrar ao longo do bootcamp.</aside>
+</section>

@@ -1,0 +1,22 @@
+# Modelos gerados pelos notebooks
+*.joblib
+
+# Instruções e configurações locais do Claude Code
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Cache e logs do Mira
+.mira/.update-check.json
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Sistema operacional
+Thumbs.db
+desktop.ini
+.DS_Store

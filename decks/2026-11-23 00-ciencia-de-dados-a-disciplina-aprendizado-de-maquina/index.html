@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>00 - Ciência de Dados: A disciplina aprendizado de máquina</title>
+    <script src="assets/vendor/tailwind.js"></script>
+    <link href="assets/vendor/aos.css" rel="stylesheet">
+    <script src="assets/vendor/aos.js"></script>
+    <script src="assets/vendor/lucide.js"></script>
+    <script src="assets/vendor/d3.v7.min.js"></script>
+    <link href="assets/vendor/montserrat.css" rel="stylesheet">
+    <style>
+        /* @MIRA:THEME:START */
+/* MIRA THEME: agendare (gerado por /mira-image-template a partir do design system Agendare)
+   Design system reconhecido: fundo branco dominante, Palatinate blue #2942F2 como primária,
+   Fluorescent cyan #0BF4E3 como acento pontual, Rich black #121728 no texto, cards em tint #F1F3FF. */
+:root {
+    --mira-primary: #2942F2;
+    --mira-crop: #0BF4E3;
+    --mira-bg: #FFFFFF;
+    --mira-text: #121728;
+    --mira-text-soft: rgba(18, 23, 40, 0.70);
+    --mira-text-softer: rgba(18, 23, 40, 0.50);
+    --mira-card-bg: #F1F3FF;
+    --mira-card-border: rgba(18, 23, 40, 0.10);
+    --mira-glow-soft: rgba(41, 66, 242, 0.15);
+    --mira-glow-strong: rgba(41, 66, 242, 0.25);
+    --mira-icon-bg: rgba(41, 66, 242, 0.15);
+    --mira-icon-border: rgba(41, 66, 242, 0.30);
+    --mira-pill-bg: rgba(18, 23, 40, 0.04);
+    --mira-pill-border: rgba(18, 23, 40, 0.08);
+    --mira-stage-glow: rgba(41, 66, 242, 0.06);
+    --mira-accent-2: #0BF4E3;
+}
+
+
+/* ============================================================
+   MIRA — base.css
+   Estrutura compartilhada por todos os temas.
+   Os temas definem apenas as CSS variables (--mira-*).
+   ============================================================ */
+
+body {
+    background: var(--mira-bg);
+    min-height: 100vh;
+    color: var(--mira-text);
+    font-family: 'Inter', sans-serif;
+}
+
+.primary-color { color: var(--mira-primary); }
+.primary-bg { background: var(--mira-primary); }
+
+.glass-card {
+    background: var(--mira-card-bg);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--mira-card-border);
+    box-shadow: 0 10px 30px var(--mira-glow-soft);
+    transition: all 0.3s ease;
+    border-radius: 0.75rem;
+}
+
+.glass-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px var(--mira-glow-strong);
+}
+
+.icon-hero {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    background: var(--mira-icon-bg);
+    border: 1px solid var(--mira-icon-border);
+}
+
+.attribute-pill {
+    background: var(--mira-pill-bg);
+    border: 1px solid var(--mira-pill-border);
+    transition: all 0.25s ease;
+    border-radius: 9999px;
+}
+
+.attribute-pill:hover {
+    background: var(--mira-icon-bg);
+    border-color: var(--mira-icon-border);
+    transform: translateY(-3px);
+}
+
+/* Palco de animação D3 — tamanho padrão do canvas */
+.anim-stage {
+    width: 100%;
+    height: clamp(400px, 60vh, 620px);
+    background: radial-gradient(circle at 50% 50%, var(--mira-stage-glow), transparent 70%);
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+}
+
+.anim-stage svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.replay-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 10;
+    background: var(--mira-pill-bg);
+    border: 1px solid var(--mira-pill-border);
+    color: var(--mira-text-soft);
+    border-radius: 9999px;
+    padding: 6px 14px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.replay-btn:hover {
+    background: var(--mira-icon-bg);
+    color: var(--mira-primary);
+}
+
+.text-soft { color: var(--mira-text-soft); }
+.text-softer { color: var(--mira-text-softer); }
+
+@keyframes mira-pulse {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.08); opacity: 0.85; }
+}
+
+@keyframes mira-float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+@keyframes mira-gradient-shift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Override do design system Agendare: fonte Montserrat e cantos 16px nos cards */
+body { font-family: 'Montserrat', sans-serif; }
+.glass-card { border-radius: 16px; }
+        /* @MIRA:THEME:END */
+
+        /* Diretriz de titulo da capa (CLAUDE.md): quebra equilibrada so no primeiro slide */
+        body > section:first-of-type h1,
+        body > section:first-of-type h2 { text-wrap: balance; }
+
+        /* === CONTROLES DE SLIDE (passagem card-a-card) === */
+        html { scroll-behavior: smooth; }
+        /* Scroll discreto (padrao Mira): a navegacao e por teclado/botao e o
+           progresso ja aparece na barra do topo; a scrollbar fica quase invisivel. */
+        html { scrollbar-width: thin; scrollbar-color: #2e2e2e #0d0d0d; }
+        ::-webkit-scrollbar { width: 6px; height: 6px; background: #0d0d0d; }
+        ::-webkit-scrollbar-track { background: #0d0d0d; }
+        ::-webkit-scrollbar-thumb { background: #2e2e2e; border-radius: 999px; }
+        ::-webkit-scrollbar-thumb:hover { background: #4a4a4a; }
+        ::-webkit-scrollbar-button { display: none; width: 0; height: 0; }
+
+        #mira-progress {
+            position: fixed; top: 0; left: 0; height: 3px; width: 0%;
+            background: linear-gradient(90deg, var(--mira-primary), var(--mira-accent-2), var(--mira-primary));
+            background-size: 200% 100%;
+            animation: mira-shimmer 2s linear infinite;
+            z-index: 9999; transition: width 0.1s linear;
+            box-shadow: 0 0 10px var(--mira-glow-strong);
+        }
+
+        @keyframes mira-shimmer {
+            0% { background-position: -200% center; }
+            100% { background-position: 200% center; }
+        }
+
+        #mira-next {
+            position: fixed; bottom: 32px; right: 32px;
+            width: 48px; height: 48px; border-radius: 50%;
+            background: var(--mira-primary); color: var(--mira-bg);
+            display: flex; align-items: center; justify-content: center;
+            cursor: pointer; border: none;
+            opacity: 0; transform: translateY(20px);
+            transition: all 0.3s ease; z-index: 9998;
+            box-shadow: 0 4px 20px var(--mira-glow-strong);
+        }
+        #mira-next.visible { opacity: 1; transform: translateY(0); }
+        #mira-next:hover { transform: translateY(-3px) scale(1.1); }
+    
+/* @MIRA:RESPONSIVE:START */
+/* ============================================================
+   MIRA — responsive.css  (camada de reflow mobile-first)
+   Objetivo: TODO slide 16:9 do Mira vira legível no celular em
+   retrato SEM arquivo mobile separado. O mesmo deck se reorganiza:
+   fontes encolhem, grids empilham, padding reduz, palcos escalam.
+
+   Estratégia: os decks nascem "desktop-first" (classes Tailwind com
+   tamanhos fixos: text-6xl, p-10, ...). Esta camada sobrescreve essas
+   classes abaixo de 640px. Usa !important de propósito — precisa
+   vencer o Tailwind CDN (injetado em runtime) em decks legados sem
+   reescrever o HTML. Os clamps têm teto ~= valor desktop, então em
+   telas largas nada muda; só encolhem no estreito.
+   ============================================================ */
+
+/* Guarda universal contra overflow horizontal (o "print cortado" no zap). */
+html, body { max-width: 100%; overflow-x: hidden; }
+img, svg, video, canvas, iframe, table, pre { max-width: 100%; }
+
+@media (max-width: 640px) {
+
+  /* --- Tipografia fluida: encolhe títulos gigantes no celular --- */
+  .text-9xl { font-size: clamp(3rem, 12vw, 5rem)      !important; line-height: 1.05 !important; }
+  .text-8xl { font-size: clamp(2.75rem, 11vw, 4.5rem) !important; line-height: 1.06 !important; }
+  .text-7xl { font-size: clamp(2.25rem, 10vw, 3.75rem)!important; line-height: 1.08 !important; }
+  .text-6xl { font-size: clamp(2rem, 9vw, 3rem)       !important; line-height: 1.1  !important; }
+  .text-5xl { font-size: clamp(1.75rem, 8vw, 2.5rem)  !important; line-height: 1.12 !important; }
+  .text-4xl { font-size: clamp(1.5rem, 7vw, 2rem)     !important; line-height: 1.15 !important; }
+  .text-3xl { font-size: clamp(1.35rem, 6vw, 1.75rem) !important; line-height: 1.2  !important; }
+  .text-2xl { font-size: clamp(1.2rem, 5vw, 1.5rem)   !important; line-height: 1.25 !important; }
+  .text-xl  { font-size: clamp(1.05rem, 4.5vw, 1.25rem)!important; line-height: 1.3 !important; }
+
+  /* Títulos: quebram entre palavras; só partem uma palavra se ela sozinha
+     estourar a largura. Sem hyphens:auto — em PT ele hifena no meio
+     ("pode-rosas") e fica feio em título de display. */
+  h1, h2, h3 { overflow-wrap: break-word; }
+
+  /* --- Espaçamento: paddings de desktop sufocam o celular --- */
+  .p-12 { padding: 1.25rem !important; }
+  .p-10 { padding: 1.15rem !important; }
+  .p-8  { padding: 1.05rem !important; }
+  .px-12, .px-10 { padding-left: 1.15rem !important; padding-right: 1.15rem !important; }
+  .px-8 { padding-left: 1rem !important; padding-right: 1rem !important; }
+  .py-16 { padding-top: 2.5rem !important; padding-bottom: 2.5rem !important; }
+  .gap-8 { gap: 1rem !important; }
+  .gap-10, .gap-12 { gap: 1.25rem !important; }
+
+  /* --- Layout: seção de slide sempre alcançável pelo topo ---
+     min-h-screen + justify-center clipa o topo quando o conteúdo é
+     maior que a tela. No celular, ancora no topo e deixa rolar. */
+  .min-h-screen {
+    min-height: 100dvh !important;
+    height: auto !important;
+    padding-top: 2rem !important;
+    padding-bottom: 2rem !important;
+  }
+  .min-h-screen.justify-center,
+  .min-h-screen.items-center { justify-content: flex-start !important; }
+
+  /* --- Grids/flex de 2+ colunas empilham (redundante ao md: do
+         Tailwind, mas cobre grids sem breakpoint declarado). --- */
+  .grid-cols-2, .grid-cols-3, .grid-cols-4 { grid-template-columns: 1fr !important; }
+
+  /* --- Palco de animação (D3/SVG/canvas): nunca estoura a largura,
+         mantém proporção e encolhe a altura. --- */
+  .anim-stage {
+    max-width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 16 / 9;
+    min-height: 0 !important;
+  }
+
+  /* --- Tabelas: fonte menor + rolagem horizontal se precisar. --- */
+  table { font-size: 0.82rem !important; }
+  .overflow-x-auto { -webkit-overflow-scrolling: touch; }
+
+  /* --- Controles flutuantes respeitam a safe-area do iPhone. --- */
+  #mira-next, #next-card {
+    bottom: max(1rem, env(safe-area-inset-bottom)) !important;
+    right: max(1rem, env(safe-area-inset-right)) !important;
+    width: 44px !important; height: 44px !important;
+  }
+}
+/* @MIRA:RESPONSIVE:END */
+</style>
+    <style>
+        /* ===== Camada do /mira-builder adaptada ao design system Agendare ===== */
+        .ink { color: var(--mira-text); }
+        .muted { color: var(--mira-text-soft); }
+        .icon-container { width: 48px; height: 48px; border-radius: 14px; display: flex; align-items: center; justify-content: center; background: var(--mira-icon-bg); flex: 0 0 auto; }
+        .rule { width: 40px; height: 4px; border-radius: 2px; background: var(--mira-primary); }
+        .hl { color: var(--mira-primary); }
+        .cyan-chip { background: var(--mira-accent-2); color: var(--mira-text); }
+        .soft-box { background: #FFFFFF; border: 1px solid var(--mira-card-border); }
+        .glass-card:hover { transform: translateY(-6px); }
+        @keyframes scroll-bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(10px); } }
+        @keyframes shimmer { 0% { background-position: -200% center; } 100% { background-position: 200% center; } }
+        #reading-progress { position: fixed; top: 0; left: 0; height: 4px; background: linear-gradient(90deg, var(--mira-primary), var(--mira-accent-2), var(--mira-primary)); background-size: 200% 100%; animation: shimmer 2s linear infinite; z-index: 9999; transition: width 0.1s linear; }
+        #next-card { position: fixed; bottom: 32px; right: 32px; width: 52px; height: 52px; border-radius: 50%; background: var(--mira-primary); color: #FFFFFF; display: flex; align-items: center; justify-content: center; cursor: pointer; opacity: 0; transform: translateY(20px); transition: all 0.3s ease; z-index: 9998; box-shadow: 0 6px 20px var(--mira-glow-strong); border: none; }
+        #next-card.visible { opacity: 1; transform: translateY(0); }
+        #next-card:hover { transform: translateY(-3px) scale(1.08); }
+        .partner-strip img { height: 34px; width: auto; object-fit: contain; }
+        .tool-logo { height: 56px; width: 100%; object-fit: contain; }
+        .code-box { background: #121728; color: #E9ECFF; }
+        .code-box .k { color: var(--mira-accent-2); }
+        .code-box .c { color: #9AA3C7; }
+    </style>
+</head>
+
+<body>
+
+    <div id="reading-progress" style="width: 0%;"></div>
+    <button id="next-card" aria-label="Próximo card"><i data-lucide="chevron-down" class="w-6 h-6" id="next-card-icon"></i></button>
+
+    <!-- ===== HEADER (sem vídeo: fundo branco do design system) ===== -->
+    <header class="min-h-screen flex items-center justify-center relative overflow-hidden" style="background: radial-gradient(circle at 20% 80%, var(--mira-glow-soft) 0%, transparent 50%), radial-gradient(circle at 80% 20%, rgba(11, 244, 227, 0.18) 0%, transparent 50%), var(--mira-bg);">
+        <div class="text-center relative z-10 px-6" data-aos="fade-down">
+            <span class="inline-block text-white text-sm font-bold px-6 py-2 rounded-full mb-8 tracking-widest uppercase" style="background: var(--mira-primary);">Aula 00 · Ciência de dados</span>
+            <h1 class="text-4xl md:text-7xl font-bold mb-6 ink" style="text-wrap: balance;">A disciplina <span class="hl">aprendizado de máquina</span></h1>
+            <p class="text-xl muted max-w-3xl mx-auto mb-10">Especialização em Segurança Cibernética com foco em DevOps: o mapa da disciplina antes da primeira linha de código.</p>
+            <div data-aos="fade-up" data-aos-delay="400" class="mt-6">
+                <span class="inline-block cyan-chip text-sm font-bold px-5 py-2 rounded-full">Ciência de dados · Aprendizado de Máquina</span>
+            </div>
+        </div>
+        <button class="absolute bottom-8 right-8 flex flex-col items-center gap-2 cursor-pointer bg-transparent border-none group" id="header-next-btn" aria-label="Ir para o primeiro card" style="animation: scroll-bounce 2s ease-in-out infinite;">
+            <span class="text-[10px] uppercase tracking-[4px] font-medium muted">Iniciar</span>
+            <div class="w-10 h-10 rounded-full flex items-center justify-center" style="background: var(--mira-icon-bg);"><i data-lucide="chevron-down" class="w-5 h-5 hl"></i></div>
+        </button>
+    </header>
+
+    <main class="container mx-auto px-4 py-20 flex flex-col items-center gap-[60vh]">
+
+        <!-- 1 · card_grid · Cinco unidades até o seu primeiro modelo -->
+        <div class="glass-card rounded-xl p-8 w-full max-w-5xl" data-aos="fade-up" data-aos-delay="100">
+            <div class="flex items-center mb-2">
+                <div class="icon-container"><i data-lucide="map" class="hl"></i></div>
+                <div class="rule ml-4 mr-4"></div>
+                <h3 class="text-3xl md:text-4xl font-bold ink">Cinco unidades até o seu primeiro modelo</h3>
+            </div>
+            <p class="muted text-lg mb-8 md:ml-[104px]">Aula 00: o mapa da disciplina antes da primeira linha de código</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="rounded-lg p-6 soft-box" data-aos="zoom-in"><div class="text-5xl font-black hl mb-3 counter" data-target="5" data-suffix="">0</div><p class="ink text-lg"><strong>Unidades:</strong> do problema aos algoritmos.</p></div>
+                <div class="rounded-lg p-6 soft-box" data-aos="zoom-in" data-aos-delay="100"><div class="text-5xl font-black hl mb-3 counter" data-target="4" data-suffix="">0</div><p class="ink text-lg"><strong>Entregas:</strong> o projeto cresce por etapas.</p></div>
+                <div class="rounded-lg p-6 soft-box" data-aos="zoom-in" data-aos-delay="200"><div class="text-5xl font-black hl mb-3 counter" data-target="9" data-suffix="h">0</div><p class="ink text-lg"><strong>Por semana:</strong> aula, estudo e equipe.</p></div>
+                <div class="rounded-lg p-6 soft-box" data-aos="zoom-in" data-aos-delay="300"><div class="text-5xl font-black hl mb-3 counter" data-target="6" data-suffix="">0</div><p class="ink text-lg"><strong>Etapas do CRISP-DM:</strong> e você domina 4 delas.</p></div>
+            </div>
+        </div>
+
+        <!-- 2 · card_imagem · Quem vai guiar essa jornada -->
+        <div class="glass-card rounded-xl p-8 w-full max-w-5xl" data-aos="zoom-in" data-aos-delay="200">
+            <div class="flex flex-col md:flex-row gap-8 items-center">
+                <div class="w-full md:w-1/3">
+                    <div class="rounded-2xl overflow-hidden border-4" style="border-color: var(--mira-icon-border);">
+                        <img src="assets/professor.jpg" alt="Foto do professor" class="w-full h-auto object-cover" style="aspect-ratio: 3 / 4;">
+                    </div>
+                </div>
+                <div class="w-full md:w-2/3">
+                    <div class="flex items-center gap-2 mb-2"><i data-lucide="user-round" class="w-5 h-5 hl"></i><span class="text-xs font-bold uppercase tracking-wider muted">Sobre o professor</span></div>
+                    <h3 class="text-3xl md:text-4xl font-bold ink mb-2">Quem vai guiar essa <span class="hl">jornada</span></h3>
+                    <p class="muted text-lg mb-5">Mais de 20 anos transformando dados em decisão</p>
+                    <ul class="space-y-2 text-lg ink">
+                        <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 hl shrink-0 mt-1"></i> Mestre em ciência da computação.</li>
+                        <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 hl shrink-0 mt-1"></i> Engenheiro de IA e cientista de dados.</li>
+                        <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 hl shrink-0 mt-1"></i> Desenvolvedor de soluções transformadoras.</li>
+                        <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 hl shrink-0 mt-1"></i> <span><strong class="hl">+</strong> milhões de vidas transformadas, <strong class="hl">−</strong> burocracia, <strong class="hl">+</strong> rendimento.</span></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="text-xs font-bold uppercase tracking-wider muted mt-8 mb-3">Marcas e instituições com quem já trabalhei</p>
+            <div class="partner-strip soft-box rounded-xl px-6 py-4 flex flex-wrap items-center justify-center gap-x-8 gap-y-4">
+                <img src="assets/parceiros/fnde.png" alt="FNDE, MEC e Governo Federal">
+                <img src="assets/parceiros/dell.png" alt="Dell">
+                <img src="assets/parceiros/escola-saude-publica-ce.png" alt="Escola de Saúde Pública do Ceará">
+                <img src="assets/parceiros/atlantico.png" alt="Atlântico">
+                <img src="assets/parceiros/lapisco.png" alt="LAPISCO">
+                <img src="assets/parceiros/centec.png" alt="Centec">
+                <img src="assets/parceiros/mdias-branco.png" alt="M. Dias Branco">
+            </div>
+        </div>
+
+        <!-- 3 · card_destaques · O que você leva e o que fica de fora -->
+        <div class="w-full max-w-5xl" data-aos="fade-up" data-aos-delay="300">
+            <div class="text-center mb-8">
+                <h3 class="text-3xl md:text-4xl font-bold ink">O que você leva e o que <span class="hl">fica de fora</span></h3>
+                <p class="muted text-lg mt-2">Expectativa alinhada hoje evita frustração na Unidade 4</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="glass-card rounded-2xl p-8 border-t-4" style="border-top-color: var(--mira-primary);">
+                    <div class="flex items-center gap-3 mb-5"><i data-lucide="scale" class="w-8 h-8 hl"></i><h4 class="text-2xl font-bold ink">Você leva</h4></div>
+                    <ul class="text-lg ink space-y-3">
+                        <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 hl shrink-0 mt-1"></i> Operar um projeto do problema à modelagem.</li>
+                        <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 hl shrink-0 mt-1"></i> Ler, explorar e preparar dados.</li>
+                        <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 hl shrink-0 mt-1"></i> Treinar e comparar modelos.</li>
+                    </ul>
+                </div>
+                <div class="glass-card rounded-2xl p-8 border-t-4" style="border-top-color: var(--mira-text-softer); background: #FFFFFF;">
+                    <div class="flex items-center gap-3 mb-5"><i data-lucide="circle-off" class="w-8 h-8 muted"></i><h4 class="text-2xl font-bold ink">Fica de fora</h4></div>
+                    <ul class="text-lg muted space-y-3">
+                        <li class="flex gap-3"><i data-lucide="minus" class="w-5 h-5 shrink-0 mt-1"></i> Python no detalhe.</li>
+                        <li class="flex gap-3"><i data-lucide="minus" class="w-5 h-5 shrink-0 mt-1"></i> Estatística e probabilidade a fundo.</li>
+                        <li class="flex gap-3"><i data-lucide="minus" class="w-5 h-5 shrink-0 mt-1"></i> Business Intelligence.</li>
+                        <li class="flex gap-3"><i data-lucide="minus" class="w-5 h-5 shrink-0 mt-1"></i> Todos os modelos de aprendizado de máquina.</li>
+                        <li class="flex gap-3"><i data-lucide="minus" class="w-5 h-5 shrink-0 mt-1"></i> Aplicações em deploy.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4 · card_progresso · Nove horas por semana -->
+        <div class="glass-card rounded-xl p-8 w-full max-w-5xl" data-aos="fade-up" data-aos-delay="400">
+            <div class="flex items-center mb-2">
+                <div class="icon-container"><i data-lucide="clock-4" class="hl"></i></div>
+                <div class="rule ml-4 mr-4"></div>
+                <h3 class="text-3xl md:text-4xl font-bold ink">Nove horas por semana, e onde elas vão</h3>
+            </div>
+            <p class="muted text-lg mb-6 md:ml-[104px]">Quase metade acontece fora da sala de aula</p>
+            <div class="space-y-6">
+                <div><div class="flex justify-between mb-2"><span class="font-semibold ink text-lg">Aulas presenciais · 4h</span><span class="hl font-bold">44%</span></div><div class="w-full h-3 rounded-full" style="background: var(--mira-icon-bg);"><div class="h-full rounded-full primary-bg progress-bar-fill" style="width: 0%; transition: width 2s ease-out;" data-width="44"></div></div></div>
+                <div><div class="flex justify-between mb-2"><span class="font-semibold ink text-lg">Preparação para aula · 2h</span><span class="hl font-bold">22%</span></div><div class="w-full h-3 rounded-full" style="background: var(--mira-icon-bg);"><div class="h-full rounded-full primary-bg progress-bar-fill" style="width: 0%; transition: width 2s ease-out;" data-width="22"></div></div></div>
+                <div><div class="flex justify-between mb-2"><span class="font-semibold ink text-lg">Reuniões de equipe · 1h</span><span class="hl font-bold">11%</span></div><div class="w-full h-3 rounded-full" style="background: var(--mira-icon-bg);"><div class="h-full rounded-full primary-bg progress-bar-fill" style="width: 0%; transition: width 2s ease-out;" data-width="11"></div></div></div>
+                <div><div class="flex justify-between mb-2"><span class="font-semibold ink text-lg">Atividades · 1h</span><span class="hl font-bold">11%</span></div><div class="w-full h-3 rounded-full" style="background: var(--mira-icon-bg);"><div class="h-full rounded-full primary-bg progress-bar-fill" style="width: 0%; transition: width 2s ease-out;" data-width="11"></div></div></div>
+                <div><div class="flex justify-between mb-2"><span class="font-semibold ink text-lg">Tirar dúvidas · 1h</span><span class="hl font-bold">11%</span></div><div class="w-full h-3 rounded-full" style="background: var(--mira-icon-bg);"><div class="h-full rounded-full primary-bg progress-bar-fill" style="width: 0%; transition: width 2s ease-out;" data-width="11"></div></div></div>
+            </div>
+        </div>
+
+        <!-- 5 · card_citacao · Do problema ao modelo -->
+        <div class="glass-card rounded-xl p-10 w-full max-w-5xl text-center relative" data-aos="fade-right" data-aos-delay="500">
+            <div class="absolute top-4 left-6 text-7xl font-serif hl opacity-20">“</div>
+            <div class="flex items-center justify-center gap-2 mb-4"><i data-lucide="target" class="w-5 h-5 hl"></i><span class="text-xs font-bold uppercase tracking-wider muted">Objetivo da disciplina</span></div>
+            <h3 class="text-3xl md:text-4xl font-bold ink mb-6">Do problema ao modelo, <span class="hl">sem pular camadas</span></h3>
+            <blockquote class="relative z-10">
+                <p class="text-2xl italic ink leading-relaxed mb-6">Aprender a compreender e operar em (quase) todas as camadas do desenvolvimento de um projeto que envolve ciência de dados, desde o entendimento do problema até a modelagem.</p>
+                <cite class="not-italic">
+                    <div class="w-12 h-1 primary-bg mx-auto mb-4"></div>
+                    <span class="block ink font-bold text-lg">Ponto de chegada</span>
+                    <span class="inline-block cyan-chip font-bold px-5 py-2 rounded-full mt-2">Cientista de dados iniciante</span>
+                </cite>
+            </blockquote>
+        </div>
+
+        <!-- 6 · card_d3 · Seis perguntas (ciclo CRISP-DM com orb) -->
+        <div class="glass-card rounded-xl p-8 w-full max-w-5xl relative" data-aos="fade-up" data-aos-delay="600">
+            <div class="flex items-center gap-4 mb-4">
+                <div class="icon-container"><i data-lucide="refresh-ccw" class="hl w-6 h-6"></i></div>
+                <div>
+                    <h3 class="text-3xl md:text-4xl font-bold ink">Seis perguntas que todo projeto de dados responde</h3>
+                    <p class="muted text-base italic">Nesta disciplina, você vai até a quarta</p>
+                </div>
+            </div>
+            <div class="flex flex-wrap gap-4 text-sm mb-4">
+                <span class="flex items-center gap-2 ink"><span class="w-4 h-4 rounded" style="background: var(--mira-primary);"></span> Escopo da disciplina (01 a 04)</span>
+                <span class="flex items-center gap-2 ink"><span class="w-4 h-4 rounded" style="background: #E3E7FD; border: 1px solid #C9D1F7;"></span> Fora do escopo (05 e 06)</span>
+            </div>
+            <div id="d3-crisp" class="w-full relative overflow-hidden rounded-xl soft-box" style="aspect-ratio: 1040 / 520;"></div>
+            <script>
+                (function () {
+                    const el = document.getElementById('d3-crisp');
+                    const obs = new IntersectionObserver((entries) => {
+                        entries.forEach(entry => { if (entry.isIntersecting) { render(); obs.unobserve(entry.target); } });
+                    }, { threshold: 0.3 });
+                    obs.observe(el);
+                    function render() {
+                        if (typeof d3 === 'undefined') return;
+                        const W = 1040, H = 520, BLUE = '#2942F2', DEEP = '#0D24D9', CYAN = '#0BF4E3', INK = '#121728', MUTED = '#4B5168', TINT2 = '#E3E7FD';
+                        const steps = [
+                            { n: '01', t: ['Entendimento', 'do negócio'], q: 'O que queremos resolver?', e: 'Problema e metas definidos', x: 180, y: 130, inScope: true },
+                            { n: '02', t: ['Entendimento', 'dos dados'], q: 'O que os dados revelam?', e: 'Diagnóstico dos dados', x: 520, y: 130, inScope: true },
+                            { n: '03', t: ['Preparação', 'dos dados'], q: 'Como tornar os dados utilizáveis?', e: 'Base pronta para modelar', x: 860, y: 130, inScope: true },
+                            { n: '04', t: ['Modelagem'], q: 'Que abordagem resolve o problema?', e: 'Modelos candidatos', x: 860, y: 390, inScope: true },
+                            { n: '05', t: ['Avaliação'], q: 'O resultado atende ao negócio?', e: 'Decisão sobre a solução', x: 520, y: 390, inScope: false },
+                            { n: '06', t: ['Implantação'], q: 'Como colocar a solução em uso?', e: 'Solução em uso e monitorada', x: 180, y: 390, inScope: false }
+                        ];
+                        const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('width', '100%').attr('height', '100%');
+                        const defs = svg.append('defs');
+                        const g = defs.append('radialGradient').attr('id', 'crisp-orb');
+                        g.append('stop').attr('offset', '0').attr('stop-color', '#FFFFFF');
+                        g.append('stop').attr('offset', '0.35').attr('stop-color', CYAN);
+                        g.append('stop').attr('offset', '1').attr('stop-color', CYAN).attr('stop-opacity', 0);
+                        // trilha do ciclo (ordem 01→06) e volta da avaliação para o negócio
+                        const trackD = 'M180 130 H860 V390 H180';
+                        svg.append('path').attr('d', trackD).attr('fill', 'none').attr('stroke', '#C9D1F7').attr('stroke-width', 4).attr('stroke-dasharray', '10 10')
+                            .call(p => { (function flow() { p.attr('stroke-dashoffset', 20).transition().duration(900).ease(d3.easeLinear).attr('stroke-dashoffset', 0).on('end', flow); })(); });
+                        svg.append('path').attr('d', 'M520 325 V262 H180 V199').attr('fill', 'none').attr('stroke', BLUE).attr('stroke-width', 3).attr('stroke-dasharray', '6 8').attr('opacity', 0.7);
+                        svg.append('path').attr('d', 'M172 209 L180 195 L188 209').attr('fill', 'none').attr('stroke', BLUE).attr('stroke-width', 3);
+                        svg.append('text').attr('x', 350).attr('y', 252).attr('text-anchor', 'middle').attr('fill', BLUE).attr('font-size', 15).attr('font-weight', 700).text('nova iteração');
+                        const track = svg.append('path').attr('d', trackD).attr('fill', 'none').attr('stroke', 'none');
+                        const BW = 300, BH = 130;
+                        const nodes = svg.selectAll('g.step').data(steps).enter().append('g').attr('class', 'step').attr('transform', d => `translate(${d.x - BW / 2},${d.y - BH / 2})`);
+                        nodes.append('rect').attr('class', 'box').attr('width', BW).attr('height', BH).attr('rx', 16)
+                            .attr('fill', d => d.inScope ? BLUE : TINT2).attr('stroke', d => d.inScope ? BLUE : '#C9D1F7').attr('stroke-width', 2)
+                            .attr('opacity', 0).transition().delay((d, i) => i * 120).duration(500).attr('opacity', 1);
+                        nodes.append('circle').attr('cx', 30).attr('cy', 36).attr('r', 17).attr('fill', CYAN);
+                        nodes.append('text').attr('x', 30).attr('y', 42).attr('text-anchor', 'middle').attr('font-size', 15).attr('font-weight', 800).attr('fill', INK).text(d => d.n);
+                        nodes.each(function (d) { const tt = d3.select(this).append('text').attr('font-size', 16).attr('font-weight', 700).attr('fill', d.inScope ? '#FFFFFF' : INK); const y0 = d.t.length > 1 ? 31 : 42; d.t.forEach((line, i) => tt.append('tspan').attr('x', 58).attr('y', y0 + i * 19).text(line)); });
+                        nodes.append('text').attr('x', 16).attr('y', 90).attr('font-size', 13.5).attr('font-weight', 600).attr('fill', d => d.inScope ? '#FFFFFF' : INK).text(d => d.q);
+                        nodes.append('text').attr('x', 16).attr('y', 114).attr('font-size', 12.5).attr('fill', d => d.inScope ? '#DCE1FF' : MUTED).text(d => 'Entrega: ' + d.e);
+                        // orb percorre a trilha e acende a etapa em que está
+                        const orb = svg.append('g');
+                        orb.append('circle').attr('r', 26).attr('fill', 'url(#crisp-orb)');
+                        orb.append('circle').attr('r', 8).attr('fill', '#FFFFFF').attr('stroke', CYAN).attr('stroke-width', 3);
+                        const L = track.node().getTotalLength(), LOOP = 12000;
+                        const at = steps.map(s => { let best = 0, bd = 1e9; for (let l = 0; l <= L; l += 4) { const p = track.node().getPointAtLength(l); const d = Math.hypot(p.x - s.x, p.y - s.y); if (d < bd) { bd = d; best = l; } } return best; });
+                        let active = -1;
+                        d3.timer((elapsed) => {
+                            const len = (elapsed % LOOP) / LOOP * L;
+                            const p = track.node().getPointAtLength(len);
+                            orb.attr('transform', `translate(${p.x},${p.y})`);
+                            let k = -1; at.forEach((a, i) => { if (Math.abs(len - a) < 120) k = i; });
+                            if (k !== active) {
+                                active = k;
+                                nodes.select('rect.box').attr('stroke', (d, i) => i === k ? CYAN : (d.inScope ? BLUE : '#C9D1F7')).attr('stroke-width', (d, i) => i === k ? 6 : 2)
+                                    .attr('fill', (d, i) => i === k ? (d.inScope ? DEEP : '#BFF5F0') : (d.inScope ? BLUE : TINT2));
+                            }
+                        });
+                    }
+                })();
+            </script>
+        </div>
+
+        <!-- 7 · card_tabela · Ninguém faz ciência de dados sozinho -->
+        <div class="glass-card rounded-xl p-8 w-full max-w-5xl overflow-hidden" data-aos="fade-up" data-aos-delay="700">
+            <div class="flex items-center mb-2">
+                <div class="icon-container"><i data-lucide="users-round" class="hl"></i></div>
+                <div class="rule ml-4 mr-4"></div>
+                <h3 class="text-3xl md:text-4xl font-bold ink">Ninguém faz ciência de dados sozinho</h3>
+            </div>
+            <p class="muted text-lg mb-6 md:ml-[104px]">Seis papéis, seis etapas: quem lidera e quem apoia</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse text-base">
+                    <thead>
+                        <tr style="border-bottom: 2px solid var(--mira-icon-border);">
+                            <th class="py-3 px-3 hl font-bold uppercase text-xs tracking-wider">Papel</th>
+                            <th class="py-3 px-2 hl font-bold uppercase text-xs tracking-wider text-center">Negócio</th>
+                            <th class="py-3 px-2 hl font-bold uppercase text-xs tracking-wider text-center">Dados</th>
+                            <th class="py-3 px-2 hl font-bold uppercase text-xs tracking-wider text-center">Preparação</th>
+                            <th class="py-3 px-2 hl font-bold uppercase text-xs tracking-wider text-center">Modelagem</th>
+                            <th class="py-3 px-2 hl font-bold uppercase text-xs tracking-wider text-center">Avaliação</th>
+                            <th class="py-3 px-2 hl font-bold uppercase text-xs tracking-wider text-center">Implantação</th>
+                        </tr>
+                    </thead>
+                    <tbody class="ink">
+                        <tr style="border-bottom: 1px solid var(--mira-card-border);"><td class="py-3 px-3 font-semibold">Analista de negócio</td><td class="text-center"><span class="text-xs font-bold px-3 py-1 rounded-full text-white primary-bg">principal</span></td><td class="text-center"><span class="text-xs font-bold px-3 py-1 rounded-full" style="background:#E3E7FD;color:#0D24D9;">apoio</span></td><td></td><td></td><td class="text-center"><span class="text-xs font-bold px-3 py-1 rounded-full" style="background:#E3E7FD;color:#0D24D9;">apoio</span></td><td></td></tr>
+                        <tr style="border-bottom: 1px solid var(--mira-card-border);"><td class="py-3 px-3 font-semibold">Analista de dados</td><td class="text-center"><span class="text-xs font-bold px-3 py-1 rounded-full" style="background:#E3E7FD;color:#0D24D9;">apoio</span></td><td class="text-center"><span class="text-xs font-bold px-3 py-1 rounded-full text-white primary-bg">principal</span></td><td class="text-center"><span class="text-xs font-bold px-3 py-1 rounded-full" style="background:#E3E7FD;color:#0D24D9;">apoio</span></td><td></td><td></td><td></td></tr>
+                        <tr style="border-bottom: 1px solid var(--mira-card-border); background: rgba(11, 244, 227, 0.12);"><td class="py-3 px-3 font-bold">Cientista de dados</td><td></td><td class="text-center"><span class="text-xs font-bold px-3 py-1 rounded-full text-white primary-bg">principal</span></td><td></td><td class="text-center"><span class="text-xs font-bold px-3 py-1 rounded-full text-white primary-bg">principal</span></td><td class="text-center"><span class="text-xs font-bold px-3 py-1 rounded-full text-white primary-bg">principal</span></td><td></td></tr>
+                        <tr style="border-bottom: 1px solid var(--mira-card-border);"><td class="py-3 px-3 font-semibold">Engenheiro de ML / estatístico</td><td></td><td></td><td></td><td class="text-center"><span class="text-xs font-bold px-3 py-1 rounded-full text-white primary-bg">principal</span></td><td></td><td></td></tr>
+                        <tr style="border-bottom: 1px solid var(--mira-card-border);"><td class="py-3 px-3 font-semibold">Engenheiro de dados</td><td></td><td class="text-center"><span class="text-xs font-bold px-3 py-1 rounded-full" style="background:#E3E7FD;color:#0D24D9;">apoio</span></td><td class="text-center"><span class="text-xs font-bold px-3 py-1 rounded-full text-white primary-bg">principal</span></td><td></td><td></td><td></td></tr>
+                        <tr><td class="py-3 px-3 font-semibold">Engenheiro de MLOps</td><td class="text-center"><span class="text-xs font-bold px-3 py-1 rounded-full" style="background:#E3E7FD;color:#0D24D9;">apoio</span></td><td></td><td></td><td></td><td></td><td class="text-center"><span class="text-xs font-bold px-3 py-1 rounded-full text-white primary-bg">principal</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="mt-6 pt-4" style="border-top: 1px solid var(--mira-card-border);">
+                <p class="muted text-sm italic">Em destaque, o papel que a disciplina forma: o cientista de dados.</p>
+            </div>
+        </div>
+
+        <!-- 8 · card_cta · Veja o que uma turma já construiu -->
+        <div class="glass-card rounded-2xl p-12 w-full max-w-3xl text-center" style="background: linear-gradient(135deg, rgba(41, 66, 242, 0.08), rgba(11, 244, 227, 0.10)); border: 1px solid var(--mira-icon-border);" data-aos="fade-up" data-aos-delay="800">
+            <span class="inline-block cyan-chip text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-4">Exemplo de projeto final</span>
+            <div class="flex justify-center mb-4"><div class="icon-container" style="width: 72px; height: 72px; border-radius: 20px;"><i data-lucide="github" class="hl w-9 h-9"></i></div></div>
+            <h3 class="text-3xl md:text-4xl font-black ink mb-3 leading-tight">Veja o que uma turma <span class="hl">já construiu</span></h3>
+            <p class="muted mb-2 text-lg">Projeto real, do canvas ao repositório</p>
+            <p class="ink mb-8 text-xl font-semibold">Trajetória dos alunos</p>
+            <a href="https://github.com/trajetoria-alunos" target="_blank" rel="noopener" class="inline-flex px-8 py-4 text-white font-bold rounded-full items-center justify-center gap-2 primary-bg" style="box-shadow: 0 6px 20px var(--mira-glow-strong);">
+                <i data-lucide="external-link"></i> Abrir repositório
+            </a>
+            <p class="text-center text-xs muted mt-4">github.com/trajetoria-alunos</p>
+        </div>
+
+        <!-- 9 · card_grid · Oito ferramentas, um ecossistema -->
+        <div class="glass-card rounded-xl p-8 w-full max-w-5xl" data-aos="fade-up" data-aos-delay="900">
+            <div class="flex items-center mb-2">
+                <div class="icon-container"><i data-lucide="wrench" class="hl"></i></div>
+                <div class="rule ml-4 mr-4"></div>
+                <h3 class="text-3xl md:text-4xl font-bold ink">Oito ferramentas, um ecossistema</h3>
+            </div>
+            <p class="muted text-lg mb-8 md:ml-[104px]">O mesmo kit usado em projetos reais de dados</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="rounded-lg p-6 soft-box" data-aos="zoom-in"><p class="text-2xl font-black hl mb-1">Escrever</p><p class="muted mb-4">Linguagem de programação e IDE</p><div class="grid grid-cols-2 gap-4"><img class="tool-logo" src="assets/logos/python.svg" alt="Python"><img class="tool-logo" src="assets/logos/jupyter.svg" alt="Jupyter"></div></div>
+                <div class="rounded-lg p-6 soft-box" data-aos="zoom-in" data-aos-delay="100"><p class="text-2xl font-black hl mb-1">Organizar</p><p class="muted mb-4">Manipulação de dados tabulares</p><div class="grid grid-cols-2 gap-4"><img class="tool-logo" src="assets/logos/numpy.svg" alt="NumPy"><img class="tool-logo" src="assets/logos/pandas.svg" alt="pandas"></div></div>
+                <div class="rounded-lg p-6 soft-box" data-aos="zoom-in" data-aos-delay="200"><p class="text-2xl font-black hl mb-1">Enxergar</p><p class="muted mb-4">Visualização de dados</p><div class="grid grid-cols-2 gap-4"><img class="tool-logo" src="assets/logos/seaborn.svg" alt="seaborn"><img class="tool-logo" src="assets/logos/matplotlib.svg" alt="Matplotlib"></div></div>
+                <div class="rounded-lg p-6 soft-box" data-aos="zoom-in" data-aos-delay="300"><p class="text-2xl font-black hl mb-1">Modelar</p><p class="muted mb-4">Aprendizado de máquina e estatística</p><div class="grid grid-cols-2 gap-4"><img class="tool-logo" src="assets/logos/sklearn.svg" alt="scikit-learn"><img class="tool-logo" src="assets/logos/statsmodels.svg" alt="statsmodels"></div></div>
+            </div>
+        </div>
+
+        <!-- 10 · card_timeline · Cinco unidades -->
+        <div class="glass-card rounded-xl p-8 w-full max-w-5xl" data-aos="fade-up" data-aos-delay="1000">
+            <div class="flex items-center mb-2">
+                <div class="icon-container"><i data-lucide="calendar-range" class="hl"></i></div>
+                <div class="rule ml-4 mr-4"></div>
+                <h3 class="text-3xl md:text-4xl font-bold ink">Cinco unidades, do problema aos padrões</h3>
+            </div>
+            <p class="muted text-lg mb-8 md:ml-[104px]">Cada aula destrava a próxima etapa do projeto</p>
+            <div class="space-y-7 relative">
+                <div class="absolute left-[19px] top-2 bottom-2 w-0.5" style="background: var(--mira-icon-border);"></div>
+                <div class="relative pl-14"><div class="absolute left-0 top-0 w-10 h-10 rounded-full primary-bg flex items-center justify-center border-4 border-white"><span class="text-white font-bold">1</span></div><h4 class="text-xl font-bold ink">Unidade 1: Fundamentos</h4><p class="muted">Entender o problema e apresentar a disciplina.</p></div>
+                <div class="relative pl-14"><div class="absolute left-0 top-0 w-10 h-10 rounded-full primary-bg flex items-center justify-center border-4 border-white"><span class="text-white font-bold">2</span></div><h4 class="text-xl font-bold ink">Unidade 2: Explorar e preparar</h4><p class="muted">Explorar e preparar os dados.</p></div>
+                <div class="relative pl-14"><div class="absolute left-0 top-0 w-10 h-10 rounded-full primary-bg flex items-center justify-center border-4 border-white"><span class="text-white font-bold">3</span></div><h4 class="text-xl font-bold ink">Unidade 3: Construir modelos</h4><p class="muted">Transformar os dados, modelar e ajustar hiperparâmetros.</p></div>
+                <div class="relative pl-14"><div class="absolute left-0 top-0 w-10 h-10 rounded-full primary-bg flex items-center justify-center border-4 border-white"><span class="text-white font-bold">4</span></div><h4 class="text-xl font-bold ink">Unidade 4: Aprender com rótulos</h4><p class="muted">Aplicar algoritmos de aprendizado supervisionado.</p></div>
+                <div class="relative pl-14"><div class="absolute left-0 top-0 w-10 h-10 rounded-full flex items-center justify-center border-4 border-white" style="background: var(--mira-accent-2);"><span class="ink font-bold">5</span></div><h4 class="text-xl font-bold ink">Unidade 5: Descobrir padrões</h4><p class="muted">Aplicar algoritmos de aprendizado não supervisionado.</p></div>
+            </div>
+        </div>
+
+        <!-- 11 · card_lista · Quatro entregas -->
+        <div class="glass-card rounded-xl p-8 w-full max-w-5xl" data-aos="fade-up" data-aos-delay="1100">
+            <div class="flex items-center mb-2">
+                <div class="icon-container"><i data-lucide="list-checks" class="hl"></i></div>
+                <div class="rule ml-4 mr-4"></div>
+                <h3 class="text-3xl md:text-4xl font-bold ink">Quatro entregas, um projeto que cresce</h3>
+            </div>
+            <p class="muted text-lg mb-6 md:ml-[104px]">Cada entrega é a base da seguinte</p>
+            <ul class="space-y-6">
+                <li class="flex items-start"><span class="text-5xl font-black hl mr-5 w-10">1</span><p class="ink text-lg"><strong>Canvas do problema:</strong> problema, objetivos e critérios de sucesso.</p></li>
+                <li class="flex items-start"><span class="text-5xl font-black hl mr-5 w-10">2</span><p class="ink text-lg"><strong>Análise exploratória:</strong> exploração, qualidade e preparação dos dados.</p></li>
+                <li class="flex items-start"><span class="text-5xl font-black hl mr-5 w-10">3</span><p class="ink text-lg"><strong>Treinamento dos modelos:</strong> treinar, validar e comparar.</p></li>
+                <li class="flex items-start"><span class="text-5xl font-black hl mr-5 w-10">4</span><p class="ink text-lg"><strong>Repositório do projeto:</strong> código, notebooks e documentação publicados.</p></li>
+            </ul>
+        </div>
+
+        <!-- 12 · card_d3 · Sua nota se constrói -->
+        <div class="glass-card rounded-xl p-8 w-full max-w-5xl relative" data-aos="fade-up" data-aos-delay="1200">
+            <div class="flex items-center gap-4 mb-4">
+                <div class="icon-container"><i data-lucide="chart-bar-stacked" class="hl w-6 h-6"></i></div>
+                <div>
+                    <h3 class="text-3xl md:text-4xl font-bold ink">Sua nota se constrói, não se decide numa prova</h3>
+                    <p class="muted text-base italic">Formativa e progressiva, ao longo de todo o projeto</p>
+                </div>
+            </div>
+            <div id="d3-nota" class="w-full relative overflow-hidden rounded-xl soft-box" style="aspect-ratio: 960 / 300;"></div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-6">
+                <div class="rounded-lg p-5 soft-box border-l-8" style="border-left-color: #2942F2;"><p class="text-3xl font-black hl">30%</p><p class="ink font-bold">Atividades formativas individuais</p><p class="muted text-sm">Exercícios ao longo das unidades</p></div>
+                <div class="rounded-lg p-5 soft-box border-l-8" style="border-left-color: #0BF4E3;"><p class="text-3xl font-black hl">40%</p><p class="ink font-bold">Entregas de equipe</p><p class="muted text-sm">Canvas, análise exploratória e treinamento</p></div>
+                <div class="rounded-lg p-5 soft-box border-l-8" style="border-left-color: #121728;"><p class="text-3xl font-black hl">30%</p><p class="ink font-bold">Projeto final</p><p class="muted text-sm">Repositório: código, notebooks e documentação</p></div>
+            </div>
+            <div class="flex flex-wrap justify-center gap-3 mt-6">
+                <span class="attribute-pill px-4 py-2 text-sm font-semibold ink inline-flex items-center gap-2"><i data-lucide="activity" class="w-4 h-4 hl"></i>Formativa</span>
+                <span class="attribute-pill px-4 py-2 text-sm font-semibold ink inline-flex items-center gap-2"><i data-lucide="trending-up" class="w-4 h-4 hl"></i>Progressiva</span>
+                <span class="attribute-pill px-4 py-2 text-sm font-semibold ink inline-flex items-center gap-2"><i data-lucide="list-checks" class="w-4 h-4 hl"></i>4 entregas</span>
+                <span class="attribute-pill px-4 py-2 text-sm font-semibold ink inline-flex items-center gap-2"><i data-lucide="ruler" class="w-4 h-4 hl"></i>Rubricas em 4 níveis</span>
+            </div>
+            <script>
+                (function () {
+                    const el = document.getElementById('d3-nota');
+                    const obs = new IntersectionObserver((entries) => {
+                        entries.forEach(entry => { if (entry.isIntersecting) { render(); obs.unobserve(entry.target); } });
+                    }, { threshold: 0.3 });
+                    obs.observe(el);
+                    function render() {
+                        if (typeof d3 === 'undefined') return;
+                        const W = 960, H = 300, GAP = 12, X0 = 40, BW = W - 2 * X0 - 2 * GAP, Y = 100, BH = 100;
+                        const parts = [
+                            { p: 30, label: 'Individual', fill: '#2942F2', text: '#FFFFFF' },
+                            { p: 40, label: 'Equipe', fill: '#0BF4E3', text: '#121728' },
+                            { p: 30, label: 'Projeto final', fill: '#121728', text: '#FFFFFF' }
+                        ];
+                        let x = X0; parts.forEach(d => { d.x = x; d.w = BW * d.p / 100; x += d.w + GAP; });
+                        const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('width', '100%').attr('height', '100%');
+                        svg.append('text').attr('x', W / 2).attr('y', 60).attr('text-anchor', 'middle').attr('font-size', 22).attr('font-weight', 700).attr('fill', '#121728').text('Nenhuma parte decide sozinha: as três crescem juntas');
+                        const g = svg.selectAll('g.part').data(parts).enter().append('g');
+                        g.append('rect').attr('x', d => d.x).attr('y', Y).attr('height', BH).attr('rx', 16).attr('fill', '#E3E7FD').attr('width', d => d.w);
+                        g.append('rect').attr('x', d => d.x).attr('y', Y).attr('height', BH).attr('rx', 16).attr('fill', d => d.fill).attr('width', 0)
+                            .transition().duration(2200).ease(d3.easeCubicOut).attr('width', d => d.w);
+                        g.append('text').attr('x', d => d.x + d.w / 2).attr('y', Y + 48).attr('text-anchor', 'middle').attr('font-size', 34).attr('font-weight', 800).attr('fill', d => d.text).attr('opacity', 0).text(d => d.p + '%')
+                            .transition().delay(1600).duration(600).attr('opacity', 1);
+                        g.append('text').attr('x', d => d.x + d.w / 2).attr('y', Y + 78).attr('text-anchor', 'middle').attr('font-size', 17).attr('font-weight', 600).attr('fill', d => d.text).attr('opacity', 0).text(d => d.label)
+                            .transition().delay(1800).duration(600).attr('opacity', 1);
+                        svg.append('text').attr('x', W / 2).attr('y', 250).attr('text-anchor', 'middle').attr('font-size', 16).attr('fill', '#4B5168').text('Cada atividade individual prepara a entrega de equipe correspondente');
+                    }
+                })();
+            </script>
+        </div>
+
+        <!-- 13 · card_code · Três arquivos para trazer na Aula 2 -->
+        <div class="glass-card rounded-xl overflow-hidden w-full max-w-5xl" data-aos="fade-up" data-aos-delay="1300">
+            <div class="px-8 pt-8 pb-4">
+                <div class="flex items-center mb-2">
+                    <div class="icon-container"><i data-lucide="folder-open" class="hl"></i></div>
+                    <div class="rule ml-4 mr-4"></div>
+                    <h3 class="text-3xl md:text-4xl font-bold ink">Três arquivos para trazer na Aula 2</h3>
+                </div>
+                <p class="muted text-lg md:ml-[104px]">A Aula 2 começa pela lista de dúvidas da sua equipe</p>
+            </div>
+            <div class="code-box mx-8 rounded-xl overflow-hidden">
+                <div class="px-4 py-2 flex items-center justify-between" style="background: rgba(255,255,255,0.06); border-bottom: 1px solid rgba(255,255,255,0.08);">
+                    <div class="flex gap-1.5"><div class="w-3 h-3 rounded-full" style="background:#2942F2;"></div><div class="w-3 h-3 rounded-full" style="background:#0BF4E3;"></div><div class="w-3 h-3 rounded-full" style="background:#DCE1FF;"></div></div>
+                    <span class="text-xs font-mono uppercase tracking-widest" style="color:#9AA3C7;">projeto-da-equipe/</span>
+                </div>
+                <div class="p-8 overflow-x-auto">
+                    <pre class="font-mono text-sm md:text-lg font-bold leading-relaxed"><code><span class="c"># o que sua equipe traz na Aula 2</span>
+projeto-da-equipe/
+├── <span class="k">data/raw/</span>                <span class="c"># dados originais, sem alteração</span>
+├── <span class="k">dicionario_de_dados.md</span>   <span class="c"># o que significa cada coluna, seu tipo e sua unidade</span>
+└── <span class="k">duvidas.md</span>               <span class="c"># tudo o que não ficou claro nos dados ou no problema</span></code></pre>
+                </div>
+            </div>
+            <div class="px-8 py-5 flex items-center justify-between">
+                <span class="text-base muted italic">// dúvida escrita é ponto de partida</span>
+                <div class="flex items-center gap-2"><div class="w-2 h-2 rounded-full primary-bg animate-pulse"></div><span class="text-base ink font-medium">Pronto para a Aula 2</span></div>
+            </div>
+        </div>
+
+        <!-- 14 · card_grid · O que fizemos hoje -->
+        <div class="glass-card rounded-xl p-8 w-full max-w-5xl" data-aos="fade-up" data-aos-delay="1400">
+            <div class="flex items-center mb-2">
+                <div class="icon-container"><i data-lucide="circle-check-big" class="hl"></i></div>
+                <div class="rule ml-4 mr-4"></div>
+                <h3 class="text-3xl md:text-4xl font-bold ink">O que fizemos hoje</h3>
+            </div>
+            <p class="muted text-lg mb-8 md:ml-[104px]">Três apresentações concluídas, uma conversa aberta</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="rounded-lg p-6 soft-box" data-aos="zoom-in"><i data-lucide="check" class="w-8 h-8 hl mb-2"></i><p class="text-2xl font-bold ink">Professor</p><p class="muted">Apresentado</p></div>
+                <div class="rounded-lg p-6 soft-box" data-aos="zoom-in" data-aos-delay="100"><i data-lucide="check" class="w-8 h-8 hl mb-2"></i><p class="text-2xl font-bold ink">Disciplina</p><p class="muted">Apresentada</p></div>
+                <div class="rounded-lg p-6 soft-box" data-aos="zoom-in" data-aos-delay="200"><i data-lucide="check" class="w-8 h-8 hl mb-2"></i><p class="text-2xl font-bold ink">Turma</p><p class="muted">Apresentada</p></div>
+                <div class="rounded-lg p-6 primary-bg" data-aos="zoom-in" data-aos-delay="300"><i data-lucide="message-circle-question" class="w-8 h-8 mb-2" style="color: var(--mira-accent-2);"></i><p class="text-2xl font-bold text-white">Dúvidas?</p><p style="color: #DCE1FF;">Agora</p></div>
+            </div>
+        </div>
+
+        <!-- 15 · card_citacao · Dúvida escrita é ponto de partida -->
+        <div class="glass-card rounded-xl p-10 w-full max-w-5xl text-center relative" data-aos="fade-right" data-aos-delay="1500">
+            <div class="absolute top-4 left-6 text-7xl font-serif hl opacity-20">“</div>
+            <div class="flex items-center justify-center gap-2 mb-4"><i data-lucide="pen-line" class="w-5 h-5 hl"></i><span class="text-xs font-bold uppercase tracking-wider muted">Lema da disciplina</span></div>
+            <blockquote class="relative z-10">
+                <p class="text-3xl italic ink leading-relaxed mb-6">Dúvida escrita é ponto de partida; dúvida não escrita vira <span class="hl font-bold not-italic">meia hora perdida</span>.</p>
+                <cite class="not-italic">
+                    <div class="w-12 h-1 primary-bg mx-auto mb-4"></div>
+                    <span class="block ink font-black text-4xl">Obrigado!</span>
+                    <span class="block muted text-lg mt-1">Nos vemos na Aula 2</span>
+                </cite>
+            </blockquote>
+        </div>
+
+    </main>
+
+    <footer class="py-12 text-center">
+        <span class="inline-block cyan-chip text-sm font-bold px-5 py-2 rounded-full mb-3">Ciência de dados · Aprendizado de Máquina</span>
+        <p class="muted text-sm">Aula 00 · Especialização em Segurança Cibernética com foco em DevOps</p>
+    </footer>
+
+    <script>
+        AOS.init({ duration: 800, once: true, offset: 100 });
+        lucide.createIcons();
+
+        const cardSections = [];
+        function buildCardSections() {
+            cardSections.length = 0;
+            const wrappers = document.querySelectorAll('.fullscreen-wrapper');
+            if (wrappers.length > 0) { wrappers.forEach(el => cardSections.push(el)); }
+            else { document.querySelectorAll('main > .glass-card, main > div:not(.glass-card)').forEach(el => cardSections.push(el)); }
+        }
+        function getCurrentSectionIndex() {
+            const scrollTop = window.scrollY + window.innerHeight * 0.3;
+            let idx = -1;
+            for (let i = 0; i < cardSections.length; i++) { if (cardSections[i].offsetTop <= scrollTop) idx = i; }
+            return idx;
+        }
+        window.addEventListener('scroll', () => {
+            const scrollTop = window.scrollY;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('reading-progress').style.width = (scrollTop / docHeight) * 100 + '%';
+            const btn = document.getElementById('next-card');
+            if (scrollTop > 300) btn.classList.add('visible'); else btn.classList.remove('visible');
+            const icon = document.getElementById('next-card-icon');
+            const atBottom = (scrollTop + window.innerHeight) >= (document.documentElement.scrollHeight - 100);
+            icon.setAttribute('data-lucide', atBottom ? 'chevron-up' : 'chevron-down');
+            lucide.createIcons();
+        });
+        document.getElementById('next-card').addEventListener('click', () => {
+            const atBottom = (window.scrollY + window.innerHeight) >= (document.documentElement.scrollHeight - 100);
+            if (atBottom) { window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
+            const nextIdx = getCurrentSectionIndex() + 1;
+            if (nextIdx < cardSections.length) cardSections[nextIdx].scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+        function animateCounters() {
+            document.querySelectorAll('.counter').forEach(counter => {
+                const target = parseInt(counter.getAttribute('data-target'));
+                const suffix = counter.getAttribute('data-suffix') ?? '';
+                const duration = 1500, increment = target / (duration / 16);
+                let current = 0;
+                const update = () => {
+                    current += increment;
+                    if (current < target) { counter.textContent = Math.ceil(current) + suffix; requestAnimationFrame(update); }
+                    else { counter.textContent = target + suffix; }
+                };
+                const obs = new IntersectionObserver((entries) => { entries.forEach(entry => { if (entry.isIntersecting) { update(); obs.unobserve(entry.target); } }); });
+                obs.observe(counter);
+            });
+        }
+        function animateProgressBars() {
+            document.querySelectorAll('.progress-bar-fill').forEach(bar => {
+                const obs = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => { if (entry.isIntersecting) { setTimeout(() => { bar.style.width = bar.getAttribute('data-width') + '%'; }, 200); obs.unobserve(entry.target); } });
+                });
+                obs.observe(bar);
+            });
+        }
+        function setupFullScreenWrappers() {
+            const main = document.querySelector('main');
+            if (!main) return;
+            main.classList.remove('gap-[60vh]', 'py-20');
+            Array.from(main.children).forEach(child => {
+                if (child.tagName === 'DIV' && !child.classList.contains('fullscreen-wrapper')) {
+                    const wrapper = document.createElement('div');
+                    wrapper.className = 'min-h-screen w-full flex items-center justify-center fullscreen-wrapper snap-start p-4';
+                    child.parentNode.insertBefore(wrapper, child);
+                    wrapper.appendChild(child);
+                }
+            });
+            buildCardSections();
+        }
+        document.addEventListener('DOMContentLoaded', () => {
+            setupFullScreenWrappers();
+            setTimeout(animateCounters, 500);
+            setTimeout(animateProgressBars, 600);
+            const headerBtn = document.getElementById('header-next-btn');
+            if (headerBtn) headerBtn.addEventListener('click', () => { if (cardSections.length > 0) cardSections[0].scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+            document.addEventListener('keydown', (e) => {
+                if (e.target.closest && e.target.closest('input, textarea, [contenteditable]')) return;
+                const idx = getCurrentSectionIndex();
+                if (e.key === 'ArrowRight' || e.key === 'ArrowDown' || e.key === 'PageDown') {
+                    e.preventDefault();
+                    if (idx + 1 < cardSections.length) cardSections[idx + 1].scrollIntoView({ behavior: 'smooth', block: 'start' });
+                } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp' || e.key === 'PageUp') {
+                    e.preventDefault();
+                    if (idx - 1 >= 0) cardSections[idx - 1].scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    else window.scrollTo({ top: 0, behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+
+    <!-- Modo edição (reordenar slides): tecla E ou ?edit=1 -->
+    <script src="mira/mira-edit.js" defer></script>
+    <!-- Edição livre estilo Canva (mover/redimensionar/rotacionar/duplicar/excluir/texto): tecla E -->
+    <script src="mira/mira-edit-free.js" defer></script>
+    <!-- mira-draw (desenhar sobre o slide): tecla P ou ?draw=1 -->
+    <script src="mira/mira-draw.js" defer></script>
+</body>
+
+</html>

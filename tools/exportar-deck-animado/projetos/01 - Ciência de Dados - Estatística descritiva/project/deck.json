@@ -1,0 +1,98 @@
+{
+  "v": 5,
+  "attachments": {},
+  "cover": "cover",
+  "createdOnFiles": {
+    "at": "2026-11-26T18:38:40Z",
+    "v": 1
+  },
+  "designSystems": [
+    {
+      "artifact": "https://claude.ai/artifact/5JqqxMM9WW2vAiT9bgQqLd",
+      "copiedAt": "2026-11-26T18:38:40Z",
+      "namespace": "agendare",
+      "title": "Agendare Design System",
+      "version": null
+    }
+  ],
+  "faces": {
+    "montserrat": {
+      "family": "Montserrat",
+      "href": "https://fonts.googleapis.com/css2?family=Montserrat:wght@300..700&display=swap"
+    }
+  },
+  "format": {
+    "shared": [
+      "project/deck.css"
+    ],
+    "v": 1
+  },
+  "lists": "css",
+  "order": [
+    "cover",
+    "pergunta",
+    "agenda",
+    "sec-introducao",
+    "crisp",
+    "sec-populacao",
+    "pop-amostra",
+    "pop-exemplo",
+    "sec-variaveis",
+    "tipos-variavel",
+    "exemplos-variaveis",
+    "sinonimos-variavel",
+    "sec-estatistica",
+    "medias",
+    "o-que-e",
+    "tendencia-central",
+    "tendencia-resumo",
+    "quantis",
+    "dispersao",
+    "dispersao-resumo",
+    "sec-distribuicoes",
+    "histograma",
+    "formas",
+    "fora-da-curva",
+    "distribuicao",
+    "normal",
+    "boxplot-normal",
+    "normal-exemplo",
+    "resumo",
+    "duvidas",
+    "formem-grupos",
+    "praticar",
+    "obrigado"
+  ],
+  "sections": {
+    "s1": {
+      "description": "Abertura: a pergunta de partida e a agenda da aula.",
+      "start": "cover"
+    },
+    "s2": {
+      "description": "Introdução: onde a estatística descritiva entra no CRISP-DM.",
+      "start": "sec-introducao"
+    },
+    "s3": {
+      "description": "População e amostra: conceitos e um exemplo de amostragem.",
+      "start": "sec-populacao"
+    },
+    "s4": {
+      "description": "Variáveis e seus tipos: quantitativas e qualitativas, com exemplos.",
+      "start": "sec-variaveis"
+    },
+    "s5": {
+      "description": "Estatísticas descritivas: tendência central, quantis e dispersão.",
+      "start": "sec-estatistica"
+    },
+    "s6": {
+      "description": "Distribuições de dados: histogramas, formas, curva normal e a entrega 01.",
+      "start": "sec-distribuicoes"
+    },
+    "s7": {
+      "before": null,
+      "description": "Encerramento: resumo, dúvidas e plano de ação.",
+      "start": "obrigado"
+    }
+  },
+  "title": "01 - Ciência de Dados - Estatística descritiva"
+}

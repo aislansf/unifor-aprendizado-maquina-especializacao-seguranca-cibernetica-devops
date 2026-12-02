@@ -1,0 +1,101 @@
+{
+  "v": 5,
+  "attachments": {},
+  "cover": "cover",
+  "createdOnFiles": {
+    "at": "2026-11-23T19:22:24Z",
+    "v": 1
+  },
+  "designSystems": [
+    {
+      "artifact": "https://claude.ai/code/artifact/22e24cc8-d02f-47d4-81fc-dfe9312f137a",
+      "copiedAt": "2026-11-23T19:22:24Z",
+      "namespace": "agendare",
+      "title": "Agendare — Design System",
+      "version": "1794611049-f3b1"
+    }
+  ],
+  "faces": {
+    "montserrat": {
+      "family": "Montserrat",
+      "href": "https://fonts.googleapis.com/css2?family=Montserrat:wght@300..700&display=swap"
+    }
+  },
+  "format": {
+    "shared": [
+      "project/deck.css"
+    ],
+    "v": 1
+  },
+  "lists": "css",
+  "order": [
+    "cover",
+    "boas-vindas",
+    "equipe",
+    "sec-turma",
+    "dinamica",
+    "perfil-trabalho",
+    "quem-sao-voces",
+    "curso",
+    "nao-ensina",
+    "dedicacao",
+    "objetivo",
+    "crisp-ciclo",
+    "tecnologias",
+    "sec-anexos",
+    "papeis",
+    "papel-analista-negocio",
+    "papel-analista-dados",
+    "papel-cientista",
+    "papel-eng-ml",
+    "papel-estatistico",
+    "papel-eng-dados",
+    "papel-mlops",
+    "regras-do-jogo",
+    "cronograma",
+    "entregas",
+    "projeto",
+    "exemplo-vinhos",
+    "encerramento",
+    "resumo",
+    "plano",
+    "obrigado"
+  ],
+  "sections": {
+    "s1": {
+      "description": "Abertura: boas-vindas e apresentação da equipe.",
+      "start": "cover"
+    },
+    "s2": {
+      "description": "A disciplina: escopo, dedicação, método CRISP-DM, papéis, ferramentas e cronograma.",
+      "start": "curso"
+    },
+    "s3": {
+      "description": "Avaliação: entregas, projeto final em grupo e exemplos de turmas anteriores.",
+      "start": "entregas"
+    },
+    "s4": {
+      "description": "Encerramento: resumo, dúvidas e plano de ação.",
+      "start": "encerramento"
+    },
+    "s5": {
+      "before": null,
+      "description": "Aula 01: apresentação da turma, com perfil por idade, senioridade, cargos e empresas.",
+      "seq": 0,
+      "start": null
+    },
+    "s6": {
+      "before": null,
+      "description": "Aula 01: encerramento e plano de ação da semana.",
+      "seq": 0,
+      "start": null
+    },
+    "s7": {
+      "before": null,
+      "description": "Anexos: responsabilidades, tecnologias e habilidades de cada papel.",
+      "seq": 0,
+      "start": null
+    }
+  },
+  "title": "00 - Ciência de Dados - A disciplina aprendizado de máquina"
+}

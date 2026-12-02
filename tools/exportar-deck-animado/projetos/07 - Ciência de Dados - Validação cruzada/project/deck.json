@@ -1,0 +1,100 @@
+{
+  "v": 5,
+  "attachments": {},
+  "cover": "cover",
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-11-27T18:00:00Z"
+  },
+  "designSystems": [
+    {
+      "title": "Agendare Design System",
+      "namespace": "agendare",
+      "artifact": "https://claude.ai/artifact/5JqqxMM9WW2vAiT9bgQqLd",
+      "version": null,
+      "copiedAt": "2026-11-27T18:00:00Z"
+    }
+  ],
+  "faces": {
+    "montserrat": {
+      "family": "Montserrat",
+      "href": "https://fonts.googleapis.com/css2?family=Montserrat:wght@300..700&display=swap"
+    }
+  },
+  "format": {
+    "v": 1,
+    "shared": [
+      "project/deck.css"
+    ]
+  },
+  "lists": "css",
+  "order": [
+    "cover",
+    "quiz",
+    "pergunta",
+    "agenda",
+    "sec-introducao",
+    "crisp",
+    "sec-selecao",
+    "selecao-knn",
+    "selecao-arvore",
+    "selecao-tabela",
+    "nao-vistos",
+    "sec-validacao",
+    "vc-definicao",
+    "vc-holdout",
+    "vc-kfold",
+    "vc-variantes",
+    "vc-qual-usar",
+    "sec-metricas",
+    "metricas-mapa",
+    "cls-cenario",
+    "cls-matriz",
+    "cls-metricas",
+    "pred-prob",
+    "pred-roc",
+    "reg-erros",
+    "reg-r2",
+    "agr-metricas",
+    "anom-metricas",
+    "rl-metricas",
+    "sec-encerramento",
+    "resumo",
+    "praticar",
+    "obrigado",
+    "ajuda-inercia",
+    "ajuda-silhueta",
+    "ajuda-db",
+    "ajuda-precisao",
+    "ajuda-sensibilidade",
+    "ajuda-f1",
+    "ajuda-aucpr"
+  ],
+  "sections": {
+    "s1": {
+      "description": "Abertura: quiz de revisão, a pergunta de partida e a agenda.",
+      "start": "cover"
+    },
+    "s2": {
+      "description": "Introdução: onde a seleção e a avaliação de modelos entram no CRISP-DM.",
+      "start": "sec-introducao"
+    },
+    "s3": {
+      "description": "Seleção de modelos: errar pouco nos dados disponíveis não garante acertar nos dados não vistos.",
+      "start": "sec-selecao"
+    },
+    "s4": {
+      "description": "Validação cruzada: hold-out, k-fold, variantes e como escolher.",
+      "start": "sec-validacao"
+    },
+    "s5": {
+      "description": "Métricas de avaliação por tarefa: classificação, predição, regressão, agrupamento, detecção de anomalias e aprendizado por reforço.",
+      "start": "sec-metricas"
+    },
+    "s6": {
+      "description": "Encerramento: resumo, dúvidas e prática no notebook.",
+      "start": "sec-encerramento"
+    }
+  },
+  "title": "07 - Ciência de Dados - Validação cruzada"
+}

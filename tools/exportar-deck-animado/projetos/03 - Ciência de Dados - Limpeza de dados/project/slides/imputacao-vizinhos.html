@@ -1,0 +1,77 @@
+<section id="imputacao-vizinhos" data-transition="fade">
+<div class="vz-split">
+<div class="vz-info"><h2 class="title rise">Hot-deck, KNN e<br><span class="hl">modelagem robusta</span></h2><div class="vz-block rise" style="--i:1"><p class="vz-k">HOT-DECK · IMPUTAÇÃO POR DOADOR</p><div class="vz-li"><div class="vz-dot"></div><p class="vz-t">Sorteia um doador parecido e copia o valor dele</p></div></div><div class="vz-block rise" style="--i:2"><p class="vz-k">KNN · <i>K-NEAREST NEIGHBORS</i></p><div class="vz-li"><div class="vz-dot"></div><p class="vz-t">Acha os <b>k</b> vizinhos mais próximos (<b>k</b> = quantos) e usa a moda ou a média</p></div></div><div class="vz-block rise" style="--i:3"><p class="vz-k">MODELAGEM ROBUSTA</p><div class="vz-li"><div class="vz-dot"></div><p class="vz-t">Um modelo prevê o ausente e repete até os valores pararem de mudar</p></div><div class="vz-li"><div class="vz-dot"></div><p class="vz-t">Ou um algoritmo que tolera ausentes, como o <i>gradient boosting</i> (reforço por gradiente)</p></div></div></div>
+<div class="vz-chart rise" style="--i:2"></div>
+</div>
+<x-embed style="position:absolute;left:1032px;top:128px;width:760px;height:792px"><style>html,body{margin:0;width:100%;height:100%;overflow:hidden;background:transparent}canvas{display:block;width:100%;height:100%}</style><canvas id="c"></canvas><script>
+/* Três técnicas de imputação, cada uma do início aleatório até a convergência: hot-deck, KNN e modelagem robusta (imputação iterativa) */
+var FIX=null,c=document.getElementById('c'),g=c.getContext('2d'),W=760,H=792,K=1;
+function rs(){var D=Math.min(window.devicePixelRatio||1,2),w=c.clientWidth,h=c.clientHeight,S=Math.min(w/W,h/H);c.width=Math.round(w*D);c.height=Math.round(h*D);K=D*S;}
+window.addEventListener('resize',rs);rs();
+var F="'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif",BL='#2942F2',B6='#0D24D9',CY='#0BF4E3',INK='#121728',MU='#4B5168',WA='#E8930C',LN='#B9C1E4',WH='#FFFFFF',PA=1;
+function rnd(s){return function(){s=s+0x6D2B79F5|0;var t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+function cl(x){return 0>x?0:x>1?1:x;}
+function sm(x){x=cl(x);return x*x*(3-2*x);}
+function lp(a,b,k){return a+(b-a)*k;}
+function ds(a,b){return Math.hypot(a[0]-b[0],a[1]-b[1]);}
+function al(a){g.globalAlpha=cl(a)*PA;}
+function tx(s,x,y,z,col,w,a){al(1);g.font=w+' '+z+'px '+F;g.fillStyle=col;g.textAlign=a||'left';g.fillText(s,x,y);}
+function rr(x,y,w,h,r){g.beginPath();g.moveTo(x+r,y);g.arcTo(x+w,y,x+w,y+h,r);g.arcTo(x+w,y+h,x,y+h,r);g.arcTo(x,y+h,x,y,r);g.arcTo(x,y,x+w,y,r);g.closePath();}
+function kg(v){return v.toFixed(1>v?2:1).replace('.',',');}
+function axes(){al(1);g.strokeStyle=INK;g.lineWidth=3;g.setLineDash([]);g.beginPath();g.moveTo(90,120);g.lineTo(90,560);g.lineTo(712,560);g.stroke();tx('peso',102,128,24,MU,'400');tx('idade',710,596,24,MU,'400','right');}
+function shape(x,y,k,a,s){s=s||1;al(a);if(k==0){g.beginPath();g.arc(x,y,11*s,0,6.2832);g.fillStyle=BL;g.fill();}else{rr(x-10*s,y-10*s,20*s,20*s,3*s);g.fillStyle=WA;g.fill();}}
+function hole(x,y,t,a){al(a);g.beginPath();g.arc(x,y,17,0,6.2832);g.fillStyle=WH;g.fill();g.setLineDash([6,5]);g.lineDashOffset=-t*12;g.strokeStyle=INK;g.lineWidth=3;g.stroke();g.setLineDash([]);}
+function got(x,y,k,a){if(0>=a)return;al(a);if(k==0){g.beginPath();g.arc(x,y,17,0,6.2832);g.fillStyle=BL;}else{rr(x-16,y-16,32,32,5);g.fillStyle=WA;}g.fill();g.strokeStyle=CY;g.lineWidth=5;g.stroke();}
+function ring(x,y,r,col,w,a){al(a);g.beginPath();g.arc(x,y,r,0,6.2832);g.strokeStyle=col;g.lineWidth=w;g.stroke();}
+function seg(a,b,col,w,da,a2){al(a2);g.strokeStyle=col;g.lineWidth=w;g.setLineDash(da||[]);g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke();g.setLineDash([]);}
+var TB=[['HOT-DECK',68,170],['KNN',254,110],['MODELAGEM ROBUSTA',380,312]],LEN=[14,16,16],TOT=46;
+function tabs(i,p){for(var j=0;3>j;j++){var b=TB[j];al(1);rr(b[1],26,b[2],50,25);g.fillStyle=j==i?BL:WH;g.fill();if(j==i){al(1);rr(b[1]+18,66,(b[2]-36)*cl(p),5,2.5);g.fillStyle=CY;g.fill();}tx(b[0],b[1]+b[2]/2,60,24,j==i?WH:BL,'700','center');}}
+function cap(n,tt,d){tx('ETAPA '+n+' DE 5',40,640,24,B6,'700');tx(tt,40,680,28,INK,'700');var L=d.split('\n');for(var i=0;L.length>i;i++)tx(L[i],40,718+i*32,24,MU,'400');}
+function stage(u,cuts){var n=1;for(var i=0;cuts.length>i;i++)if(u>=cuts[i])n=i+2;return n;}
+var P=[[170,470,0],[205,420,0],[230,500,0],[260,450,0],[285,395,0],[300,480,0],[320,430,0],[195,520,0],[345,470,0],[255,372,0],[150,410,0],[330,360,0],[470,230,1],[520,270,1],[560,210,1],[600,300,1],[500,330,1],[440,290,1],[620,240,1],[545,350,1],[660,190,1],[400,310,1],[585,170,1],[480,180,1]],T=[375,345],NM=['cat','dog'];
+var DON=[];for(var i=0;P.length>i;i++)if(P[i][0]>250&&410>P[i][0]&&P[i][1]>250&&400>P[i][1])DON.push(i);
+var OX=[130,165,240,280,355,390,425,500,535,575,640,680],ON=[22,-30,8,-18,26,-8,-28,14,-20,24,-12,10],OB=[],MX=[200,330,470,610];
+for(i=0;OX.length>i;i++)OB.push([OX[i],520-0.52*(OX[i]-100)+ON[i]]);
+var CY0=-1,HD,KN,MD;
+function fit(ys){var xs=OX.concat(MX),Y=OB.map(function(p){return p[1];}).concat(ys),n=xs.length,mx=0,my=0,sxy=0,sxx=0,k;for(k=0;n>k;k++){mx+=xs[k]/n;my+=Y[k]/n;}for(k=0;n>k;k++){sxy+=(xs[k]-mx)*(Y[k]-my);sxx+=(xs[k]-mx)*(xs[k]-mx);}var b=sxy/sxx;return [my-b*mx,b];}
+function prep(cy){var R=rnd(cy*7919+13),i,j;
+var ch=DON[Math.floor(R()*DON.length)],hops=[],tt=4.7,d=0.22,last=-1;while(9>tt){var p;do{p=DON[Math.floor(R()*DON.length)];}while(p==last);hops.push([tt,p]);last=p;tt+=d;d*=1.15;}hops[hops.length-1][1]=ch;HD={c:ch,h:hops};
+var D=P.map(function(p){return ds(p,T);}),ord=D.map(function(v,i){return i;}).sort(function(a,b){return D[a]-D[b];}),far=ord.slice(7),sel=[];
+while(3>sel.length){j=far[Math.floor(R()*far.length)];if(0>sel.indexOf(j))sel.push(j);}var st=[sel.slice()];
+for(var s=0;12>s;s++){var mi=0;for(j=1;3>j;j++)if(D[sel[j]]>D[sel[mi]])mi=j;var cand=[];for(j=0;P.length>j;j++)if(0>sel.indexOf(j)&&D[sel[mi]]>D[j])cand.push(j);if(!cand.length)break;var pk=st.length>4?cand.sort(function(a,b){return D[a]-D[b];})[0]:cand[Math.floor(R()*cand.length)];sel=sel.slice();sel[mi]=pk;st.push(sel);}
+var nc=0;for(j=0;3>j;j++)if(P[sel[j]][2]==0)nc++;KN={D:D,st:st,nc:nc,k:2>nc?1:0};
+var gs=[MX.map(function(){return 170+R()*370;})],ln=[],chg=[];for(s=0;8>s;s++){var L=fit(gs[s]);ln.push(L);var nx=MX.map(function(x){return L[0]+L[1]*x;}),m=0;for(j=0;4>j;j++)m+=Math.abs(nx[j]-gs[s][j])/4/11;gs.push(nx);chg.push(m);if(0.1>m)break;}MD={g:gs,l:ln,c:chg};}
+function hot(u){var s=stage(u,[2,4.5,9.5,11.5]),i,gA=sm((u-2)/0.6),hp=null,j;axes();
+al(gA);g.strokeStyle=LN;g.lineWidth=2;g.setLineDash([8,7]);g.beginPath();[250,410,570].forEach(function(x){g.moveTo(x,120);g.lineTo(x,560);});[250,400].forEach(function(y){g.moveTo(90,y);g.lineTo(712,y);});g.stroke();g.setLineDash([]);
+al(sm((u-2.6)/0.6)*0.9);rr(250,250,160,150,6);g.fillStyle='rgba(11,244,227,0.22)';g.fill();g.strokeStyle=B6;g.lineWidth=3;g.stroke();
+for(i=0;P.length>i;i++)shape(P[i][0],P[i][1],P[i][2],DON.indexOf(i)>=0?1:lp(1,0.22,sm((u-2.2)/0.8)));
+for(j=0;HD.h.length>j;j++)if(u>=HD.h[j][0])hp=HD.h[j][1];
+if(hp!==null&&11.5>u){var q=P[hp],fin=u>=HD.h[HD.h.length-1][0];seg(T,q,B6,3,[8,6],0.8);ring(q[0],q[1],fin?24:21,fin?B6:CY,fin?5:6,1);}
+var mv=sm((u-9.6)/1.2),dn=P[HD.c];hole(T[0],T[1],u,1);if(u>9.6&&11>u)shape(lp(dn[0],T[0],mv),lp(dn[1],T[1],mv),dn[2],1,1.2);got(T[0],T[1],dn[2],sm((u-10.7)/0.4));
+var C=[['Registro sem espécie','O ponto tracejado perdeu o valor\nda coluna espécie.'],['Grupo de doadores','Separa registros parecidos: mesma\nfaixa de idade e de peso.'],['Sorteio do doador','Um doador é sorteado dentro do grupo:\no destaque gira até parar em um.'],['Cópia do valor','O registro copia a espécie do\ndoador sorteado: '+NM[dn[2]]+'.'],['Resultado','Um valor real, de um registro parecido.\nOutro sorteio poderia dar outro doador.']];cap(s,C[s-1][0],C[s-1][1]);}
+function knn(u){var s=stage(u,[1.5,5,11,13.5]),i,j,st=KN.st,m=st.length-1,sd=5.4/(m+1),k=Math.min(m,Math.max(0,Math.floor((u-5.2)/sd))),fr=cl((u-5.2-k*sd)/sd),A=st[k],B=st[Math.min(m,k+1)],tr=sm((fr-0.35)/0.45);axes();
+var ang=P.map(function(p,i){return [Math.atan2(p[1]-T[1],p[0]-T[0]),i];}).sort(function(a,b){return a[0]-b[0];});
+if(u>1.5&&5.6>u)for(j=0;ang.length>j;j++){var a0=1.6+j*3.2/24;if(u>a0)seg(T,P[ang[j][1]],B6,2,null,0.3*sm((u-a0)/0.2)*(1-sm((u-5)/0.5)));}
+var fin=u>=5.2+m*sd,inS=u>=5;
+function rad(S){var r=0;for(var q=0;3>q;q++)r=Math.max(r,KN.D[S[q]]);return r+16;}
+if(inS){var R0=rad(A),R1=rad(B),rd=k==m?R0:lp(R0,R1,tr);al(sm((u-5)/0.4));g.beginPath();g.arc(T[0],T[1],rd,0,6.2832);g.fillStyle='rgba(11,244,227,0.16)';g.fill();ring(T[0],T[1],rd,CY,4,sm((u-5)/0.4));}
+for(i=0;P.length>i;i++)shape(P[i][0],P[i][1],P[i][2],inS?0.55:1);
+if(inS){for(j=0;3>j;j++){var ia=A[j],out=k!=m&&B.indexOf(ia)<0,aa=out?1-tr:1;seg(T,P[ia],B6,3,[8,6],aa*sm((u-5)/0.4));shape(P[ia][0],P[ia][1],P[ia][2],1);ring(P[ia][0],P[ia][1],22,B6,4,aa*sm((u-5)/0.4));
+var ib=B[j];if(k!=m&&A.indexOf(ib)<0){var e=[lp(T[0],P[ib][0],tr),lp(T[1],P[ib][1],tr)];seg(T,e,B6,3,[8,6],tr);shape(P[ib][0],P[ib][1],P[ib][2],1);ring(P[ib][0],P[ib][1],22,CY,5,tr);}}}
+hole(T[0],T[1],u,1);got(T[0],T[1],KN.k,sm((u-12.4)/0.5));
+var nc=KN.nc,vt=nc+' cat × '+(3-nc)+' dog',C=[['Registro sem espécie','O ponto tracejado precisa de uma espécie.\nVamos usar k = 3.'],['Medir as distâncias','Calcula a distância do registro até\ncada um dos outros pontos.'],[fin?'Convergiu':'Busca dos 3 mais próximos',fin?'Nenhum ponto de fora está mais perto\nque os 3 escolhidos: iteração '+m+'.':'Começa com 3 vizinhos ao acaso e troca o\nmais distante por um mais perto: iteração '+(k+1)+'.'],['Votação',vt+': a maioria decide a espécie.'],['Resultado','O registro recebe '+NM[KN.k]+'. Com números, seria a\nmédia dos 3 vizinhos.']];cap(s,C[s-1][0],C[s-1][1]);}
+function mdl(u){var s=stage(u,[2.2,4,13,14.5]),i,j,G=MD.g,Ls=MD.l,m=MD.c.length,sd=9/m,k=Math.min(m,Math.floor((u-4)/sd)),fr=cl((u-4-k*sd)/sd),pm=sm(fr/0.45),lm=sm((fr-0.5)/0.45),L,ys;axes();
+if(4>u){ys=G[0];L=Ls[0];}else if(k>=m){ys=G[m];L=Ls[m-1];}else{ys=G[k].map(function(y,q){return lp(y,G[k+1][q],pm);});L=k+1>=m?Ls[k]:[lp(Ls[k][0],Ls[k+1][0],lm),lp(Ls[k][1],Ls[k+1][1],lm)];}
+var dw=sm((u-2.3)/1.2);if(u>2.2){al(1);g.strokeStyle=B6;g.lineWidth=4;g.beginPath();g.moveTo(100,L[0]+L[1]*100);var xe=lp(100,700,dw);g.lineTo(xe,L[0]+L[1]*xe);g.stroke();}
+for(i=0;OB.length>i;i++)shape(OB[i][0],OB[i][1],0,1);
+var cv=u>=13;for(j=0;4>j;j++){var a=sm((u-0.3-j*0.3)/0.4);if(!cv){al(a);g.beginPath();g.arc(MX[j],ys[j],14,0,6.2832);g.fillStyle=WH;g.fill();g.setLineDash([6,5]);g.lineDashOffset=-u*12;g.strokeStyle=INK;g.lineWidth=3;g.stroke();g.setLineDash([]);}else{al(1);g.beginPath();g.arc(MX[j],ys[j],14,0,6.2832);g.fillStyle=CY;g.fill();g.strokeStyle=B6;g.lineWidth=4;g.stroke();}}
+var dn=4>u?0:Math.min(m,k+(pm>=1?1:0));if(u>4){tx('mudança média',470,446,24,MU,'400');var mx=MD.c[0];for(j=0;dn>j;j++){var h=Math.max(2,66*MD.c[j]/mx);al(1);rr(470+j*26,532-h,18,h,3);g.fillStyle=0.1>MD.c[j]?CY:BL;g.fill();}al(1);g.strokeStyle=INK;g.lineWidth=2;g.beginPath();g.moveTo(466,533);g.lineTo(470+8*26,533);g.stroke();}
+var ci=Math.max(1,dn),C=[['Chute inicial aleatório','4 registros sem peso recebem valores ao\nacaso (círculos tracejados), só para começar.'],['Treinar o modelo','Uma regressão aprende o peso a partir\nda idade, usando todos os pontos.'],[k>=m?'Convergiu':'Prever e treinar de novo','Iteração '+ci+': os ausentes vão para a reta, a reta\né refeita. Mudança média: '+kg(MD.c[ci-1])+' kg.'],['Convergiu','A mudança ficou abaixo de 0,1 kg\nem '+m+' iterações.'],['Resultado','Os valores imputados pararam de mudar:\no modelo e os dados concordam.']];cap(s,C[s-1][0],C[s-1][1]);}
+function draw(t){var cy=Math.floor(t/TOT),r=t-cy*TOT,i=0;if(cy!=CY0){prep(cy);CY0=cy;}while(r>=LEN[i]){r-=LEN[i];i++;}g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,c.width,c.height);g.setTransform(K,0,0,K,0,0);PA=1;tabs(i,r/LEN[i]);PA=Math.min(sm(r/0.5),sm((LEN[i]-r)/0.5));[hot,knn,mdl][i](r);PA=1;g.globalAlpha=1;}
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches,t0=performance.now();
+function frame(now){draw(FIX!==null?FIX:Math.max(0,(now-t0)/1000));requestAnimationFrame(frame);}
+if(reduce)draw(5.4+14+9);else requestAnimationFrame(frame);
+</script></x-embed>
+<div class="foot"><p class="ft">Ciência de dados · Aprendizado de Máquina</p><p class="pg"></p></div>
+<aside>Três técnicas que olham para registros parecidos, e a animação mostra cada uma do começo até a convergência, em sequência. Hot-deck: o registro tracejado perdeu a espécie; separamos um grupo de doadores parecidos, na mesma faixa de idade e de peso; um doador é sorteado (o destaque gira até parar) e o registro copia o valor dele. É um valor real e plausível, mas outro sorteio pode dar outro doador. KNN com k = 3: medimos a distância do registro a todos os pontos; a busca começa com três vizinhos ao acaso e, a cada iteração, troca o mais distante por um mais perto, e o círculo encolhe até que nenhum ponto de fora esteja mais perto. Aí a maioria vota a espécie; com números, seria a média dos vizinhos. Modelagem robusta, na forma de imputação iterativa: os pesos ausentes começam com chutes aleatórios, uma regressão aprende o peso a partir da idade, os ausentes são previstos de novo, a reta é refeita, e isso se repete até a mudança média ficar abaixo de 0,1 kg. A outra opção é usar algoritmos que toleram ausentes, como implementações de gradient boosting. No scikit-learn: KNNImputer e IterativeImputer. A cada volta da animação os sorteios mudam.</aside>
+</section>

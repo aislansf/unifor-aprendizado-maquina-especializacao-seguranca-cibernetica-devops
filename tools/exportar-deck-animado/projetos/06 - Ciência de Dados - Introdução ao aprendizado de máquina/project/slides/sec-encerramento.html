@@ -1,0 +1,33 @@
+<section id="sec-encerramento" class="divider" data-transition="fade">
+<x-embed style="position:absolute;left:940px;top:120px;width:880px;height:840px"><style>html,body{margin:0;width:100%;height:100%;overflow:hidden;background:transparent}canvas{display:block;width:100%;height:100%}</style><canvas id="c"></canvas><script>var c=document.getElementById('c'),g=c.getContext('2d'),W=0,H=0,D=1;
+function rs(){D=Math.min(window.devicePixelRatio||1,2);W=c.clientWidth;H=c.clientHeight;c.width=Math.round(W*D);c.height=Math.round(H*D);g.setTransform(D,0,0,D,0,0);}
+window.addEventListener('resize',rs);rs();
+var cam={fov:40,dist:7,yaw:0,pitch:0.3,cx:0.5,cy:0.5};
+function P(x,y,z){var cy=Math.cos(cam.yaw),sy=Math.sin(cam.yaw),X=x*cy+z*sy,Z=-x*sy+z*cy;var cp=Math.cos(cam.pitch),sp=Math.sin(cam.pitch),Y=y*cp-Z*sp;Z=y*sp+Z*cp;var d=cam.dist-Z;if(0.2>d)return null;var f=(H*0.5)/Math.tan(cam.fov*Math.PI/360)/d;return [W*cam.cx+X*f,H*cam.cy-Y*f,d,f];}
+function camPos(){var cy=Math.cos(cam.yaw),sy=Math.sin(cam.yaw),cp=Math.cos(cam.pitch),sp=Math.sin(cam.pitch);return [-cam.dist*cp*sy,cam.dist*sp,cam.dist*cp*cy];}
+function rnd(s){return function(){s=s+0x6D2B79F5|0;var t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+function gauss(R){var u=R()||1e-6,v=R();return Math.sqrt(-2*Math.log(u))*Math.cos(6.2832*v);}
+function fog(d,a,b){var k=(d-a)/(b-a);k=Math.max(0,Math.min(1,k));return 1-0.78*k;}
+function rgba(cl,a){return 'rgba('+cl[0]+','+cl[1]+','+cl[2]+','+a.toFixed(3)+')';}
+function mix(a,b,k){return [Math.round(a[0]+(b[0]-a[0])*k),Math.round(a[1]+(b[1]-a[1])*k),Math.round(a[2]+(b[2]-a[2])*k)];}
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches,t0=performance.now();
+function frame(now){var t=Math.max(0,(now-t0)/1000);g.clearRect(0,0,W,H);draw(t);requestAnimationFrame(frame);}
+function start(still){if(reduce){g.clearRect(0,0,W,H);draw(still);}else requestAnimationFrame(frame);}
+/* Gráfico de linhas em 3D: cinco séries em profundidade ondulam enquanto a câmera passeia */
+var COL=[[150,165,255],[190,200,255],[255,255,255],[120,240,232],[11,244,227]],i,k;
+cam.fov=36;cam.dist=9;cam.pitch=0.4;cam.cy=0.56;
+function draw(t){cam.yaw=-0.45+Math.sin(t*0.12)*0.45;var a0=cam.dist-4,b0=cam.dist+4,q,q2;
+g.strokeStyle='rgba(255,255,255,0.16)';g.lineWidth=1.5;
+for(k=0;7>k;k++){q=P(-3,0,-2.4+k*0.8);q2=P(3,0,-2.4+k*0.8);if(q)if(q2){g.beginPath();g.moveTo(q[0],q[1]);g.lineTo(q2[0],q2[1]);g.stroke();}}
+for(k=0;5>k;k++){var z=-2+k,first=1;g.beginPath();
+for(i=0;60>=i;i++){var x=-3+i*0.1,y=0.6+0.45*Math.sin(x*1.3+t*0.9+k*0.8)+0.2*Math.sin(x*3.1-t*0.6+k);q=P(x,y,z);if(!q)continue;if(first){g.moveTo(q[0],q[1]);first=0;}else g.lineTo(q[0],q[1]);}
+q=P(0,0.6,z);g.strokeStyle=rgba(COL[k],q?fog(q[2],a0,b0):0.5);g.lineWidth=5;g.stroke();}
+}
+start(2);
+</script></x-embed>
+<p class="divnum rise">06</p>
+<h2 class="divtitle rise" style="--i:1">Encerramento</h2>
+<p class="divsub rise" style="--i:2">Resumo, dúvidas e plano de ação</p>
+<div class="foot foot-dark"><p class="ft">Ciência de dados · Aprendizado de Máquina</p><p class="pg"></p></div>
+<aside>Início do encerramento: resumo, dúvidas e plano de ação. As linhas em 3D lembram as séries que os modelos aprendem a acompanhar.</aside>
+</section>

@@ -1,0 +1,2001 @@
+cliente_id,idade,renda_mensal,localidade,canal,pagamento,usa_app,fidelidade,visitas_mes,ticket_medio,cupons_usados,reclamacoes,dias_ultima_compra,satisfacao,abandonou
+1,45,6690.0,Maracanaú,Loja,Débito,Não,Sim,10,89.09,3,1,2,Satisfeito,Não
+2,63,2290.0,Fortaleza,WhatsApp,Crédito,Não,Não,7,94.49,1,1,13,Neutro,Não
+3,47,5160.0,Aquiraz,Site,Débito,Não,Não,2,118.02,2,0,10,Satisfeito,Não
+4,55,3960.0,Caucaia,Loja,Débito,Sim,Sim,3,132.21,5,1,3,Neutro,Não
+5,52,3840.0,Caucaia,App,Crédito,Sim,Não,4,178.08,4,2,10,Neutro,Não
+6,52,5390.0,Aquiraz,Loja,Dinheiro,Não,Sim,11,139.7,2,1,1,Neutro,Não
+7,24,6220.0,Aquiraz,App,Crédito,Sim,Não,2,137.26,0,0,4,Muito satisfeito,Não
+8,58,3130.0,Fortaleza,WhatsApp,Débito,Não,Não,5,207.29,4,3,11,Muito insatisfeito,Não
+9,50,6540.0,Eusébio,Loja,Crédito,Não,Sim,7,72.2,3,1,3,Neutro,Não
+10,25,5230.0,Fortaleza,App,Crédito,Sim,Não,4,235.94,0,1,15,Neutro,Sim
+11,33,5570.0,Maracanaú,App,Crédito,Sim,Não,2,47.65,2,0,3,Satisfeito,Sim
+12,37,2300.0,Caucaia,App,Pix,Sim,Não,3,122.75,1,1,6,Insatisfeito,Não
+13,66,1460.0,Aquiraz,Loja,Pix,Não,Sim,3,82.12,4,0,4,Muito satisfeito,Não
+14,62,4000.0,Maracanaú,Loja,Débito,Sim,Não,3,131.93,0,0,28,Neutro,Sim
+15,41,5740.0,Fortaleza,Loja,Débito,Sim,Sim,6,110.26,5,0,6,Neutro,Não
+16,34,4820.0,Eusébio,Loja,Pix,Não,Não,7,86.66,2,1,2,Insatisfeito,Não
+17,29,5440.0,Fortaleza,App,Pix,Sim,Sim,3,75.53,3,0,13,Satisfeito,Não
+18,29,3950.0,Caucaia,Loja,Débito,Não,Não,1,155.7,1,0,10,Satisfeito,Sim
+19,33,4570.0,Fortaleza,Loja,Débito,Não,Não,2,76.9,3,0,14,Satisfeito,Não
+20,35,5160.0,Fortaleza,Loja,Débito,Não,Não,4,210.5,4,0,11,Muito insatisfeito,Não
+21,49,1950.0,Eusébio,WhatsApp,Pix,Não,Não,3,96.33,3,0,6,Muito insatisfeito,Não
+22,39,1440.0,Caucaia,WhatsApp,Dinheiro,Não,Não,3,91.74,0,0,3,Muito satisfeito,Não
+23,27,5300.0,Fortaleza,Loja,Débito,Não,Não,2,72.88,5,0,38,Muito satisfeito,Sim
+24,49,4010.0,Caucaia,Loja,Pix,Não,Não,6,138.86,2,1,7,Muito insatisfeito,Não
+25,45,2870.0,Fortaleza,Loja,Débito,Não,Não,2,107.52,1,1,8,Satisfeito,Sim
+26,30,4210.0,Fortaleza,App,Pix,Sim,Não,10,107.54,1,0,4,Satisfeito,Não
+27,36,6880.0,Fortaleza,Loja,Crédito,Não,Não,8,291.83,1,0,1,Insatisfeito,Não
+28,56,4830.0,Maracanaú,Loja,Pix,Sim,Não,6,83.35,4,1,2,Insatisfeito,Não
+29,44,10050.0,Caucaia,Loja,Débito,Não,Sim,2,129.5,2,0,9,Satisfeito,Não
+30,43,3290.0,Caucaia,App,Pix,Sim,Não,4,137.61,2,0,6,Satisfeito,Não
+31,35,3950.0,Fortaleza,Loja,Débito,Não,Sim,5,173.21,4,0,8,Satisfeito,Não
+32,26,3040.0,Maracanaú,WhatsApp,Crédito,Sim,Não,5,215.63,0,0,8,Neutro,Não
+33,38,4680.0,Fortaleza,Loja,Débito,Sim,Sim,2,251.84,3,0,7,Muito satisfeito,Não
+34,54,3760.0,Fortaleza,Loja,Dinheiro,Não,Sim,5,79.95,3,0,4,Satisfeito,Não
+35,53,1620.0,Maracanaú,Loja,Débito,Não,Não,3,151.12,1,1,10,Neutro,Não
+36,58,4330.0,Fortaleza,Loja,Débito,Não,Não,3,117.97,0,0,4,Insatisfeito,Não
+37,71,1870.0,Fortaleza,App,Débito,Sim,Sim,4,150.19,2,1,11,Satisfeito,Não
+38,51,5060.0,Fortaleza,Loja,Débito,Não,Não,2,101.2,0,0,22,Neutro,Sim
+39,53,7210.0,Fortaleza,Loja,Crédito,Não,Sim,10,119.01,4,2,6,Insatisfeito,Não
+40,39,3560.0,Fortaleza,WhatsApp,Pix,Não,Não,5,146.38,0,1,5,Insatisfeito,Não
+41,46,2850.0,Fortaleza,Loja,Pix,Não,Não,4,172.1,1,0,14,Muito satisfeito,Não
+42,50,3680.0,Fortaleza,Loja,Débito,Não,Não,4,190.55,3,0,13,Satisfeito,Não
+43,35,2820.0,Fortaleza,App,Crédito,Sim,Não,6,185.58,2,0,12,Muito satisfeito,Não
+44,52,5670.0,Fortaleza,App,Débito,Sim,Não,3,76.32,1,0,36,Satisfeito,Sim
+45,36,1410.0,Fortaleza,App,Crédito,Sim,Não,5,77.93,3,0,2,Muito satisfeito,Não
+46,43,9230.0,Fortaleza,Loja,Pix,Não,Sim,8,148.2,3,0,2,Neutro,Não
+47,37,3710.0,Eusébio,Loja,Pix,Não,Não,2,132.06,3,0,18,Insatisfeito,Não
+48,46,2910.0,Caucaia,Loja,Débito,Sim,Sim,4,114.48,2,0,2,Muito satisfeito,Não
+49,64,2730.0,Caucaia,Loja,Débito,Não,Não,3,105.25,1,0,5,Neutro,Não
+50,51,3970.0,Maracanaú,Loja,Dinheiro,Não,Não,1,99.33,0,1,19,Satisfeito,Sim
+51,44,5120.0,Eusébio,Loja,Débito,Sim,Sim,3,154.39,2,0,4,Satisfeito,Não
+52,18,2370.0,Fortaleza,Loja,Débito,Não,Não,3,150.55,1,0,21,Satisfeito,Sim
+53,46,3080.0,Caucaia,Loja,Débito,Sim,Sim,3,141.03,2,0,2,Satisfeito,Não
+54,29,1810.0,Aquiraz,Loja,Débito,Sim,Não,2,85.79,1,0,4,Satisfeito,Não
+55,65,2740.0,Fortaleza,App,Débito,Sim,Sim,3,130.5,1,1,17,Insatisfeito,Não
+56,38,3460.0,Maracanaú,Site,Pix,Não,Não,3,95.27,2,1,12,Insatisfeito,Não
+57,26,6250.0,Aquiraz,Loja,Crédito,Não,Não,6,64.37,1,0,10,Neutro,Não
+58,31,4570.0,Eusébio,App,Crédito,Sim,Sim,8,187.63,2,1,6,Neutro,Não
+59,46,2970.0,Fortaleza,Site,Pix,Não,Não,4,60.45,0,0,6,Satisfeito,Não
+60,18,7390.0,Fortaleza,Loja,Crédito,Não,Não,3,244.97,0,0,7,Satisfeito,Não
+61,40,2630.0,Fortaleza,WhatsApp,Crédito,Sim,Não,3,94.8,6,0,5,Satisfeito,Não
+62,47,2880.0,Fortaleza,App,Pix,Sim,Não,3,78.29,1,1,35,Insatisfeito,Sim
+63,50,6810.0,Eusébio,WhatsApp,Crédito,Não,Sim,4,221.05,0,1,11,Neutro,Não
+64,37,2610.0,Maracanaú,Loja,Dinheiro,Sim,Não,2,119.12,2,0,28,Neutro,Sim
+65,29,3870.0,Fortaleza,Site,Débito,Não,Não,3,97.38,4,0,15,Neutro,Não
+66,55,4700.0,Fortaleza,Loja,Pix,Não,Sim,6,90.74,4,0,5,Satisfeito,Não
+67,48,3910.0,Caucaia,Loja,Pix,Não,Não,4,97.13,1,0,10,Satisfeito,Não
+68,34,8970.0,Eusébio,Loja,Débito,Não,Não,5,115.43,2,0,4,Muito satisfeito,Não
+69,44,2120.0,Fortaleza,Loja,Crédito,Não,Sim,3,101.47,2,2,34,Neutro,Não
+70,39,7680.0,Caucaia,WhatsApp,Crédito,Não,Sim,2,220.16,5,0,5,Muito satisfeito,Não
+71,51,2980.0,Caucaia,Loja,Crédito,Sim,Não,1,66.32,0,0,16,Satisfeito,Não
+72,29,1780.0,Eusébio,App,Crédito,Sim,Não,5,117.99,1,0,2,Satisfeito,Não
+73,25,5520.0,Fortaleza,WhatsApp,Débito,Não,Não,2,206.25,1,0,9,Neutro,Não
+74,46,3220.0,Fortaleza,Loja,Crédito,Sim,Sim,5,27.57,3,0,2,Muito satisfeito,Não
+75,49,7010.0,Fortaleza,Loja,Crédito,Não,Não,3,100.74,0,1,29,Insatisfeito,Sim
+76,36,5540.0,Fortaleza,Loja,Crédito,Sim,Não,9,177.71,1,0,2,Neutro,Não
+77,40,2380.0,Fortaleza,Loja,Pix,Não,Não,4,150.42,1,1,15,Insatisfeito,Não
+78,21,3330.0,Fortaleza,App,Débito,Sim,Não,6,89.44,0,0,4,Insatisfeito,Não
+79,25,3640.0,Fortaleza,App,Crédito,Sim,Não,3,109.19,0,0,6,Satisfeito,Não
+80,42,2770.0,Fortaleza,Loja,Pix,Sim,Não,2,71.25,3,0,22,Satisfeito,Não
+81,38,3680.0,Fortaleza,Loja,Débito,Sim,Sim,8,173.65,2,0,15,Neutro,Não
+82,49,5740.0,Fortaleza,App,Crédito,Sim,Sim,3,155.59,6,0,3,Muito satisfeito,Não
+83,37,3100.0,Caucaia,Loja,Débito,Não,Sim,9,91.37,2,0,6,Satisfeito,Não
+84,50,2590.0,Fortaleza,Loja,Pix,Não,Sim,6,63.43,6,0,4,Satisfeito,Não
+85,25,6010.0,Fortaleza,WhatsApp,Pix,Não,Não,2,121.66,0,0,19,Insatisfeito,Sim
+86,44,4590.0,Aquiraz,App,Crédito,Sim,Não,4,102.59,1,0,14,Neutro,Não
+87,40,2330.0,Fortaleza,WhatsApp,Pix,Sim,Não,4,67.56,2,0,4,Muito satisfeito,Não
+88,33,3070.0,Fortaleza,Loja,Crédito,Sim,Não,7,215.11,0,1,8,Satisfeito,Não
+89,46,5190.0,Maracanaú,Loja,Crédito,Não,Não,3,103.28,1,0,17,Satisfeito,Sim
+90,43,2830.0,Caucaia,Loja,Débito,Não,Sim,2,75.91,3,0,27,Neutro,Não
+91,29,1440.0,Fortaleza,Site,Crédito,Não,Sim,7,101.19,1,1,3,Satisfeito,Não
+92,55,5140.0,Eusébio,Loja,Dinheiro,Não,Não,2,136.76,0,0,9,Neutro,Não
+93,69,5280.0,Maracanaú,Loja,Débito,Sim,Sim,5,87.72,4,0,3,Satisfeito,Não
+94,32,1900.0,Caucaia,Loja,Crédito,Não,Sim,4,82.38,1,1,2,Neutro,Não
+95,39,5120.0,Fortaleza,Loja,Débito,Não,Sim,5,78.74,3,0,2,Satisfeito,Não
+96,42,5590.0,Fortaleza,Loja,Débito,Não,Sim,6,164.02,2,0,8,Neutro,Não
+97,51,5440.0,Eusébio,Loja,Crédito,Não,Não,6,94.3,2,1,1,Muito insatisfeito,Não
+98,51,2860.0,Aquiraz,Loja,Dinheiro,Não,Sim,3,81.17,3,0,6,Muito satisfeito,Não
+99,47,5540.0,Fortaleza,App,Pix,Sim,Não,4,76.63,1,1,12,Neutro,Não
+100,55,3570.0,Fortaleza,Loja,Débito,Não,Não,5,85.09,2,1,7,Neutro,Não
+101,36,2650.0,Caucaia,Loja,Débito,Não,Não,6,102.95,4,1,5,Insatisfeito,Não
+102,38,2370.0,Fortaleza,Loja,Pix,Não,Sim,8,118.13,2,2,5,Insatisfeito,Não
+103,48,6970.0,Fortaleza,Loja,Pix,Não,Sim,7,85.11,2,1,2,Neutro,Não
+104,40,1910.0,Eusébio,Loja,Pix,Não,Não,3,86.78,0,0,6,Satisfeito,Não
+105,34,5390.0,Fortaleza,Loja,Pix,Não,Sim,5,177.62,6,0,4,Neutro,Não
+106,39,2610.0,Caucaia,WhatsApp,Crédito,Sim,Sim,4,156.9,2,1,5,Neutro,Não
+107,41,5310.0,Caucaia,Loja,Crédito,Não,Não,3,115.7,2,0,11,Satisfeito,Não
+108,18,6320.0,Maracanaú,Site,Crédito,Não,Sim,4,122.52,1,0,13,Satisfeito,Não
+109,28,1830.0,Fortaleza,App,Pix,Sim,Sim,2,106.92,6,0,10,Muito satisfeito,Não
+110,44,3720.0,Fortaleza,Loja,Débito,Não,Não,3,50.55,3,1,7,Neutro,Não
+111,52,10250.0,Fortaleza,Loja,Crédito,Não,Não,2,171.96,1,0,36,Satisfeito,Sim
+112,47,6390.0,Caucaia,Loja,Débito,Não,Sim,4,94.79,4,1,3,Satisfeito,Não
+113,52,2530.0,Eusébio,Loja,Débito,Sim,Sim,9,93.58,0,0,3,Muito satisfeito,Não
+114,39,3690.0,Caucaia,Loja,Crédito,Não,Não,2,141.47,2,0,14,Neutro,Não
+115,18,5710.0,Fortaleza,Loja,Crédito,Sim,Não,10,120.73,5,0,15,Insatisfeito,Não
+116,43,2590.0,Fortaleza,Loja,Crédito,Não,Não,8,136.65,1,0,6,Muito satisfeito,Não
+117,38,3680.0,Caucaia,Loja,Pix,Sim,Sim,2,122.26,2,1,17,Neutro,Não
+118,48,3160.0,Fortaleza,Loja,Pix,Sim,Sim,4,87.82,4,0,6,Satisfeito,Não
+119,48,1960.0,Caucaia,Loja,Crédito,Sim,Não,7,113.77,2,0,2,Neutro,Não
+120,34,4030.0,Caucaia,Loja,Débito,Não,Sim,5,129.17,0,0,4,Neutro,Não
+121,53,3500.0,Fortaleza,Site,Pix,Não,Sim,7,92.71,1,0,4,Muito satisfeito,Não
+122,55,2210.0,Fortaleza,Loja,Pix,Sim,Sim,2,77.7,4,1,10,Satisfeito,Não
+123,38,2600.0,Fortaleza,Loja,Pix,Não,Não,2,120.92,0,0,16,Satisfeito,Sim
+124,53,3330.0,Eusébio,Loja,Pix,Não,Sim,2,88.89,2,1,11,Muito insatisfeito,Não
+125,36,4630.0,Caucaia,App,Crédito,Sim,Sim,8,105.09,4,0,2,Satisfeito,Não
+126,50,3590.0,Caucaia,Loja,Pix,Não,Sim,4,145.73,0,0,1,Satisfeito,Não
+127,42,5900.0,Maracanaú,Loja,Débito,Não,Sim,11,116.41,1,0,1,Satisfeito,Não
+128,19,5600.0,Eusébio,Loja,Pix,Não,Sim,6,160.7,1,0,4,Satisfeito,Não
+129,48,4030.0,Fortaleza,Loja,Débito,Não,Sim,4,105.71,3,1,5,Muito satisfeito,Não
+130,41,4180.0,Fortaleza,Loja,Débito,Sim,Não,3,177.36,1,0,16,Neutro,Não
+131,29,5480.0,Fortaleza,App,Dinheiro,Sim,Não,2,181.93,3,0,6,Insatisfeito,Sim
+132,46,3180.0,Fortaleza,Loja,Débito,Sim,Não,4,177.99,3,0,6,Neutro,Não
+133,43,7390.0,Fortaleza,Loja,Débito,Não,Sim,7,48.15,7,0,2,Satisfeito,Não
+134,54,3700.0,Fortaleza,Loja,Pix,Não,Não,5,69.8,1,0,6,Insatisfeito,Não
+135,45,2830.0,Maracanaú,Site,Pix,Não,Não,13,74.9,7,2,5,Satisfeito,Não
+136,33,2070.0,Fortaleza,Loja,Crédito,Não,Não,7,82.81,2,0,3,Neutro,Não
+137,35,2690.0,Caucaia,Loja,Débito,Não,Não,3,147.32,0,1,13,Muito satisfeito,Não
+138,54,4810.0,Eusébio,Loja,Débito,Não,Sim,3,96.86,3,0,9,Satisfeito,Não
+139,45,3720.0,Eusébio,WhatsApp,Débito,Não,Não,3,157.67,1,1,13,Satisfeito,Não
+140,37,5180.0,Maracanaú,Loja,Pix,Não,Não,8,73.22,5,0,7,Neutro,Não
+141,18,5530.0,Fortaleza,Site,Pix,Não,Não,4,167.85,0,0,36,Neutro,Sim
+142,30,2990.0,Fortaleza,Loja,Débito,Não,Não,3,105.02,1,1,14,Neutro,Não
+143,51,3040.0,Fortaleza,Loja,Crédito,Não,Sim,5,68.96,1,0,12,Satisfeito,Sim
+144,52,2810.0,Caucaia,App,Crédito,Sim,Não,3,62.78,3,0,13,Satisfeito,Não
+145,63,4730.0,Fortaleza,WhatsApp,Dinheiro,Não,Não,3,46.02,0,1,3,Neutro,Não
+146,48,3280.0,Fortaleza,Loja,Débito,Não,Sim,5,156.51,2,0,7,Satisfeito,Não
+147,18,5590.0,Fortaleza,WhatsApp,Pix,Não,Não,1,114.01,0,1,25,Neutro,Sim
+148,46,6120.0,Eusébio,Site,Pix,Não,Não,3,88.68,1,0,31,Neutro,Sim
+149,52,2900.0,Fortaleza,App,Débito,Sim,Não,1,111.23,1,0,7,Muito satisfeito,Sim
+150,61,4590.0,Aquiraz,Loja,Pix,Não,Não,6,108.14,1,0,11,Neutro,Não
+151,36,6690.0,Maracanaú,App,Pix,Sim,Sim,6,114.29,2,0,4,Satisfeito,Não
+152,44,2120.0,Fortaleza,Loja,Crédito,Não,Não,8,77.17,2,1,11,Neutro,Não
+153,59,1980.0,Eusébio,Loja,Dinheiro,Não,Não,6,132.85,2,0,6,Satisfeito,Não
+154,32,2910.0,Fortaleza,App,Débito,Sim,Não,8,139.07,1,0,21,Satisfeito,Não
+155,43,4120.0,Fortaleza,Loja,Débito,Não,Sim,5,60.0,2,2,7,Neutro,Não
+156,46,2340.0,Fortaleza,Loja,Pix,Sim,Não,3,66.45,0,0,7,Neutro,Não
+157,29,5150.0,Fortaleza,WhatsApp,Débito,Não,Não,3,83.05,1,2,19,Insatisfeito,Sim
+158,24,1900.0,Eusébio,Loja,Dinheiro,Não,Sim,4,72.02,3,0,2,Satisfeito,Não
+159,39,2250.0,Fortaleza,WhatsApp,Crédito,Sim,Sim,4,111.66,5,0,9,Satisfeito,Não
+160,34,8160.0,Fortaleza,Loja,Pix,Não,Sim,3,105.84,0,1,4,Neutro,Não
+161,44,6700.0,Fortaleza,Loja,Débito,Não,Não,4,69.47,1,0,9,Satisfeito,Não
+162,64,3980.0,Fortaleza,Site,Crédito,Não,Sim,4,146.32,6,0,2,Muito satisfeito,Não
+163,40,1410.0,Fortaleza,WhatsApp,Débito,Não,Sim,5,52.74,0,0,6,Satisfeito,Não
+164,59,3930.0,Aquiraz,WhatsApp,Pix,Não,Sim,3,79.23,3,0,4,Muito satisfeito,Não
+165,47,7360.0,Maracanaú,Loja,Pix,Sim,Não,8,150.38,1,0,10,Neutro,Não
+166,29,4940.0,Fortaleza,Loja,Débito,Não,Não,5,109.45,1,1,13,Neutro,Não
+167,27,3270.0,Maracanaú,App,Pix,Sim,Não,3,242.89,0,1,13,Neutro,Não
+168,23,4300.0,Eusébio,App,Pix,Sim,Sim,4,90.24,1,0,7,Satisfeito,Não
+169,33,4540.0,Fortaleza,Loja,Crédito,Não,Não,5,80.96,2,0,11,Neutro,Não
+170,32,2130.0,Maracanaú,Loja,Pix,Não,Sim,12,98.52,3,0,2,Neutro,Não
+171,45,3590.0,Fortaleza,Loja,Pix,Não,Sim,3,84.06,1,0,7,Satisfeito,Não
+172,53,4270.0,Eusébio,Loja,Débito,Não,Não,7,168.22,2,1,9,Insatisfeito,Não
+173,23,2840.0,Fortaleza,Loja,Pix,Não,Sim,3,131.41,4,1,11,Neutro,Sim
+174,20,3110.0,Maracanaú,Loja,Débito,Não,Não,9,178.99,1,0,7,Insatisfeito,Não
+175,35,2250.0,Caucaia,Loja,Dinheiro,Não,Não,1,106.45,2,0,8,Satisfeito,Não
+176,36,2300.0,Caucaia,Site,Crédito,Sim,Não,7,108.33,4,0,10,Insatisfeito,Não
+177,46,5000.0,Aquiraz,Loja,Crédito,Não,Sim,4,123.1,2,1,7,Insatisfeito,Não
+178,55,4260.0,Caucaia,Loja,Crédito,Sim,Não,5,82.86,1,1,2,Muito satisfeito,Não
+179,32,6550.0,Eusébio,Loja,Débito,Não,Sim,4,91.73,3,0,7,Neutro,Não
+180,18,2610.0,Caucaia,App,Débito,Sim,Não,2,214.26,2,0,5,Satisfeito,Não
+181,27,1880.0,Caucaia,Site,Débito,Não,Sim,6,86.57,9,0,8,Insatisfeito,Não
+182,27,2570.0,Caucaia,WhatsApp,Pix,Não,Sim,4,100.18,3,1,9,Muito satisfeito,Não
+183,33,7200.0,Fortaleza,Loja,Débito,Não,Sim,5,118.79,7,0,4,Neutro,Não
+184,37,5710.0,Fortaleza,Site,Débito,Não,Não,2,98.75,2,0,4,Neutro,Não
+185,56,5360.0,Caucaia,Loja,Dinheiro,Não,Sim,3,204.48,2,0,23,Neutro,Não
+186,42,3190.0,Eusébio,Loja,Pix,Não,Sim,5,85.79,1,0,1,Muito satisfeito,Não
+187,26,2990.0,Aquiraz,App,Débito,Sim,Não,5,94.7,3,0,2,Satisfeito,Não
+188,38,8450.0,Eusébio,Loja,Crédito,Não,Sim,11,63.23,3,0,4,Neutro,Não
+189,40,2940.0,Caucaia,Loja,Débito,Não,Sim,8,196.41,4,0,5,Insatisfeito,Não
+190,18,2580.0,Fortaleza,App,Pix,Sim,Sim,4,94.69,1,0,8,Satisfeito,Não
+191,36,6110.0,Maracanaú,App,Pix,Sim,Sim,3,84.34,3,0,5,Satisfeito,Não
+192,43,7350.0,Maracanaú,WhatsApp,Crédito,Não,Sim,9,133.51,7,1,1,Satisfeito,Não
+193,54,5590.0,Aquiraz,Loja,Pix,Não,Não,3,119.93,2,1,20,Neutro,Não
+194,42,5650.0,Fortaleza,Loja,Pix,Não,Sim,5,136.15,1,0,5,Neutro,Não
+195,30,2490.0,Fortaleza,App,Crédito,Sim,Não,4,72.16,1,1,9,Neutro,Não
+196,63,2880.0,Fortaleza,Loja,Crédito,Não,Não,2,133.35,1,0,7,Neutro,Não
+197,29,4620.0,Eusébio,Loja,Débito,Sim,Não,1,171.35,0,0,25,Satisfeito,Sim
+198,71,5030.0,Fortaleza,Loja,Pix,Sim,Não,3,120.86,0,1,2,Satisfeito,Não
+199,43,2720.0,Fortaleza,Loja,Pix,Não,Não,1,81.87,1,0,1,Muito satisfeito,Sim
+200,43,5380.0,Fortaleza,Loja,Crédito,Não,Não,3,303.08,1,0,35,Neutro,Sim
+201,51,4850.0,Eusébio,Site,Débito,Sim,Não,2,129.13,1,1,28,Insatisfeito,Sim
+202,27,4970.0,Fortaleza,App,Crédito,Sim,Sim,7,101.8,6,0,2,Muito satisfeito,Não
+203,37,3900.0,Fortaleza,Loja,Pix,Não,Sim,4,211.11,3,1,16,Neutro,Não
+204,35,4020.0,Caucaia,Loja,Crédito,Não,Sim,8,83.62,3,0,8,Neutro,Não
+205,41,4510.0,Fortaleza,Loja,Crédito,Não,Não,4,124.62,0,0,10,Neutro,Não
+206,36,1950.0,Fortaleza,Site,Pix,Não,Não,1,227.56,1,0,63,Insatisfeito,Sim
+207,27,5440.0,Maracanaú,Loja,Débito,Sim,Não,7,135.39,3,0,5,Insatisfeito,Não
+208,30,3930.0,Fortaleza,Loja,Débito,Não,Não,6,91.89,2,1,7,Satisfeito,Não
+209,51,5990.0,Fortaleza,Loja,Pix,Não,Não,6,126.94,0,0,10,Neutro,Não
+210,20,3190.0,Fortaleza,Loja,Pix,Não,Sim,6,91.34,1,0,5,Satisfeito,Não
+211,43,2210.0,Fortaleza,Loja,Pix,Não,Sim,6,120.73,3,3,9,Neutro,Sim
+212,27,6620.0,Maracanaú,Loja,Débito,Não,Não,5,177.43,3,0,6,Neutro,Não
+213,18,5540.0,Fortaleza,Loja,Pix,Não,Sim,3,125.07,4,0,4,Muito satisfeito,Não
+214,44,5620.0,Caucaia,App,Pix,Sim,Sim,4,134.01,3,1,5,Insatisfeito,Não
+215,21,1410.0,Maracanaú,App,Débito,Sim,Sim,3,95.46,2,0,2,Neutro,Não
+216,31,2990.0,Fortaleza,App,Débito,Sim,Não,7,118.93,3,1,3,Neutro,Não
+217,46,4460.0,Caucaia,Loja,Crédito,Não,Sim,4,89.42,4,0,3,Satisfeito,Não
+218,38,4420.0,Fortaleza,Loja,Dinheiro,Sim,Não,5,94.35,2,2,1,Insatisfeito,Não
+219,44,4000.0,Fortaleza,Loja,Pix,Não,Sim,5,120.3,2,1,4,Neutro,Não
+220,45,3460.0,Eusébio,App,Pix,Sim,Sim,6,101.07,2,0,6,Neutro,Não
+221,52,3960.0,Fortaleza,Loja,Débito,Não,Não,2,107.3,1,0,15,Neutro,Sim
+222,45,7640.0,Eusébio,WhatsApp,Débito,Não,Sim,16,143.73,4,0,0,Insatisfeito,Não
+223,30,5000.0,Maracanaú,Loja,Crédito,Não,Não,1,203.71,0,0,9,Satisfeito,Não
+224,58,4330.0,Fortaleza,Loja,Pix,Não,Não,6,123.36,4,0,7,Satisfeito,Não
+225,57,5140.0,Fortaleza,Loja,Pix,Não,Não,9,98.31,3,0,5,Neutro,Não
+226,45,1790.0,Maracanaú,Loja,Crédito,Não,Não,2,100.54,0,0,20,Muito satisfeito,Não
+227,50,5320.0,Caucaia,Loja,Dinheiro,Não,Não,7,121.39,1,0,15,Muito insatisfeito,Não
+228,30,1680.0,Aquiraz,App,Crédito,Sim,Não,1,75.95,0,0,19,Satisfeito,Sim
+229,37,3570.0,Fortaleza,App,Pix,Sim,Não,5,203.47,2,0,5,Insatisfeito,Não
+230,44,3630.0,Fortaleza,Site,Crédito,Não,Não,5,133.73,2,1,17,Neutro,Não
+231,26,2850.0,Fortaleza,App,Crédito,Sim,Sim,7,126.86,5,0,2,Insatisfeito,Não
+232,48,3540.0,Caucaia,Site,Débito,Não,Não,3,109.78,1,0,26,Satisfeito,Sim
+233,31,4360.0,Fortaleza,Loja,Crédito,Não,Sim,6,158.91,1,1,1,Insatisfeito,Não
+234,68,3080.0,Fortaleza,Site,Crédito,Não,Sim,4,62.53,2,0,6,Muito satisfeito,Não
+235,51,5080.0,Caucaia,Loja,Débito,Não,Não,3,87.26,2,0,5,Insatisfeito,Não
+236,40,5920.0,Fortaleza,Loja,Débito,Não,Não,3,126.29,1,0,20,Neutro,Não
+237,49,3330.0,Fortaleza,Loja,Pix,Não,Não,2,75.72,2,2,9,Insatisfeito,Não
+238,37,2920.0,Maracanaú,Loja,Débito,Não,Sim,5,146.88,2,0,2,Muito satisfeito,Não
+239,51,3440.0,Aquiraz,Loja,Pix,Sim,Não,3,157.82,0,0,13,Satisfeito,Não
+240,23,2720.0,Fortaleza,App,Débito,Sim,Não,9,83.81,1,0,5,Neutro,Não
+241,58,4940.0,Fortaleza,Loja,Débito,Sim,Sim,5,73.67,0,0,12,Muito satisfeito,Não
+242,51,4600.0,Eusébio,Loja,Débito,Não,Não,4,73.52,0,0,3,Neutro,Não
+243,40,3720.0,Fortaleza,Loja,Pix,Não,Não,5,166.66,4,0,8,Satisfeito,Não
+244,55,5670.0,Fortaleza,Loja,Pix,Não,Não,6,125.49,2,1,10,Satisfeito,Não
+245,44,5260.0,Maracanaú,Loja,Pix,Não,Não,7,73.04,1,1,8,Muito insatisfeito,Sim
+246,52,2050.0,Fortaleza,App,Pix,Sim,Não,3,84.94,0,0,2,Muito satisfeito,Não
+247,67,5310.0,Maracanaú,Loja,Pix,Não,Não,3,152.72,1,1,16,Neutro,Não
+248,44,3910.0,Eusébio,Loja,Crédito,Sim,Sim,4,176.6,5,0,5,Satisfeito,Não
+249,18,3940.0,Fortaleza,App,Pix,Sim,Não,2,98.47,1,1,24,Neutro,Sim
+250,42,4680.0,Eusébio,WhatsApp,Débito,Sim,Não,11,75.58,3,1,4,Neutro,Não
+251,43,2330.0,Fortaleza,App,Débito,Sim,Não,4,71.63,0,0,19,Insatisfeito,Não
+252,51,3160.0,Fortaleza,WhatsApp,Crédito,Não,Sim,6,139.49,2,0,7,Satisfeito,Não
+253,51,5890.0,Fortaleza,App,Crédito,Sim,Não,3,286.71,0,1,15,Satisfeito,Não
+254,44,2180.0,Aquiraz,Loja,Pix,Não,Sim,3,79.48,2,1,0,Neutro,Não
+255,39,4590.0,Fortaleza,Loja,Pix,Não,Não,4,131.9,1,1,13,Satisfeito,Não
+256,18,2130.0,Fortaleza,Loja,Crédito,Não,Não,1,114.08,0,0,36,Insatisfeito,Sim
+257,60,8260.0,Maracanaú,WhatsApp,Crédito,Sim,Não,4,69.97,2,0,25,Neutro,Sim
+258,55,6890.0,Caucaia,Loja,Crédito,Não,Sim,8,116.77,2,0,2,Muito satisfeito,Não
+259,38,2610.0,Fortaleza,Loja,Débito,Sim,Não,2,105.08,0,0,82,Neutro,Sim
+260,51,5640.0,Fortaleza,App,Débito,Sim,Não,3,143.78,2,1,16,Neutro,Sim
+261,28,2410.0,Aquiraz,Loja,Pix,Não,Não,3,134.18,0,1,5,Neutro,Não
+262,34,3890.0,Fortaleza,Loja,Pix,Não,Não,10,93.37,3,0,0,Satisfeito,Não
+263,41,2010.0,Fortaleza,Loja,Pix,Não,Não,2,116.49,1,0,2,Satisfeito,Não
+264,37,3540.0,Aquiraz,Loja,Pix,Sim,Não,2,121.77,2,1,39,Insatisfeito,Sim
+265,18,3720.0,Fortaleza,App,Débito,Sim,Sim,3,90.49,4,1,3,Muito satisfeito,Não
+266,23,8000.0,Fortaleza,WhatsApp,Pix,Não,Não,8,191.22,2,0,6,Neutro,Não
+267,54,5480.0,Fortaleza,Loja,Pix,Não,Não,4,71.26,1,1,8,Satisfeito,Não
+268,29,3020.0,Caucaia,Loja,Débito,Não,Não,9,90.25,3,0,7,Insatisfeito,Não
+269,53,5560.0,Fortaleza,Site,Dinheiro,Não,Não,5,103.93,3,0,7,Insatisfeito,Não
+270,18,4270.0,Fortaleza,WhatsApp,Débito,Não,Sim,9,108.88,4,1,2,Satisfeito,Não
+271,32,8170.0,Fortaleza,WhatsApp,Débito,Não,Não,5,149.5,4,1,11,Insatisfeito,Não
+272,33,12280.0,Maracanaú,App,Crédito,Sim,Não,2,137.26,2,1,24,Insatisfeito,Sim
+273,53,1920.0,Maracanaú,Loja,Débito,Não,Não,3,66.42,0,1,6,Insatisfeito,Sim
+274,29,3160.0,Fortaleza,App,Crédito,Sim,Sim,8,95.33,3,0,8,Neutro,Não
+275,57,2700.0,Maracanaú,WhatsApp,Crédito,Não,Sim,7,127.56,5,2,15,Neutro,Não
+276,35,5110.0,Fortaleza,Loja,Crédito,Não,Sim,8,106.18,1,0,2,Neutro,Não
+277,58,5690.0,Eusébio,Loja,Pix,Não,Não,1,75.13,1,0,46,Neutro,Sim
+278,21,3010.0,Maracanaú,Loja,Pix,Não,Não,1,104.73,2,0,7,Neutro,Não
+279,24,2530.0,Fortaleza,Loja,Crédito,Não,Não,3,41.91,0,1,2,Satisfeito,Não
+280,49,2700.0,Fortaleza,Loja,Débito,Não,Não,5,137.96,2,0,5,Satisfeito,Não
+281,29,3400.0,Fortaleza,Loja,Crédito,Não,Não,4,77.1,0,0,4,Neutro,Não
+282,58,10740.0,Aquiraz,Loja,Pix,Não,Não,4,194.55,0,0,10,Muito satisfeito,Não
+283,35,4900.0,Caucaia,Loja,Crédito,Sim,Não,4,65.55,1,1,2,Neutro,Não
+284,37,2490.0,Eusébio,WhatsApp,Pix,Sim,Não,3,104.41,0,0,19,Insatisfeito,Sim
+285,48,2710.0,Fortaleza,Loja,Crédito,Sim,Não,2,83.94,1,1,33,Neutro,Sim
+286,52,6740.0,Fortaleza,Site,Pix,Não,Sim,5,106.34,1,1,11,Satisfeito,Não
+287,33,1860.0,Caucaia,WhatsApp,Dinheiro,Não,Sim,3,164.2,3,3,5,Insatisfeito,Sim
+288,51,2760.0,Fortaleza,App,Pix,Sim,Não,4,69.18,1,0,4,Satisfeito,Não
+289,47,6650.0,Fortaleza,Loja,Crédito,Não,Sim,6,173.65,2,0,3,Neutro,Não
+290,64,3970.0,Fortaleza,Loja,Crédito,Não,Não,1,131.16,0,0,18,Muito satisfeito,Sim
+291,34,4270.0,Caucaia,Loja,Crédito,Não,Não,3,94.78,1,1,11,Insatisfeito,Não
+292,41,1660.0,Caucaia,Site,Débito,Não,Sim,7,87.44,7,1,11,Satisfeito,Não
+293,32,2910.0,Maracanaú,Loja,Crédito,Não,Não,2,76.56,0,1,24,Neutro,Sim
+294,36,3400.0,Aquiraz,Loja,Dinheiro,Não,Não,6,105.88,1,2,10,Muito insatisfeito,Não
+295,41,4480.0,Aquiraz,App,Crédito,Sim,Não,3,162.96,1,0,9,Satisfeito,Não
+296,45,2790.0,Fortaleza,Loja,Crédito,Não,Sim,5,55.8,3,1,5,Satisfeito,Não
+297,41,3590.0,Caucaia,Loja,Pix,Não,Sim,12,115.06,9,0,1,Neutro,Não
+298,57,5720.0,Maracanaú,Loja,Débito,Não,Sim,3,109.78,4,0,3,Muito satisfeito,Não
+299,41,3800.0,Caucaia,App,Pix,Sim,Não,4,128.81,0,0,4,Neutro,Não
+300,44,1830.0,Fortaleza,Loja,Crédito,Não,Não,3,89.42,0,1,11,Satisfeito,Não
+301,33,3390.0,Fortaleza,Loja,Débito,Não,Não,8,133.41,0,0,8,Muito satisfeito,Não
+302,31,3190.0,Caucaia,Loja,Pix,Sim,Sim,11,109.39,1,0,2,Muito satisfeito,Não
+303,32,2540.0,Fortaleza,Site,Débito,Sim,Sim,4,126.28,4,0,2,Neutro,Não
+304,19,3720.0,Fortaleza,App,Débito,Sim,Sim,3,84.49,6,0,6,Muito satisfeito,Não
+305,29,2650.0,Fortaleza,App,Dinheiro,Sim,Sim,8,84.2,7,0,4,Satisfeito,Não
+306,31,3260.0,Fortaleza,Loja,Pix,Sim,Não,6,125.24,2,0,10,Insatisfeito,Não
+307,42,2970.0,Fortaleza,WhatsApp,Crédito,Não,Sim,4,77.09,2,2,21,Satisfeito,Não
+308,35,7270.0,Eusébio,Site,Pix,Sim,Não,5,85.16,3,0,13,Neutro,Não
+309,44,2500.0,Fortaleza,Loja,Crédito,Não,Sim,3,137.44,5,0,6,Satisfeito,Não
+310,29,5360.0,Maracanaú,Loja,Débito,Não,Não,1,160.85,2,0,24,Neutro,Sim
+311,33,2900.0,Caucaia,WhatsApp,Pix,Não,Não,2,73.77,1,1,11,Insatisfeito,Sim
+312,49,2560.0,Caucaia,Loja,Crédito,Não,Não,3,88.26,0,1,32,Insatisfeito,Sim
+313,29,3890.0,Aquiraz,Loja,Débito,Não,Sim,8,93.81,2,0,2,Satisfeito,Não
+314,59,3560.0,Caucaia,Loja,Pix,Não,Não,4,122.91,3,0,12,Insatisfeito,Não
+315,38,5720.0,Aquiraz,Loja,Débito,Não,Não,1,124.57,1,0,28,Neutro,Sim
+316,59,1960.0,Fortaleza,Loja,Pix,Sim,Sim,4,58.36,4,0,8,Satisfeito,Não
+317,48,5380.0,Caucaia,Loja,Débito,Não,Sim,6,71.16,4,3,7,Insatisfeito,Não
+318,29,3050.0,Fortaleza,App,Pix,Sim,Não,4,138.94,1,0,17,Satisfeito,Não
+319,35,4830.0,Fortaleza,Loja,Crédito,Não,Sim,7,74.93,3,1,4,Neutro,Não
+320,50,5110.0,Caucaia,Loja,Débito,Sim,Não,3,95.49,0,0,14,Neutro,Não
+321,54,7720.0,Caucaia,Loja,Débito,Não,Sim,3,102.19,3,0,1,Neutro,Não
+322,39,3290.0,Fortaleza,Site,Crédito,Não,Não,5,127.77,1,0,5,Satisfeito,Não
+323,45,4840.0,Fortaleza,Loja,Débito,Não,Sim,5,79.09,2,0,6,Muito satisfeito,Não
+324,55,2680.0,Eusébio,Loja,Crédito,Não,Não,3,179.15,2,0,8,Neutro,Não
+325,44,4060.0,Fortaleza,Loja,Crédito,Sim,Não,4,49.99,0,1,2,Insatisfeito,Não
+326,63,3560.0,Fortaleza,Loja,Crédito,Não,Sim,7,55.67,4,1,5,Neutro,Não
+327,28,6320.0,Maracanaú,Site,Pix,Não,Não,1,109.49,1,0,45,Muito insatisfeito,Sim
+328,21,2360.0,Fortaleza,Loja,Dinheiro,Sim,Não,5,82.29,1,1,11,Muito insatisfeito,Sim
+329,43,2530.0,Maracanaú,Loja,Crédito,Não,Sim,13,143.96,4,0,2,Insatisfeito,Não
+330,24,2760.0,Fortaleza,Loja,Débito,Não,Não,5,128.12,0,0,3,Insatisfeito,Não
+331,18,6590.0,Caucaia,App,Débito,Sim,Não,2,111.56,1,0,23,Satisfeito,Sim
+332,31,1810.0,Eusébio,Site,Crédito,Sim,Não,3,235.4,1,1,38,Insatisfeito,Sim
+333,61,9570.0,Fortaleza,Loja,Pix,Não,Não,3,134.67,2,0,18,Insatisfeito,Sim
+334,43,4110.0,Fortaleza,Loja,Pix,Sim,Não,2,119.96,3,1,38,Insatisfeito,Não
+335,48,4940.0,Fortaleza,Loja,Débito,Não,Não,1,126.45,1,0,19,Satisfeito,Sim
+336,33,1970.0,Eusébio,Loja,Débito,Não,Não,3,49.36,1,1,1,Satisfeito,Não
+337,37,4070.0,Fortaleza,Loja,Débito,Sim,Sim,7,104.28,1,0,1,Muito satisfeito,Não
+338,35,8180.0,Eusébio,App,Crédito,Sim,Não,6,116.52,1,1,6,Neutro,Não
+339,39,4620.0,Fortaleza,Site,Pix,Não,Não,3,135.51,0,0,17,Neutro,Sim
+340,51,3640.0,Fortaleza,Site,Débito,Não,Não,4,101.82,2,2,46,Insatisfeito,Sim
+341,54,2030.0,Eusébio,Loja,Crédito,Não,Não,10,256.64,3,0,5,Muito insatisfeito,Não
+342,43,5110.0,Fortaleza,Loja,Pix,Não,Não,2,175.08,3,0,17,Satisfeito,Não
+343,37,4370.0,Fortaleza,Loja,Crédito,Não,Sim,8,164.28,4,1,4,Neutro,Não
+344,57,2420.0,Fortaleza,Loja,Débito,Não,Não,4,151.46,1,0,14,Neutro,Não
+345,40,4800.0,Caucaia,Loja,Débito,Não,Não,4,111.52,3,0,4,Neutro,Não
+346,36,6250.0,Fortaleza,Loja,Débito,Não,Não,3,91.09,1,1,3,Muito insatisfeito,Não
+347,47,3520.0,Fortaleza,Loja,Crédito,Não,Não,3,148.81,2,0,6,Insatisfeito,Sim
+348,48,13600.0,Aquiraz,App,Crédito,Sim,Não,3,150.18,1,0,12,Insatisfeito,Sim
+349,58,9870.0,Fortaleza,App,Crédito,Sim,Não,4,195.73,0,0,26,Satisfeito,Não
+350,78,3530.0,Aquiraz,WhatsApp,Pix,Não,Sim,4,97.38,5,1,3,Neutro,Não
+351,37,5490.0,Fortaleza,Loja,Crédito,Sim,Não,6,70.51,4,1,9,Satisfeito,Não
+352,56,3980.0,Maracanaú,WhatsApp,Pix,Não,Não,6,126.81,2,0,5,Neutro,Não
+353,53,4440.0,Caucaia,WhatsApp,Pix,Não,Não,8,98.47,2,1,1,Neutro,Não
+354,49,5240.0,Aquiraz,Loja,Débito,Não,Não,1,136.89,0,0,13,Neutro,Sim
+355,24,2410.0,Fortaleza,Loja,Débito,Sim,Não,2,75.53,0,0,2,Neutro,Não
+356,59,2180.0,Eusébio,Loja,Dinheiro,Não,Sim,3,85.96,4,1,21,Neutro,Não
+357,65,3210.0,Fortaleza,Loja,Crédito,Sim,Sim,7,69.71,3,0,3,Muito satisfeito,Não
+358,56,3750.0,Maracanaú,Loja,Pix,Não,Não,2,119.11,1,2,7,Insatisfeito,Não
+359,34,1820.0,Fortaleza,Loja,Pix,Não,Sim,4,189.38,3,0,4,Muito satisfeito,Não
+360,46,4670.0,Fortaleza,Loja,Crédito,Não,Não,2,85.36,0,0,15,Satisfeito,Não
+361,57,2560.0,Eusébio,Loja,Crédito,Não,Não,5,99.41,1,0,7,Satisfeito,Não
+362,73,3980.0,Fortaleza,App,Débito,Sim,Não,4,121.62,2,0,29,Satisfeito,Não
+363,44,5480.0,Fortaleza,Loja,Pix,Não,Não,8,96.5,1,0,3,Satisfeito,Não
+364,20,5550.0,Eusébio,App,Crédito,Sim,Sim,3,128.57,3,0,14,Satisfeito,Não
+365,42,2380.0,Fortaleza,Site,Crédito,Não,Não,9,63.12,4,1,10,Neutro,Não
+366,62,4850.0,Caucaia,Loja,Crédito,Não,Não,3,194.11,0,0,8,Muito satisfeito,Não
+367,28,2180.0,Caucaia,Loja,Débito,Não,Não,6,90.29,2,0,6,Neutro,Não
+368,21,2220.0,Fortaleza,Site,Pix,Sim,Sim,12,128.62,3,1,3,Satisfeito,Não
+369,36,6220.0,Fortaleza,Loja,Pix,Não,Sim,3,138.87,5,1,12,Neutro,Não
+370,60,7160.0,Fortaleza,WhatsApp,Pix,Não,Sim,6,109.94,3,0,5,Satisfeito,Não
+371,37,6960.0,Caucaia,Loja,Débito,Não,Sim,8,73.27,2,0,1,Satisfeito,Não
+372,41,4450.0,Aquiraz,App,Crédito,Sim,Sim,8,156.44,6,0,1,Muito satisfeito,Não
+373,38,3610.0,Caucaia,Loja,Débito,Não,Sim,4,125.75,6,0,8,Neutro,Não
+374,57,3350.0,Fortaleza,Loja,Débito,Sim,Não,5,168.56,1,1,24,Insatisfeito,Não
+375,34,2140.0,Maracanaú,Loja,Pix,Não,Não,5,122.52,2,0,7,Neutro,Não
+376,46,6220.0,Caucaia,Loja,Débito,Não,Sim,6,125.5,3,1,4,Satisfeito,Não
+377,53,3930.0,Aquiraz,Loja,Débito,Sim,Sim,4,159.3,4,2,8,Neutro,Não
+378,34,3440.0,Caucaia,WhatsApp,Dinheiro,Não,Sim,5,56.86,6,0,3,Satisfeito,Não
+379,25,3410.0,Eusébio,Loja,Crédito,Sim,Não,6,130.54,2,0,10,Muito satisfeito,Não
+380,61,2420.0,Fortaleza,Loja,Débito,Não,Sim,5,169.17,1,0,1,Satisfeito,Não
+381,45,3970.0,Fortaleza,Loja,Pix,Sim,Sim,6,156.19,3,1,11,Neutro,Não
+382,42,4740.0,Fortaleza,App,Pix,Sim,Sim,8,64.32,4,0,6,Neutro,Não
+383,37,5090.0,Fortaleza,Loja,Pix,Não,Não,4,113.3,0,0,8,Muito satisfeito,Não
+384,51,7540.0,Maracanaú,WhatsApp,Pix,Não,Sim,16,165.15,5,1,1,Neutro,Não
+385,34,7540.0,Fortaleza,App,Débito,Sim,Sim,4,126.72,2,0,1,Muito satisfeito,Não
+386,32,3340.0,Eusébio,Site,Crédito,Não,Não,4,86.32,2,0,5,Satisfeito,Não
+387,62,3020.0,Fortaleza,WhatsApp,Débito,Não,Não,7,115.54,4,0,3,Satisfeito,Não
+388,50,1900.0,Maracanaú,Site,Pix,Sim,Sim,5,116.88,2,0,3,Satisfeito,Não
+389,48,1590.0,Eusébio,Loja,Pix,Não,Não,4,57.03,1,1,12,Insatisfeito,Não
+390,18,4340.0,Fortaleza,WhatsApp,Débito,Não,Não,5,79.19,4,0,6,Insatisfeito,Não
+391,18,4270.0,Fortaleza,App,Crédito,Sim,Sim,7,94.08,2,0,5,Neutro,Não
+392,47,4520.0,Fortaleza,Loja,Débito,Não,Sim,4,95.06,4,0,3,Satisfeito,Não
+393,42,3800.0,Fortaleza,WhatsApp,Pix,Não,Sim,5,71.17,7,0,3,Muito satisfeito,Não
+394,18,6270.0,Maracanaú,Loja,Crédito,Não,Não,2,137.68,0,0,9,Satisfeito,Não
+395,38,3660.0,Caucaia,Loja,Pix,Não,Sim,10,92.92,3,0,4,Neutro,Não
+396,54,3110.0,Maracanaú,Loja,Pix,Não,Sim,5,139.54,3,0,4,Satisfeito,Não
+397,61,3550.0,Fortaleza,Loja,Débito,Não,Não,3,96.93,0,0,10,Muito satisfeito,Não
+398,66,3490.0,Fortaleza,Loja,Pix,Sim,Sim,8,133.15,6,1,7,Neutro,Não
+399,44,2930.0,Caucaia,Loja,Pix,Sim,Não,2,76.27,2,0,8,Insatisfeito,Não
+400,29,2770.0,Fortaleza,WhatsApp,Débito,Não,Não,5,86.33,1,1,14,Insatisfeito,Sim
+401,28,2520.0,Fortaleza,Loja,Crédito,Sim,Não,3,94.32,1,0,11,Satisfeito,Não
+402,49,1800.0,Eusébio,App,Pix,Sim,Não,4,84.13,1,0,10,Satisfeito,Sim
+403,55,4120.0,Caucaia,Loja,Pix,Sim,Sim,9,155.11,5,1,2,Satisfeito,Não
+404,47,2480.0,Caucaia,Loja,Débito,Não,Sim,6,85.87,3,0,4,Neutro,Não
+405,42,6510.0,Caucaia,App,Débito,Sim,Não,2,94.62,1,0,4,Satisfeito,Não
+406,37,3690.0,Aquiraz,Site,Pix,Não,Não,6,64.77,4,1,19,Insatisfeito,Sim
+407,25,2860.0,Maracanaú,Loja,Pix,Não,Não,6,74.19,1,0,11,Neutro,Não
+408,64,4850.0,Caucaia,Loja,Débito,Não,Não,3,117.19,0,1,65,Insatisfeito,Sim
+409,51,2900.0,Maracanaú,WhatsApp,Pix,Não,Sim,5,134.34,9,2,10,Muito satisfeito,Não
+410,20,5460.0,Fortaleza,WhatsApp,Pix,Não,Sim,4,307.41,6,0,2,Satisfeito,Não
+411,40,4390.0,Aquiraz,Loja,Pix,Não,Não,2,147.38,1,0,15,Satisfeito,Não
+412,18,4240.0,Fortaleza,Site,Crédito,Não,Não,1,88.89,1,1,32,Neutro,Sim
+413,49,4370.0,Fortaleza,Loja,Crédito,Não,Não,3,95.2,1,1,16,Neutro,Não
+414,33,5540.0,Caucaia,App,Pix,Sim,Não,2,85.28,0,1,11,Satisfeito,Sim
+415,18,4040.0,Fortaleza,Loja,Débito,Não,Não,1,100.71,0,0,72,Muito insatisfeito,Sim
+416,73,3050.0,Caucaia,Loja,Pix,Não,Não,2,97.8,3,0,25,Satisfeito,Sim
+417,34,4370.0,Fortaleza,App,Pix,Sim,Sim,4,67.45,3,1,5,Satisfeito,Não
+418,53,4740.0,Fortaleza,WhatsApp,Débito,Não,Sim,5,127.35,6,0,5,Satisfeito,Não
+419,28,3130.0,Fortaleza,WhatsApp,Débito,Não,Não,3,84.57,1,1,2,Neutro,Não
+420,23,1630.0,Fortaleza,Loja,Pix,Não,Sim,2,139.17,3,0,3,Neutro,Não
+421,44,6430.0,Eusébio,Loja,Pix,Não,Não,2,125.37,0,1,14,Insatisfeito,Sim
+422,38,6840.0,Fortaleza,Loja,Dinheiro,Não,Sim,6,187.25,1,0,5,Neutro,Não
+423,46,6080.0,Fortaleza,Loja,Débito,Não,Não,4,163.27,0,1,36,Insatisfeito,Sim
+424,37,4600.0,Caucaia,Loja,Crédito,Não,Sim,5,80.32,0,0,5,Satisfeito,Não
+425,23,5480.0,Caucaia,Loja,Débito,Sim,Não,4,146.2,3,0,18,Insatisfeito,Não
+426,50,5690.0,Fortaleza,Loja,Crédito,Não,Sim,5,112.18,2,0,27,Neutro,Sim
+427,43,3560.0,Maracanaú,Loja,Pix,Não,Sim,7,150.78,3,0,1,Satisfeito,Não
+428,49,3770.0,Eusébio,Loja,Dinheiro,Não,Sim,5,123.98,1,1,5,Neutro,Não
+429,28,5420.0,Caucaia,App,Débito,Sim,Não,4,73.39,0,1,12,Insatisfeito,Não
+430,30,2080.0,Caucaia,Loja,Pix,Não,Não,5,103.39,3,0,4,Satisfeito,Não
+431,42,2710.0,Caucaia,App,Pix,Sim,Não,3,104.44,1,0,17,Satisfeito,Não
+432,34,4560.0,Fortaleza,Site,Débito,Não,Sim,4,122.4,1,1,9,Neutro,Não
+433,26,8690.0,Fortaleza,Site,Pix,Sim,Não,1,76.25,1,1,3,Neutro,Não
+434,21,2470.0,Fortaleza,App,Crédito,Sim,Não,11,142.04,2,2,20,Neutro,Não
+435,33,3090.0,Fortaleza,Site,Débito,Não,Não,3,85.12,1,0,16,Neutro,Sim
+436,40,3940.0,Fortaleza,Loja,Pix,Não,Sim,9,133.4,4,0,3,Satisfeito,Não
+437,42,5120.0,Caucaia,Loja,Débito,Não,Sim,8,143.86,5,1,7,Insatisfeito,Não
+438,47,3830.0,Fortaleza,App,Crédito,Sim,Sim,3,137.39,3,0,10,Insatisfeito,Não
+439,58,5280.0,Aquiraz,App,Pix,Sim,Sim,4,108.82,2,1,4,Satisfeito,Não
+440,66,4450.0,Fortaleza,App,Débito,Sim,Não,5,129.75,0,0,3,Neutro,Não
+441,41,4630.0,Maracanaú,Site,Pix,Não,Sim,7,122.15,4,0,2,Satisfeito,Não
+442,23,5710.0,Fortaleza,WhatsApp,Débito,Não,Não,3,95.22,1,0,12,Insatisfeito,Sim
+443,44,5260.0,Fortaleza,Loja,Pix,Não,Não,9,113.22,2,1,9,Neutro,Não
+444,28,2730.0,Aquiraz,WhatsApp,Pix,Não,Sim,5,64.4,3,1,7,Neutro,Não
+445,21,4060.0,Fortaleza,Loja,Pix,Não,Sim,6,88.73,5,1,1,Neutro,Não
+446,33,3440.0,Aquiraz,App,Débito,Sim,Não,4,100.95,0,1,38,Muito insatisfeito,Sim
+447,47,5920.0,Eusébio,Loja,Pix,Não,Sim,5,131.6,4,0,5,Muito satisfeito,Não
+448,47,2370.0,Caucaia,Loja,Crédito,Não,Sim,5,219.3,5,1,5,Neutro,Não
+449,53,11350.0,Caucaia,Loja,Pix,Sim,Sim,3,83.64,2,0,0,Neutro,Não
+450,53,9540.0,Fortaleza,WhatsApp,Débito,Não,Não,4,99.37,4,0,6,Neutro,Não
+451,29,3110.0,Fortaleza,Site,Débito,Não,Não,5,92.61,2,0,11,Insatisfeito,Não
+452,41,3230.0,Eusébio,Loja,Crédito,Sim,Sim,4,95.3,4,0,9,Satisfeito,Não
+453,23,4530.0,Aquiraz,Loja,Débito,Sim,Sim,3,132.29,3,1,28,Neutro,Não
+454,34,4770.0,Fortaleza,Loja,Dinheiro,Não,Não,7,84.91,1,0,5,Neutro,Não
+455,36,6460.0,Fortaleza,Loja,Crédito,Não,Não,2,142.02,0,2,60,Muito insatisfeito,Sim
+456,33,4550.0,Aquiraz,App,Pix,Sim,Não,5,91.86,1,1,6,Neutro,Não
+457,47,5040.0,Caucaia,Loja,Dinheiro,Não,Não,4,96.25,3,1,8,Insatisfeito,Não
+458,60,5700.0,Maracanaú,Loja,Pix,Não,Sim,6,126.34,1,1,3,Muito satisfeito,Não
+459,22,2670.0,Fortaleza,WhatsApp,Pix,Não,Não,7,89.6,2,0,8,Neutro,Não
+460,57,5900.0,Aquiraz,Site,Dinheiro,Sim,Não,8,90.19,2,0,3,Neutro,Não
+461,31,3890.0,Eusébio,Loja,Pix,Sim,Não,1,178.67,0,2,34,Neutro,Sim
+462,55,3710.0,Eusébio,Site,Pix,Não,Não,6,105.67,2,0,2,Neutro,Não
+463,28,3760.0,Fortaleza,Site,Débito,Não,Não,5,124.36,1,1,44,Muito insatisfeito,Sim
+464,25,5180.0,Fortaleza,Loja,Crédito,Não,Não,3,85.8,2,0,5,Satisfeito,Não
+465,45,3480.0,Maracanaú,Loja,Crédito,Não,Não,3,122.16,4,0,21,Neutro,Não
+466,64,2200.0,Fortaleza,Loja,Crédito,Não,Sim,5,102.04,4,0,7,Neutro,Não
+467,37,4000.0,Maracanaú,Loja,Pix,Não,Não,7,87.5,5,0,8,Neutro,Não
+468,31,4750.0,Fortaleza,WhatsApp,Débito,Não,Não,2,93.84,1,0,6,Neutro,Não
+469,54,2310.0,Fortaleza,Site,Crédito,Não,Sim,3,108.94,4,1,7,Satisfeito,Não
+470,36,3410.0,Fortaleza,Loja,Pix,Não,Não,2,292.22,3,1,7,Satisfeito,Não
+471,22,3660.0,Fortaleza,Loja,Débito,Não,Não,2,136.78,3,1,2,Satisfeito,Não
+472,25,2780.0,Fortaleza,Loja,Pix,Não,Sim,11,103.33,4,0,5,Muito satisfeito,Não
+473,36,8480.0,Fortaleza,Site,Débito,Não,Sim,5,101.01,6,2,6,Insatisfeito,Não
+474,63,2840.0,Caucaia,Loja,Débito,Não,Sim,7,55.91,3,3,4,Muito insatisfeito,Não
+475,53,5050.0,Fortaleza,Loja,Débito,Não,Sim,3,83.44,7,0,5,Muito satisfeito,Não
+476,54,2360.0,Fortaleza,Loja,Pix,Não,Não,3,126.52,1,0,19,Neutro,Não
+477,55,4200.0,Maracanaú,Loja,Débito,Não,Não,3,46.26,1,1,5,Satisfeito,Não
+478,47,3030.0,Fortaleza,Loja,Pix,Sim,Sim,6,64.92,2,1,8,Muito satisfeito,Não
+479,50,4960.0,Fortaleza,Loja,Débito,Não,Não,5,211.0,2,0,9,Muito satisfeito,Não
+480,42,3760.0,Fortaleza,Loja,Pix,Não,Sim,4,73.24,4,0,4,Muito satisfeito,Não
+481,66,3550.0,Aquiraz,App,Pix,Sim,Não,3,112.71,0,1,47,Insatisfeito,Sim
+482,31,5950.0,Fortaleza,App,Pix,Sim,Sim,6,41.17,3,0,4,Satisfeito,Não
+483,43,2810.0,Maracanaú,Loja,Pix,Não,Sim,2,55.57,3,0,21,Insatisfeito,Não
+484,58,3910.0,Fortaleza,App,Crédito,Sim,Não,4,106.69,0,0,6,Insatisfeito,Não
+485,29,4480.0,Fortaleza,App,Débito,Sim,Não,4,100.01,1,1,16,Insatisfeito,Sim
+486,57,2180.0,Fortaleza,Loja,Pix,Não,Não,4,36.27,0,0,12,Neutro,Não
+487,41,2410.0,Fortaleza,Site,Débito,Não,Não,9,144.18,2,0,5,Insatisfeito,Não
+488,26,5560.0,Fortaleza,WhatsApp,Pix,Não,Não,1,94.66,3,1,8,Satisfeito,Sim
+489,42,4330.0,Fortaleza,Loja,Débito,Não,Não,3,78.76,2,0,3,Muito satisfeito,Não
+490,35,4320.0,Caucaia,Loja,Pix,Não,Não,5,131.31,3,0,7,Neutro,Não
+491,34,4590.0,Fortaleza,WhatsApp,Débito,Não,Não,8,107.12,3,0,7,Neutro,Não
+492,24,5960.0,Maracanaú,App,Pix,Sim,Não,2,98.98,1,0,5,Neutro,Não
+493,37,4180.0,Eusébio,Loja,Crédito,Não,Não,4,64.16,2,1,13,Satisfeito,Não
+494,57,1780.0,Aquiraz,Loja,Débito,Não,Sim,5,78.48,4,0,7,Neutro,Não
+495,46,6780.0,Fortaleza,Loja,Crédito,Sim,Sim,4,147.95,5,1,3,Satisfeito,Não
+496,46,2900.0,Fortaleza,Loja,Débito,Não,Não,5,72.65,0,1,11,Satisfeito,Não
+497,56,2010.0,Maracanaú,Site,Crédito,Não,Não,3,93.46,1,0,27,Insatisfeito,Sim
+498,40,3710.0,Eusébio,Site,Dinheiro,Não,Sim,10,101.91,2,1,3,Muito insatisfeito,Não
+499,32,2580.0,Fortaleza,App,Débito,Sim,Não,4,78.37,0,0,5,Insatisfeito,Não
+500,33,2150.0,Eusébio,App,Pix,Sim,Sim,3,201.86,3,3,32,Insatisfeito,Sim
+501,40,1470.0,Caucaia,Loja,Pix,Não,Não,4,187.17,2,0,7,Muito satisfeito,Não
+502,44,4800.0,Maracanaú,Loja,Pix,Sim,Sim,5,108.39,2,0,3,Satisfeito,Não
+503,33,8200.0,Fortaleza,Loja,Crédito,Não,Não,6,112.23,2,0,5,Satisfeito,Não
+504,34,5520.0,Fortaleza,App,Débito,Sim,Sim,7,135.69,5,0,5,Satisfeito,Não
+505,46,2650.0,Maracanaú,Loja,Débito,Sim,Não,4,193.73,4,0,6,Satisfeito,Não
+506,45,4350.0,Eusébio,Loja,Pix,Não,Sim,3,161.3,8,1,12,Satisfeito,Não
+507,54,3860.0,Fortaleza,WhatsApp,Pix,Não,Sim,5,112.75,1,0,2,Satisfeito,Não
+508,41,6160.0,Maracanaú,Loja,Débito,Não,Sim,7,171.75,3,0,2,Neutro,Não
+509,54,4020.0,Fortaleza,Loja,Pix,Não,Sim,8,82.27,4,1,2,Muito satisfeito,Não
+510,49,5970.0,Fortaleza,Loja,Débito,Sim,Sim,6,251.66,2,2,1,Insatisfeito,Não
+511,33,2970.0,Fortaleza,App,Dinheiro,Sim,Não,5,94.29,2,0,7,Satisfeito,Não
+512,18,1860.0,Fortaleza,Loja,Pix,Não,Sim,8,128.04,2,0,1,Satisfeito,Não
+513,41,5630.0,Fortaleza,App,Pix,Sim,Sim,7,288.34,3,2,10,Insatisfeito,Não
+514,20,1920.0,Aquiraz,Loja,Crédito,Não,Não,4,129.83,1,0,35,Satisfeito,Sim
+515,28,2650.0,Eusébio,Loja,Pix,Não,Não,5,92.31,1,0,5,Muito insatisfeito,Não
+516,36,4370.0,Fortaleza,App,Crédito,Sim,Sim,5,106.37,2,0,5,Satisfeito,Não
+517,56,2940.0,Caucaia,Loja,Pix,Não,Não,2,91.04,2,0,8,Satisfeito,Não
+518,53,1410.0,Maracanaú,Site,Pix,Não,Não,6,98.34,1,1,16,Satisfeito,Não
+519,29,2490.0,Maracanaú,App,Crédito,Sim,Sim,3,224.75,2,0,6,Muito satisfeito,Não
+520,34,3320.0,Fortaleza,Loja,Crédito,Não,Não,3,56.36,1,0,17,Neutro,Não
+521,32,5900.0,Fortaleza,App,Dinheiro,Sim,Sim,5,139.04,3,1,6,Insatisfeito,Não
+522,42,3140.0,Maracanaú,Loja,Pix,Não,Não,4,154.42,1,0,6,Muito satisfeito,Não
+523,35,2470.0,Fortaleza,App,Pix,Sim,Sim,6,158.45,1,1,5,Neutro,Não
+524,41,2430.0,Fortaleza,Loja,Crédito,Não,Não,3,122.83,0,0,13,Satisfeito,Não
+525,54,2640.0,Caucaia,Loja,Crédito,Sim,Sim,6,99.48,3,3,5,Neutro,Não
+526,52,4520.0,Fortaleza,Loja,Dinheiro,Sim,Não,2,127.52,2,2,4,Insatisfeito,Não
+527,33,2940.0,Maracanaú,App,Crédito,Sim,Sim,3,105.19,2,1,4,Neutro,Não
+528,49,1620.0,Maracanaú,Loja,Crédito,Não,Sim,4,67.08,3,0,2,Satisfeito,Não
+529,61,5190.0,Eusébio,Loja,Pix,Sim,Sim,6,241.63,4,2,6,Neutro,Não
+530,49,1970.0,Fortaleza,WhatsApp,Dinheiro,Não,Sim,4,130.31,1,0,9,Muito satisfeito,Não
+531,59,7070.0,Fortaleza,Loja,Débito,Não,Sim,5,213.17,2,3,17,Insatisfeito,Sim
+532,62,6520.0,Fortaleza,Loja,Crédito,Não,Não,5,158.19,3,0,10,Insatisfeito,Sim
+533,21,3590.0,Fortaleza,Loja,Dinheiro,Não,Não,2,104.25,1,0,5,Satisfeito,Não
+534,29,5100.0,Fortaleza,App,Débito,Sim,Não,8,142.44,3,0,8,Neutro,Não
+535,46,3900.0,Aquiraz,WhatsApp,Pix,Sim,Sim,5,68.02,3,0,4,Neutro,Não
+536,47,3170.0,Eusébio,Loja,Crédito,Não,Sim,7,156.7,2,1,4,Insatisfeito,Não
+537,51,10430.0,Fortaleza,App,Crédito,Sim,Sim,10,137.21,4,0,2,Neutro,Não
+538,60,3220.0,Maracanaú,Loja,Crédito,Não,Não,2,71.0,1,1,23,Insatisfeito,Sim
+539,45,2290.0,Maracanaú,App,Pix,Sim,Não,2,138.8,0,2,9,Insatisfeito,Sim
+540,46,3310.0,Fortaleza,Loja,Crédito,Não,Não,3,82.87,4,0,6,Neutro,Não
+541,33,8630.0,Aquiraz,Loja,Débito,Não,Não,4,146.86,2,0,1,Neutro,Não
+542,25,3270.0,Caucaia,Loja,Pix,Não,Não,5,97.17,4,1,16,Neutro,Não
+543,60,2930.0,Fortaleza,Loja,Dinheiro,Sim,Sim,8,102.89,3,0,5,Satisfeito,Não
+544,37,4050.0,Fortaleza,WhatsApp,Crédito,Sim,Não,2,108.54,0,0,10,Satisfeito,Não
+545,39,2020.0,Fortaleza,Loja,Crédito,Não,Não,1,107.34,0,0,43,Neutro,Sim
+546,48,7130.0,Eusébio,App,Débito,Sim,Sim,3,86.13,3,0,5,Neutro,Não
+547,52,2830.0,Eusébio,Loja,Crédito,Não,Não,3,152.47,1,1,9,Satisfeito,Não
+548,37,4510.0,Fortaleza,Loja,Pix,Não,Sim,8,202.11,2,0,1,Neutro,Não
+549,42,3370.0,Eusébio,Loja,Débito,Sim,Não,3,196.53,0,0,13,Satisfeito,Sim
+550,35,7130.0,Fortaleza,Loja,Débito,Não,Não,4,130.25,1,0,2,Satisfeito,Não
+551,47,3420.0,Aquiraz,Loja,Dinheiro,Sim,Sim,3,105.32,9,0,11,Muito satisfeito,Não
+552,61,4110.0,Fortaleza,Loja,Débito,Não,Não,2,165.71,1,0,8,Muito satisfeito,Não
+553,35,1780.0,Maracanaú,Loja,Pix,Não,Não,1,62.28,0,0,9,Muito satisfeito,Não
+554,37,2010.0,Maracanaú,App,Pix,Sim,Não,8,60.52,4,0,1,Satisfeito,Não
+555,26,4080.0,Eusébio,App,Débito,Sim,Não,4,77.15,1,0,5,Satisfeito,Não
+556,40,2040.0,Fortaleza,App,Dinheiro,Sim,Sim,6,78.58,2,0,13,Satisfeito,Não
+557,48,6410.0,Caucaia,Loja,Débito,Não,Não,4,99.0,3,2,3,Insatisfeito,Não
+558,24,4140.0,Fortaleza,Loja,Débito,Sim,Não,6,169.03,1,0,18,Insatisfeito,Não
+559,41,5690.0,Eusébio,Loja,Crédito,Não,Não,5,151.36,2,1,23,Satisfeito,Não
+560,18,1970.0,Fortaleza,WhatsApp,Pix,Não,Sim,7,69.46,1,0,4,Satisfeito,Não
+561,61,2380.0,Fortaleza,Loja,Pix,Não,Sim,5,143.18,2,2,8,Neutro,Não
+562,44,6230.0,Fortaleza,WhatsApp,Débito,Não,Sim,4,97.16,3,0,3,Neutro,Não
+563,43,2670.0,Caucaia,Loja,Dinheiro,Não,Sim,5,61.42,6,0,5,Insatisfeito,Não
+564,51,9030.0,Eusébio,Loja,Pix,Não,Não,3,126.55,0,0,23,Insatisfeito,Sim
+565,37,2460.0,Caucaia,Loja,Débito,Não,Sim,3,90.02,2,1,16,Satisfeito,Não
+566,34,6830.0,Fortaleza,Loja,Crédito,Não,Não,9,170.2,2,1,4,Satisfeito,Não
+567,40,3840.0,Fortaleza,Loja,Pix,Não,Não,3,162.84,4,0,6,Muito satisfeito,Não
+568,41,5440.0,Fortaleza,Loja,Pix,Sim,Sim,6,116.3,6,1,1,Neutro,Não
+569,39,1600.0,Fortaleza,App,Pix,Sim,Não,5,115.31,2,0,4,Muito satisfeito,Não
+570,46,3250.0,Fortaleza,Loja,Pix,Não,Não,3,128.22,3,0,21,Neutro,Sim
+571,45,2880.0,Eusébio,Loja,Crédito,Não,Não,2,99.79,1,0,22,Muito satisfeito,Não
+572,35,3950.0,Caucaia,Loja,Crédito,Não,Sim,7,80.59,1,2,11,Neutro,Não
+573,63,6540.0,Fortaleza,Loja,Pix,Não,Não,6,122.44,1,1,1,Insatisfeito,Não
+574,55,1650.0,Aquiraz,Loja,Débito,Não,Não,2,128.09,4,0,38,Neutro,Sim
+575,56,3220.0,Caucaia,Site,Débito,Sim,Sim,7,69.96,4,0,9,Muito satisfeito,Não
+576,34,4580.0,Fortaleza,Loja,Débito,Sim,Sim,3,156.62,3,0,6,Neutro,Não
+577,67,3980.0,Fortaleza,WhatsApp,Pix,Não,Não,4,120.67,1,0,29,Insatisfeito,Não
+578,57,6440.0,Maracanaú,Loja,Pix,Sim,Não,1,180.47,0,0,12,Satisfeito,Não
+579,47,4370.0,Maracanaú,Loja,Dinheiro,Sim,Não,4,100.6,0,1,4,Satisfeito,Não
+580,46,6230.0,Eusébio,Loja,Crédito,Sim,Não,1,169.14,2,0,30,Neutro,Sim
+581,67,5800.0,Maracanaú,App,Crédito,Sim,Não,4,152.07,0,0,8,Muito satisfeito,Não
+582,41,2210.0,Fortaleza,Loja,Pix,Não,Não,4,84.75,2,3,37,Muito insatisfeito,Sim
+583,28,4710.0,Fortaleza,WhatsApp,Débito,Não,Não,4,135.97,2,2,8,Satisfeito,Não
+584,54,1450.0,Caucaia,Loja,Débito,Não,Sim,7,152.38,5,0,2,Neutro,Não
+585,39,5080.0,Fortaleza,Loja,Pix,Não,Não,3,222.33,3,0,17,Muito satisfeito,Não
+586,32,4430.0,Maracanaú,WhatsApp,Crédito,Não,Não,3,117.12,1,1,6,Neutro,Não
+587,34,3180.0,Aquiraz,Site,Pix,Sim,Sim,5,119.05,5,1,2,Neutro,Não
+588,28,2770.0,Fortaleza,Loja,Pix,Não,Não,5,155.79,2,1,9,Neutro,Não
+589,29,3690.0,Fortaleza,Loja,Pix,Sim,Não,5,109.64,2,0,12,Insatisfeito,Sim
+590,54,4410.0,Caucaia,App,Crédito,Sim,Sim,3,108.79,2,0,7,Neutro,Não
+591,62,3600.0,Fortaleza,Loja,Crédito,Sim,Sim,4,92.06,4,1,8,Satisfeito,Não
+592,26,6250.0,Fortaleza,Site,Crédito,Não,Sim,9,119.09,0,1,5,Insatisfeito,Não
+593,48,2370.0,Caucaia,Loja,Débito,Não,Sim,4,107.95,0,0,5,Satisfeito,Não
+594,63,4760.0,Aquiraz,Loja,Débito,Sim,Não,7,131.63,1,1,6,Insatisfeito,Não
+595,44,1820.0,Maracanaú,Loja,Crédito,Não,Não,3,149.39,1,1,10,Neutro,Sim
+596,35,5990.0,Fortaleza,Loja,Pix,Sim,Não,8,104.91,0,0,10,Satisfeito,Não
+597,34,4760.0,Maracanaú,Loja,Crédito,Não,Não,3,143.46,0,0,8,Neutro,Não
+598,19,3950.0,Fortaleza,Site,Pix,Não,Sim,4,187.88,2,1,3,Insatisfeito,Não
+599,49,1890.0,Fortaleza,App,Pix,Sim,Não,8,138.27,2,0,6,Satisfeito,Não
+600,18,2730.0,Maracanaú,Site,Pix,Sim,Não,6,105.85,0,1,7,Satisfeito,Não
+601,18,5850.0,Fortaleza,Loja,Débito,Não,Sim,5,70.28,3,0,16,Neutro,Não
+602,36,2980.0,Caucaia,Loja,Pix,Não,Sim,4,90.1,5,1,7,Neutro,Não
+603,65,3600.0,Fortaleza,Loja,Crédito,Não,Não,5,70.26,2,1,4,Satisfeito,Não
+604,55,6710.0,Aquiraz,Loja,Crédito,Não,Não,9,117.81,4,2,1,Neutro,Não
+605,46,3320.0,Maracanaú,Loja,Pix,Sim,Sim,3,54.66,3,1,5,Satisfeito,Não
+606,46,1970.0,Fortaleza,Loja,Pix,Sim,Não,2,148.41,3,1,17,Neutro,Sim
+607,38,3810.0,Eusébio,App,Débito,Sim,Não,2,89.77,1,1,4,Satisfeito,Não
+608,23,3780.0,Fortaleza,WhatsApp,Crédito,Sim,Sim,5,104.8,0,1,16,Satisfeito,Não
+609,24,2270.0,Fortaleza,Loja,Pix,Não,Não,7,90.88,0,0,4,Satisfeito,Não
+610,18,6550.0,Fortaleza,Loja,Crédito,Não,Sim,7,89.4,1,0,2,Neutro,Não
+611,48,2310.0,Caucaia,Loja,Pix,Não,Não,2,85.75,0,0,19,Insatisfeito,Não
+612,54,4560.0,Fortaleza,WhatsApp,Dinheiro,Não,Não,3,160.37,4,1,18,Neutro,Sim
+613,46,1410.0,Fortaleza,Loja,Dinheiro,Não,Sim,3,120.62,4,1,5,Insatisfeito,Não
+614,34,3530.0,Maracanaú,Loja,Crédito,Não,Não,5,168.63,1,0,5,Satisfeito,Não
+615,51,6810.0,Maracanaú,App,Pix,Sim,Sim,6,90.83,5,0,6,Neutro,Não
+616,34,2550.0,Fortaleza,App,Dinheiro,Sim,Não,1,44.81,4,0,16,Insatisfeito,Não
+617,35,3410.0,Fortaleza,Loja,Pix,Sim,Sim,9,134.14,2,0,5,Satisfeito,Não
+618,30,2710.0,Fortaleza,Loja,Crédito,Não,Sim,5,88.92,3,0,4,Muito satisfeito,Não
+619,57,4470.0,Eusébio,Loja,Crédito,Não,Sim,10,127.81,4,0,1,Satisfeito,Não
+620,47,6810.0,Fortaleza,Loja,Débito,Não,Sim,2,180.59,3,0,10,Neutro,Sim
+621,38,3430.0,Aquiraz,Loja,Débito,Não,Não,6,109.1,0,0,10,Neutro,Não
+622,53,1990.0,Fortaleza,Loja,Pix,Sim,Não,4,108.56,3,1,2,Neutro,Não
+623,33,4050.0,Caucaia,App,Débito,Sim,Não,5,80.06,0,0,7,Neutro,Sim
+624,28,1410.0,Eusébio,Loja,Pix,Não,Sim,6,76.1,4,0,5,Muito satisfeito,Não
+625,62,2480.0,Aquiraz,WhatsApp,Crédito,Não,Sim,5,106.31,5,0,3,Satisfeito,Não
+626,49,5300.0,Eusébio,Loja,Pix,Sim,Não,5,119.51,0,0,6,Satisfeito,Não
+627,44,2660.0,Caucaia,Loja,Pix,Sim,Sim,7,81.66,6,1,8,Neutro,Não
+628,68,3600.0,Aquiraz,Loja,Pix,Não,Sim,4,162.72,0,0,4,Muito satisfeito,Não
+629,51,4800.0,Fortaleza,Loja,Débito,Não,Sim,6,116.92,3,0,2,Satisfeito,Não
+630,21,2290.0,Caucaia,Site,Pix,Sim,Não,6,80.5,3,0,3,Neutro,Não
+631,42,2800.0,Aquiraz,Site,Crédito,Sim,Não,1,43.14,1,0,14,Muito satisfeito,Não
+632,53,5060.0,Fortaleza,Loja,Crédito,Não,Sim,10,145.32,5,0,2,Neutro,Não
+633,30,7150.0,Fortaleza,Site,Pix,Sim,Não,3,158.68,1,0,6,Neutro,Não
+634,29,10890.0,Maracanaú,Loja,Débito,Não,Sim,3,238.33,4,1,10,Satisfeito,Não
+635,57,17030.0,Fortaleza,Loja,Pix,Não,Sim,9,138.2,4,0,0,Muito satisfeito,Não
+636,18,4050.0,Fortaleza,App,Pix,Sim,Não,2,78.55,1,0,21,Muito satisfeito,Não
+637,34,3150.0,Caucaia,Loja,Débito,Sim,Sim,6,74.93,5,0,0,Satisfeito,Não
+638,24,5330.0,Eusébio,Loja,Débito,Não,Não,6,94.53,2,0,4,Satisfeito,Não
+639,48,4350.0,Fortaleza,App,Débito,Sim,Sim,7,138.26,2,0,2,Muito satisfeito,Não
+640,72,2400.0,Eusébio,Loja,Débito,Sim,Não,3,237.01,1,0,19,Neutro,Sim
+641,46,2470.0,Fortaleza,Loja,Crédito,Não,Não,6,138.07,4,0,4,Neutro,Não
+642,66,5260.0,Fortaleza,WhatsApp,Débito,Não,Sim,6,79.13,5,0,3,Muito satisfeito,Não
+643,53,3980.0,Fortaleza,App,Débito,Sim,Não,4,66.62,1,0,17,Neutro,Não
+644,24,2810.0,Maracanaú,App,Pix,Sim,Não,7,165.15,3,0,16,Satisfeito,Não
+645,64,4670.0,Fortaleza,Loja,Crédito,Não,Não,5,88.33,2,1,25,Insatisfeito,Sim
+646,45,5360.0,Fortaleza,Loja,Crédito,Não,Sim,3,108.23,1,0,4,Satisfeito,Não
+647,45,8690.0,Fortaleza,Loja,Pix,Não,Sim,7,76.46,7,1,4,Insatisfeito,Não
+648,34,3640.0,Caucaia,Site,Crédito,Não,Não,2,70.92,1,1,8,Insatisfeito,Não
+649,55,3440.0,Fortaleza,Loja,Crédito,Sim,Sim,4,118.72,2,0,4,Satisfeito,Não
+650,22,7320.0,Caucaia,Loja,Débito,Não,Não,2,196.17,1,1,15,Satisfeito,Não
+651,30,2970.0,Fortaleza,App,Crédito,Sim,Não,1,96.26,0,0,45,Neutro,Sim
+652,35,2700.0,Fortaleza,Loja,Pix,Não,Não,1,110.03,0,0,14,Neutro,Sim
+653,32,6340.0,Aquiraz,Site,Pix,Não,Sim,16,122.11,6,1,1,Neutro,Não
+654,49,1410.0,Caucaia,Loja,Débito,Sim,Não,6,69.16,4,0,10,Satisfeito,Não
+655,20,1890.0,Fortaleza,Site,Débito,Não,Não,4,211.88,3,2,17,Insatisfeito,Sim
+656,46,2940.0,Fortaleza,Loja,Crédito,Não,Não,5,112.29,4,0,3,Muito satisfeito,Não
+657,40,4070.0,Fortaleza,Loja,Pix,Não,Sim,7,136.97,6,0,1,Satisfeito,Não
+658,42,2630.0,Fortaleza,Site,Pix,Não,Sim,9,101.56,2,0,4,Neutro,Não
+659,18,3580.0,Fortaleza,Site,Pix,Não,Não,4,110.62,1,0,16,Insatisfeito,Sim
+660,26,4360.0,Maracanaú,App,Dinheiro,Sim,Sim,6,153.75,6,1,3,Neutro,Não
+661,36,4960.0,Fortaleza,WhatsApp,Dinheiro,Sim,Sim,7,175.07,3,0,2,Muito satisfeito,Não
+662,27,5850.0,Fortaleza,Loja,Pix,Não,Não,9,166.6,1,0,3,Neutro,Não
+663,50,2620.0,Eusébio,Loja,Pix,Sim,Sim,6,90.3,5,0,6,Muito satisfeito,Não
+664,42,4400.0,Eusébio,Loja,Pix,Sim,Não,3,136.4,1,1,23,Insatisfeito,Não
+665,67,1920.0,Eusébio,Loja,Débito,Não,Não,5,60.25,0,1,8,Insatisfeito,Não
+666,47,5380.0,Eusébio,Loja,Pix,Não,Não,1,94.51,3,1,19,Neutro,Não
+667,50,4560.0,Maracanaú,Loja,Pix,Não,Não,5,97.44,0,0,4,Muito satisfeito,Não
+668,22,4550.0,Fortaleza,Loja,Pix,Não,Sim,4,70.78,4,0,5,Satisfeito,Não
+669,19,2150.0,Maracanaú,Site,Débito,Não,Não,2,60.2,3,0,7,Neutro,Não
+670,38,6010.0,Caucaia,Site,Pix,Não,Não,7,210.25,0,1,12,Insatisfeito,Sim
+671,25,4180.0,Caucaia,App,Pix,Sim,Sim,3,143.86,5,1,7,Satisfeito,Não
+672,38,4580.0,Caucaia,App,Crédito,Sim,Não,4,66.45,2,1,16,Insatisfeito,Não
+673,38,3800.0,Fortaleza,Loja,Pix,Não,Não,6,81.49,2,0,9,Neutro,Não
+674,50,3550.0,Fortaleza,App,Débito,Sim,Sim,3,154.93,4,0,5,Neutro,Não
+675,25,4340.0,Fortaleza,Site,Débito,Não,Não,5,72.39,0,0,10,Satisfeito,Não
+676,47,4170.0,Eusébio,Site,Débito,Não,Não,3,143.87,3,1,19,Satisfeito,Sim
+677,30,3430.0,Fortaleza,App,Pix,Sim,Sim,10,240.25,4,1,3,Insatisfeito,Não
+678,18,3070.0,Maracanaú,Site,Crédito,Não,Não,4,108.82,1,1,76,Insatisfeito,Sim
+679,48,6690.0,Eusébio,Loja,Dinheiro,Sim,Sim,6,137.39,3,1,9,Insatisfeito,Não
+680,29,6490.0,Eusébio,Loja,Débito,Não,Não,5,206.16,1,0,4,Muito satisfeito,Não
+681,45,2480.0,Fortaleza,Loja,Débito,Não,Não,7,68.1,1,0,7,Neutro,Não
+682,41,4120.0,Maracanaú,WhatsApp,Dinheiro,Sim,Não,5,72.5,1,0,3,Satisfeito,Não
+683,40,4280.0,Caucaia,Loja,Pix,Sim,Não,3,104.87,2,0,16,Neutro,Sim
+684,59,7210.0,Fortaleza,Loja,Crédito,Sim,Não,5,55.51,3,0,11,Neutro,Não
+685,27,4560.0,Fortaleza,Loja,Pix,Sim,Sim,3,88.76,4,0,8,Neutro,Não
+686,52,6000.0,Aquiraz,Loja,Dinheiro,Não,Não,5,117.69,2,1,37,Neutro,Não
+687,40,4210.0,Eusébio,App,Crédito,Sim,Não,1,74.27,0,1,26,Satisfeito,Sim
+688,53,1780.0,Fortaleza,Loja,Crédito,Não,Sim,2,100.02,2,0,9,Muito satisfeito,Não
+689,56,3560.0,Fortaleza,App,Débito,Sim,Sim,3,86.33,3,0,8,Muito satisfeito,Não
+690,47,1950.0,Eusébio,WhatsApp,Pix,Não,Não,5,125.31,0,1,23,Neutro,Não
+691,44,5620.0,Caucaia,App,Crédito,Sim,Não,10,124.51,2,1,4,Neutro,Não
+692,41,5000.0,Fortaleza,Site,Débito,Não,Sim,7,111.64,0,0,2,Muito satisfeito,Não
+693,47,6270.0,Fortaleza,Loja,Débito,Sim,Não,1,195.52,2,0,19,Muito satisfeito,Não
+694,47,4540.0,Fortaleza,WhatsApp,Pix,Não,Sim,7,130.15,0,0,1,Neutro,Não
+695,44,7170.0,Fortaleza,App,Débito,Sim,Sim,3,72.83,3,1,13,Insatisfeito,Não
+696,38,10870.0,Fortaleza,WhatsApp,Crédito,Não,Não,3,118.9,4,1,21,Neutro,Não
+697,65,1410.0,Fortaleza,WhatsApp,Débito,Sim,Sim,8,103.02,0,0,3,Muito satisfeito,Não
+698,51,1410.0,Fortaleza,Loja,Débito,Sim,Sim,5,105.19,1,0,7,Satisfeito,Não
+699,60,4130.0,Fortaleza,WhatsApp,Pix,Não,Não,3,62.35,2,1,29,Muito insatisfeito,Sim
+700,63,5490.0,Fortaleza,Loja,Débito,Não,Não,6,120.42,2,2,13,Insatisfeito,Sim
+701,80,4010.0,Fortaleza,Loja,Pix,Não,Sim,2,101.14,0,2,13,Neutro,Não
+702,39,3540.0,Maracanaú,WhatsApp,Débito,Não,Sim,5,95.5,1,0,5,Muito satisfeito,Não
+703,25,1980.0,Maracanaú,Loja,Débito,Não,Não,9,123.3,3,1,4,Satisfeito,Não
+704,48,5840.0,Eusébio,Loja,Débito,Sim,Sim,7,136.71,5,0,1,Satisfeito,Não
+705,41,6300.0,Fortaleza,Loja,Débito,Sim,Não,7,183.76,2,0,16,Insatisfeito,Não
+706,54,3500.0,Fortaleza,Loja,Dinheiro,Não,Não,5,96.56,1,0,7,Muito satisfeito,Não
+707,52,3960.0,Fortaleza,Loja,Pix,Sim,Sim,2,156.97,3,0,4,Satisfeito,Não
+708,43,3170.0,Eusébio,App,Pix,Sim,Não,4,128.66,3,0,11,Satisfeito,Não
+709,48,1590.0,Fortaleza,WhatsApp,Débito,Não,Sim,5,120.8,2,1,16,Insatisfeito,Não
+710,53,4740.0,Caucaia,Loja,Pix,Não,Sim,5,233.05,2,0,11,Neutro,Não
+711,37,3480.0,Fortaleza,Loja,Débito,Sim,Sim,1,124.62,3,1,7,Satisfeito,Não
+712,49,3280.0,Maracanaú,Loja,Pix,Não,Não,14,94.58,2,1,1,Satisfeito,Não
+713,18,2420.0,Eusébio,Loja,Débito,Não,Não,3,150.93,1,0,8,Neutro,Não
+714,58,3950.0,Eusébio,Loja,Pix,Sim,Sim,6,108.64,4,0,14,Insatisfeito,Não
+715,46,2540.0,Eusébio,WhatsApp,Pix,Não,Não,2,81.06,1,0,21,Neutro,Sim
+716,47,7600.0,Fortaleza,Loja,Pix,Sim,Sim,4,127.63,0,1,5,Neutro,Não
+717,42,2950.0,Caucaia,App,Pix,Sim,Não,1,117.86,0,0,7,Satisfeito,Não
+718,29,3560.0,Eusébio,App,Crédito,Sim,Não,2,125.07,1,0,5,Satisfeito,Sim
+719,25,3500.0,Caucaia,Loja,Débito,Sim,Não,5,112.37,1,0,2,Satisfeito,Não
+720,23,2810.0,Eusébio,Loja,Débito,Não,Sim,3,55.68,0,0,24,Satisfeito,Sim
+721,43,6250.0,Fortaleza,Loja,Crédito,Não,Não,1,137.29,1,0,5,Neutro,Não
+722,33,4450.0,Aquiraz,App,Débito,Sim,Sim,4,127.25,2,1,11,Neutro,Não
+723,33,6550.0,Fortaleza,App,Crédito,Sim,Não,9,203.96,2,1,4,Satisfeito,Não
+724,47,4380.0,Fortaleza,Loja,Pix,Sim,Não,4,98.87,1,1,23,Neutro,Não
+725,38,2560.0,Fortaleza,Loja,Crédito,Sim,Não,3,90.92,0,0,12,Muito satisfeito,Não
+726,36,4910.0,Fortaleza,Site,Débito,Não,Sim,5,99.84,4,0,7,Satisfeito,Não
+727,57,3260.0,Fortaleza,Loja,Débito,Não,Não,3,147.26,2,0,8,Insatisfeito,Não
+728,40,2030.0,Fortaleza,App,Crédito,Sim,Não,1,132.25,1,0,38,Neutro,Sim
+729,36,3740.0,Fortaleza,Loja,Débito,Não,Sim,4,174.67,2,1,10,Neutro,Não
+730,30,6410.0,Maracanaú,WhatsApp,Pix,Não,Não,2,130.76,0,0,25,Neutro,Sim
+731,18,3100.0,Fortaleza,App,Pix,Sim,Não,3,94.85,0,0,9,Satisfeito,Não
+732,43,3940.0,Fortaleza,Loja,Débito,Não,Sim,3,76.07,5,0,4,Neutro,Não
+733,33,5080.0,Eusébio,App,Pix,Sim,Sim,7,123.7,5,0,3,Neutro,Não
+734,26,4270.0,Fortaleza,WhatsApp,Débito,Não,Não,3,82.64,1,0,2,Satisfeito,Não
+735,51,8590.0,Caucaia,Site,Dinheiro,Não,Não,5,155.5,1,0,19,Insatisfeito,Sim
+736,28,1940.0,Fortaleza,Site,Pix,Não,Sim,7,127.18,5,0,3,Satisfeito,Não
+737,55,5000.0,Maracanaú,Loja,Pix,Não,Não,6,163.96,0,0,5,Satisfeito,Não
+738,50,2600.0,Fortaleza,Site,Crédito,Sim,Não,3,116.91,0,1,18,Insatisfeito,Não
+739,33,5100.0,Eusébio,Loja,Pix,Sim,Sim,3,146.31,2,0,7,Satisfeito,Não
+740,18,5570.0,Maracanaú,App,Pix,Sim,Sim,5,141.42,2,0,7,Muito satisfeito,Não
+741,34,2500.0,Aquiraz,Loja,Pix,Não,Sim,2,68.47,1,1,21,Insatisfeito,Sim
+742,28,1720.0,Aquiraz,App,Débito,Sim,Sim,13,132.19,7,0,1,Muito satisfeito,Não
+743,40,4590.0,Aquiraz,Loja,Pix,Não,Não,5,84.4,0,1,13,Neutro,Sim
+744,60,3280.0,Fortaleza,Loja,Débito,Não,Sim,6,172.41,3,1,4,Neutro,Não
+745,61,4410.0,Fortaleza,Loja,Crédito,Não,Sim,7,213.69,1,1,11,Muito satisfeito,Não
+746,55,2620.0,Fortaleza,Loja,Débito,Sim,Não,5,116.83,1,0,3,Satisfeito,Não
+747,23,2740.0,Eusébio,App,Crédito,Sim,Sim,5,48.13,3,1,29,Neutro,Não
+748,59,2490.0,Maracanaú,Loja,Débito,Não,Não,1,146.06,0,1,5,Satisfeito,Não
+749,57,4720.0,Maracanaú,Loja,Pix,Sim,Sim,5,110.36,3,1,6,Neutro,Não
+750,38,1550.0,Eusébio,Loja,Débito,Sim,Não,1,61.1,0,1,9,Neutro,Não
+751,37,3530.0,Eusébio,App,Pix,Sim,Não,2,98.46,0,0,18,Satisfeito,Não
+752,43,2190.0,Fortaleza,App,Pix,Sim,Não,3,112.56,1,0,37,Neutro,Sim
+753,50,4780.0,Fortaleza,App,Crédito,Sim,Não,4,204.54,0,0,9,Satisfeito,Não
+754,33,6600.0,Fortaleza,App,Crédito,Sim,Sim,3,63.49,5,0,2,Muito satisfeito,Não
+755,50,4140.0,Fortaleza,Loja,Crédito,Não,Não,1,106.16,2,0,33,Insatisfeito,Não
+756,45,4520.0,Caucaia,Loja,Débito,Não,Não,3,96.94,2,0,4,Satisfeito,Não
+757,48,6560.0,Maracanaú,Loja,Débito,Não,Sim,7,110.06,3,2,4,Neutro,Não
+758,58,3430.0,Eusébio,Loja,Crédito,Não,Sim,9,135.03,3,1,3,Muito satisfeito,Não
+759,28,3780.0,Maracanaú,Loja,Crédito,Não,Sim,8,88.17,3,0,3,Neutro,Não
+760,34,5460.0,Fortaleza,WhatsApp,Débito,Não,Não,7,153.78,5,0,7,Neutro,Não
+761,33,2940.0,Fortaleza,App,Crédito,Sim,Sim,3,76.32,3,1,3,Satisfeito,Não
+762,45,6880.0,Caucaia,WhatsApp,Pix,Não,Não,3,79.53,0,0,17,Satisfeito,Não
+763,50,10580.0,Fortaleza,WhatsApp,Pix,Sim,Não,3,310.98,0,0,11,Neutro,Não
+764,49,5540.0,Maracanaú,Loja,Pix,Não,Sim,4,122.46,3,1,3,Satisfeito,Não
+765,73,3660.0,Fortaleza,Loja,Dinheiro,Não,Sim,6,92.74,4,0,0,Satisfeito,Não
+766,52,2290.0,Maracanaú,Loja,Pix,Não,Não,5,74.39,1,1,9,Neutro,Não
+767,47,1570.0,Fortaleza,Loja,Crédito,Sim,Não,5,47.07,2,1,2,Neutro,Não
+768,51,2730.0,Fortaleza,Loja,Dinheiro,Não,Não,8,111.93,2,1,15,Insatisfeito,Não
+769,47,3120.0,Fortaleza,Loja,Débito,Não,Não,2,135.32,2,0,9,Neutro,Não
+770,42,4560.0,Caucaia,Loja,Pix,Não,Não,3,93.71,1,2,62,Neutro,Sim
+771,35,3450.0,Maracanaú,Loja,Débito,Não,Sim,5,274.25,1,1,9,Neutro,Sim
+772,32,2930.0,Aquiraz,App,Pix,Sim,Sim,6,59.97,0,0,27,Neutro,Não
+773,46,3560.0,Fortaleza,App,Crédito,Sim,Sim,9,139.83,4,0,1,Satisfeito,Não
+774,65,4680.0,Caucaia,App,Pix,Sim,Não,4,141.67,1,2,5,Satisfeito,Não
+775,58,5090.0,Fortaleza,Loja,Débito,Não,Não,2,152.81,2,0,15,Neutro,Não
+776,47,3880.0,Caucaia,WhatsApp,Crédito,Não,Não,3,106.68,3,1,15,Insatisfeito,Não
+777,58,4890.0,Maracanaú,Loja,Débito,Não,Sim,5,88.4,3,1,1,Neutro,Não
+778,45,3980.0,Maracanaú,App,Pix,Sim,Sim,3,99.15,6,0,3,Satisfeito,Não
+779,64,2480.0,Maracanaú,Loja,Pix,Não,Sim,7,86.23,6,0,4,Insatisfeito,Não
+780,54,1900.0,Fortaleza,Loja,Pix,Sim,Não,9,118.63,4,0,2,Neutro,Não
+781,47,5410.0,Fortaleza,WhatsApp,Crédito,Não,Sim,10,151.22,4,0,4,Satisfeito,Não
+782,37,4730.0,Fortaleza,Loja,Crédito,Não,Não,4,81.37,2,2,4,Muito insatisfeito,Sim
+783,47,1750.0,Fortaleza,WhatsApp,Pix,Não,Não,4,152.54,2,1,17,Neutro,Sim
+784,29,3190.0,Fortaleza,Loja,Pix,Não,Não,4,124.48,1,0,14,Satisfeito,Não
+785,38,11120.0,Fortaleza,Loja,Dinheiro,Não,Sim,9,171.88,8,1,3,Neutro,Não
+786,41,1410.0,Fortaleza,WhatsApp,Pix,Não,Não,3,125.45,1,0,29,Satisfeito,Não
+787,22,3970.0,Fortaleza,Loja,Pix,Não,Não,1,84.22,1,0,21,Neutro,Sim
+788,60,4720.0,Fortaleza,Loja,Débito,Não,Sim,6,179.81,8,0,1,Satisfeito,Não
+789,59,1860.0,Eusébio,Loja,Pix,Sim,Não,2,85.25,2,0,29,Satisfeito,Não
+790,32,2500.0,Fortaleza,WhatsApp,Débito,Não,Não,4,109.88,2,0,6,Neutro,Não
+791,21,6840.0,Fortaleza,WhatsApp,Débito,Não,Sim,5,78.72,2,1,3,Muito satisfeito,Não
+792,38,6760.0,Maracanaú,WhatsApp,Pix,Não,Sim,5,116.58,5,1,10,Neutro,Não
+793,26,5330.0,Fortaleza,App,Crédito,Sim,Não,6,105.86,0,1,4,Satisfeito,Não
+794,59,9400.0,Fortaleza,Site,Crédito,Não,Não,3,105.35,3,1,8,Insatisfeito,Não
+795,42,2720.0,Fortaleza,Loja,Dinheiro,Sim,Não,4,104.45,1,0,20,Insatisfeito,Não
+796,61,5310.0,Caucaia,Loja,Pix,Não,Sim,6,126.63,3,2,11,Insatisfeito,Não
+797,18,1740.0,Maracanaú,App,Débito,Sim,Sim,4,95.73,2,0,5,Insatisfeito,Não
+798,53,2280.0,Fortaleza,Loja,Dinheiro,Não,Não,7,128.34,2,3,11,Muito insatisfeito,Sim
+799,42,2820.0,Maracanaú,Loja,Dinheiro,Não,Não,4,108.81,0,1,21,Neutro,Não
+800,35,1710.0,Maracanaú,Loja,Débito,Não,Não,3,156.79,4,2,41,Muito insatisfeito,Sim
+801,21,2610.0,Fortaleza,App,Crédito,Sim,Não,1,89.53,1,0,14,Neutro,Não
+802,23,1740.0,Fortaleza,Site,Crédito,Não,Sim,8,65.61,6,1,3,Neutro,Não
+803,48,2060.0,Fortaleza,Loja,Crédito,Sim,Sim,5,135.24,7,0,3,Muito satisfeito,Não
+804,28,2900.0,Fortaleza,Site,Débito,Não,Não,3,84.67,3,0,13,Satisfeito,Sim
+805,51,9740.0,Eusébio,Loja,Crédito,Sim,Sim,4,144.24,1,2,2,Satisfeito,Não
+806,37,5250.0,Eusébio,Site,Pix,Não,Sim,10,170.84,1,1,1,Satisfeito,Não
+807,41,5300.0,Aquiraz,Loja,Pix,Não,Não,5,80.27,1,1,66,Insatisfeito,Sim
+808,60,3570.0,Fortaleza,Site,Débito,Não,Não,6,117.87,2,0,22,Insatisfeito,Sim
+809,42,3860.0,Maracanaú,App,Crédito,Sim,Sim,6,125.13,3,0,4,Muito satisfeito,Não
+810,45,2600.0,Fortaleza,App,Crédito,Sim,Não,4,73.35,1,2,17,Satisfeito,Não
+811,55,1940.0,Caucaia,Loja,Débito,Não,Sim,6,73.09,4,0,2,Satisfeito,Não
+812,69,4330.0,Fortaleza,Site,Pix,Não,Não,2,112.49,0,1,18,Neutro,Sim
+813,23,2850.0,Eusébio,App,Crédito,Sim,Não,5,141.45,2,0,2,Satisfeito,Não
+814,47,3540.0,Fortaleza,WhatsApp,Débito,Não,Sim,6,59.86,6,1,5,Neutro,Não
+815,18,6480.0,Aquiraz,App,Débito,Sim,Não,1,128.35,0,3,42,Neutro,Sim
+816,55,4020.0,Maracanaú,Loja,Débito,Não,Sim,7,81.84,4,0,7,Insatisfeito,Não
+817,31,2650.0,Fortaleza,Loja,Pix,Não,Não,3,124.6,1,0,12,Satisfeito,Não
+818,65,12030.0,Fortaleza,Loja,Crédito,Sim,Não,5,155.81,0,2,24,Satisfeito,Sim
+819,40,6960.0,Aquiraz,App,Crédito,Sim,Não,4,102.89,2,2,13,Neutro,Sim
+820,28,2960.0,Fortaleza,Site,Débito,Não,Sim,4,102.77,3,0,13,Satisfeito,Não
+821,49,2110.0,Caucaia,Loja,Pix,Sim,Não,3,104.57,0,0,7,Insatisfeito,Não
+822,38,2930.0,Maracanaú,Loja,Débito,Não,Sim,7,135.05,1,0,6,Neutro,Não
+823,56,9000.0,Fortaleza,Loja,Crédito,Não,Não,6,207.33,4,0,1,Muito satisfeito,Não
+824,42,3760.0,Aquiraz,Loja,Pix,Não,Não,6,98.82,0,1,10,Neutro,Não
+825,57,3020.0,Fortaleza,Site,Pix,Não,Não,3,59.37,0,1,27,Muito insatisfeito,Sim
+826,54,4020.0,Maracanaú,Loja,Crédito,Não,Sim,5,99.5,5,0,1,Neutro,Não
+827,37,6990.0,Fortaleza,Loja,Crédito,Não,Sim,8,94.88,3,0,3,Muito satisfeito,Não
+828,46,5990.0,Fortaleza,Loja,Débito,Não,Não,2,150.53,1,0,7,Neutro,Não
+829,51,3570.0,Aquiraz,App,Pix,Sim,Não,5,128.43,3,1,11,Neutro,Não
+830,55,5700.0,Fortaleza,Loja,Débito,Não,Sim,8,183.22,3,0,1,Satisfeito,Não
+831,27,5230.0,Fortaleza,App,Pix,Sim,Sim,3,54.94,4,0,3,Muito satisfeito,Não
+832,49,5320.0,Maracanaú,App,Crédito,Sim,Sim,4,57.83,5,0,7,Muito satisfeito,Não
+833,26,4060.0,Eusébio,Loja,Débito,Sim,Não,3,125.58,0,2,12,Neutro,Não
+834,55,1410.0,Fortaleza,Loja,Pix,Sim,Sim,2,60.16,3,0,3,Muito satisfeito,Não
+835,46,2150.0,Fortaleza,Site,Dinheiro,Não,Não,7,71.64,1,1,8,Neutro,Sim
+836,56,5910.0,Maracanaú,Loja,Dinheiro,Não,Não,2,83.14,0,0,34,Neutro,Sim
+837,44,4110.0,Fortaleza,Loja,Crédito,Não,Sim,4,72.31,2,0,8,Insatisfeito,Não
+838,57,2770.0,Fortaleza,Site,Débito,Não,Sim,6,127.59,3,0,9,Satisfeito,Não
+839,45,7560.0,Aquiraz,App,Pix,Sim,Não,4,178.25,1,1,23,Neutro,Sim
+840,51,4270.0,Fortaleza,Loja,Débito,Não,Não,4,88.41,1,1,17,Neutro,Sim
+841,50,6030.0,Eusébio,Loja,Crédito,Não,Não,6,150.78,3,1,6,Insatisfeito,Não
+842,45,5460.0,Aquiraz,Loja,Débito,Sim,Não,3,97.49,2,1,10,Insatisfeito,Sim
+843,62,2290.0,Eusébio,Loja,Pix,Não,Sim,3,135.95,1,1,8,Satisfeito,Não
+844,24,4050.0,Fortaleza,Loja,Débito,Sim,Não,5,76.73,3,0,1,Satisfeito,Não
+845,23,4810.0,Eusébio,App,Crédito,Sim,Não,5,103.68,2,0,3,Muito satisfeito,Não
+846,39,2810.0,Eusébio,Loja,Débito,Não,Não,2,81.07,3,0,6,Satisfeito,Não
+847,41,4930.0,Aquiraz,WhatsApp,Débito,Não,Sim,5,129.94,2,0,2,Neutro,Não
+848,31,3450.0,Caucaia,Loja,Pix,Não,Sim,4,103.01,5,1,7,Insatisfeito,Não
+849,49,3310.0,Fortaleza,Loja,Crédito,Não,Não,11,201.29,1,0,2,Satisfeito,Não
+850,37,3340.0,Fortaleza,Loja,Débito,Não,Não,4,114.83,1,0,2,Satisfeito,Não
+851,51,3660.0,Fortaleza,Loja,Crédito,Não,Não,5,133.42,1,1,6,Insatisfeito,Sim
+852,50,3710.0,Fortaleza,App,Débito,Sim,Sim,7,154.24,0,0,0,Satisfeito,Não
+853,56,1960.0,Fortaleza,Loja,Crédito,Não,Não,1,97.63,1,0,3,Neutro,Sim
+854,30,2880.0,Fortaleza,App,Pix,Sim,Não,8,114.92,2,0,3,Neutro,Não
+855,28,4190.0,Fortaleza,App,Pix,Sim,Sim,9,132.85,3,0,3,Satisfeito,Não
+856,25,2550.0,Caucaia,Site,Crédito,Não,Não,3,113.72,1,0,5,Satisfeito,Não
+857,41,3440.0,Fortaleza,Loja,Débito,Não,Sim,6,154.86,3,1,11,Neutro,Não
+858,59,3750.0,Fortaleza,WhatsApp,Crédito,Não,Não,4,118.21,1,0,20,Satisfeito,Não
+859,44,3300.0,Maracanaú,WhatsApp,Pix,Não,Sim,4,115.44,3,3,1,Satisfeito,Não
+860,31,5030.0,Caucaia,Loja,Débito,Não,Sim,7,120.78,2,3,10,Muito insatisfeito,Não
+861,55,5920.0,Fortaleza,WhatsApp,Pix,Sim,Não,3,133.97,1,1,11,Insatisfeito,Sim
+862,60,4600.0,Fortaleza,Loja,Pix,Sim,Não,3,71.84,2,1,10,Neutro,Não
+863,26,2770.0,Caucaia,Site,Pix,Não,Não,3,92.79,0,0,6,Insatisfeito,Não
+864,26,3380.0,Fortaleza,Loja,Pix,Não,Não,2,75.27,2,0,19,Insatisfeito,Sim
+865,49,2770.0,Fortaleza,Loja,Pix,Sim,Não,5,129.48,1,0,3,Neutro,Sim
+866,18,3960.0,Fortaleza,Loja,Débito,Não,Não,3,110.07,2,0,2,Muito satisfeito,Não
+867,39,7900.0,Fortaleza,Loja,Débito,Não,Sim,4,311.11,1,0,8,Satisfeito,Não
+868,44,2170.0,Fortaleza,Loja,Débito,Não,Não,4,87.66,1,1,15,Neutro,Não
+869,44,5060.0,Maracanaú,Loja,Débito,Não,Sim,10,296.35,3,0,3,Muito satisfeito,Não
+870,53,4450.0,Fortaleza,App,Pix,Sim,Sim,6,174.35,5,0,7,Insatisfeito,Não
+871,58,5380.0,Caucaia,WhatsApp,Pix,Não,Sim,7,158.93,0,2,14,Neutro,Sim
+872,31,2070.0,Fortaleza,Loja,Crédito,Não,Não,5,141.43,2,0,4,Muito satisfeito,Não
+873,37,4580.0,Aquiraz,Loja,Débito,Não,Não,5,98.09,1,0,5,Neutro,Não
+874,38,2530.0,Caucaia,App,Pix,Sim,Sim,5,116.56,2,0,3,Muito satisfeito,Não
+875,29,7490.0,Fortaleza,App,Crédito,Sim,Não,3,121.3,1,0,11,Neutro,Sim
+876,58,3920.0,Fortaleza,WhatsApp,Pix,Não,Não,2,160.7,0,0,4,Satisfeito,Não
+877,47,4130.0,Fortaleza,Loja,Pix,Não,Não,2,130.71,3,0,3,Muito satisfeito,Não
+878,43,4720.0,Eusébio,Loja,Pix,Não,Sim,5,101.6,1,0,6,Neutro,Não
+879,38,7920.0,Fortaleza,Site,Crédito,Sim,Sim,3,124.6,1,1,23,Neutro,Não
+880,23,1410.0,Fortaleza,Loja,Débito,Não,Sim,7,62.04,5,0,3,Satisfeito,Não
+881,52,6490.0,Eusébio,Loja,Pix,Não,Sim,6,249.15,2,1,3,Muito satisfeito,Não
+882,26,3020.0,Fortaleza,Loja,Crédito,Não,Não,5,134.76,5,0,6,Insatisfeito,Não
+883,40,3870.0,Fortaleza,Loja,Crédito,Não,Não,9,268.1,1,0,2,Satisfeito,Não
+884,18,1870.0,Maracanaú,Loja,Pix,Não,Não,9,91.81,1,1,13,Neutro,Não
+885,45,2960.0,Maracanaú,Site,Crédito,Não,Sim,5,110.5,3,1,4,Satisfeito,Não
+886,56,3650.0,Fortaleza,Loja,Pix,Não,Sim,5,82.07,3,2,13,Insatisfeito,Não
+887,72,4700.0,Fortaleza,Loja,Débito,Não,Não,7,152.98,2,0,2,Neutro,Não
+888,50,3640.0,Fortaleza,Loja,Pix,Não,Não,2,125.97,1,0,37,Insatisfeito,Sim
+889,30,11400.0,Caucaia,Loja,Crédito,Não,Sim,4,144.24,1,0,1,Satisfeito,Não
+890,37,2660.0,Fortaleza,Loja,Pix,Não,Sim,14,122.91,4,0,0,Satisfeito,Não
+891,66,2620.0,Fortaleza,Loja,Crédito,Não,Não,4,95.9,1,0,5,Neutro,Não
+892,58,3540.0,Fortaleza,Loja,Débito,Não,Sim,6,113.23,4,0,4,Neutro,Não
+893,43,3470.0,Maracanaú,Loja,Pix,Não,Não,3,82.84,1,0,1,Neutro,Não
+894,35,4560.0,Maracanaú,Loja,Pix,Não,Não,5,115.91,1,0,10,Neutro,Não
+895,49,4260.0,Caucaia,Loja,Pix,Sim,Sim,3,108.18,6,1,14,Muito satisfeito,Não
+896,60,3520.0,Caucaia,Loja,Pix,Não,Não,2,67.23,0,0,8,Neutro,Não
+897,51,7310.0,Fortaleza,App,Crédito,Sim,Sim,6,271.09,5,0,4,Satisfeito,Não
+898,42,5970.0,Fortaleza,Loja,Pix,Sim,Não,4,149.39,2,0,4,Insatisfeito,Não
+899,32,7270.0,Fortaleza,App,Crédito,Sim,Não,5,106.76,0,2,26,Insatisfeito,Sim
+900,45,2760.0,Maracanaú,Loja,Pix,Sim,Sim,6,102.39,4,0,1,Muito satisfeito,Não
+901,45,4170.0,Caucaia,App,Dinheiro,Sim,Sim,9,87.13,3,0,6,Muito satisfeito,Não
+902,63,4030.0,Fortaleza,Site,Débito,Não,Sim,5,64.97,4,1,7,Satisfeito,Não
+903,21,5060.0,Fortaleza,Site,Pix,Não,Sim,7,165.48,3,0,4,Satisfeito,Não
+904,25,4440.0,Fortaleza,Site,Pix,Não,Não,4,124.17,1,0,13,Neutro,Não
+905,45,13800.0,Fortaleza,App,Pix,Sim,Não,4,164.36,2,2,18,Neutro,Sim
+906,45,2670.0,Fortaleza,WhatsApp,Crédito,Não,Não,4,118.54,1,1,4,Satisfeito,Não
+907,47,2570.0,Fortaleza,WhatsApp,Dinheiro,Sim,Não,2,103.78,1,0,6,Satisfeito,Não
+908,34,4690.0,Maracanaú,Site,Crédito,Não,Não,4,113.47,2,0,31,Neutro,Não
+909,36,3460.0,Fortaleza,App,Pix,Sim,Sim,5,158.26,2,1,12,Insatisfeito,Não
+910,60,1880.0,Fortaleza,Loja,Pix,Não,Não,1,130.51,0,1,12,Insatisfeito,Sim
+911,44,2440.0,Fortaleza,WhatsApp,Crédito,Sim,Não,5,87.58,1,0,15,Neutro,Não
+912,63,7460.0,Eusébio,Loja,Crédito,Sim,Sim,3,110.84,3,1,12,Neutro,Não
+913,41,2240.0,Eusébio,Loja,Débito,Sim,Não,4,70.12,1,0,12,Insatisfeito,Não
+914,45,6210.0,Fortaleza,Loja,Débito,Não,Sim,5,99.08,2,0,6,Satisfeito,Não
+915,28,4250.0,Maracanaú,Loja,Dinheiro,Não,Sim,7,177.45,4,0,3,Satisfeito,Não
+916,29,6340.0,Maracanaú,Site,Crédito,Não,Não,6,251.8,4,0,6,Satisfeito,Não
+917,24,2640.0,Fortaleza,App,Pix,Sim,Sim,11,50.84,4,0,2,Neutro,Não
+918,27,5640.0,Maracanaú,Loja,Pix,Não,Sim,7,111.49,4,0,3,Satisfeito,Não
+919,31,6450.0,Fortaleza,App,Débito,Sim,Sim,9,90.58,4,0,4,Satisfeito,Não
+920,50,3070.0,Fortaleza,WhatsApp,Crédito,Não,Sim,4,118.82,2,1,3,Neutro,Não
+921,34,3940.0,Maracanaú,Loja,Crédito,Sim,Sim,3,179.12,2,1,4,Neutro,Não
+922,31,2780.0,Maracanaú,Loja,Pix,Não,Não,6,54.48,4,0,6,Muito insatisfeito,Não
+923,18,7710.0,Fortaleza,Loja,Crédito,Não,Sim,4,104.05,3,1,4,Neutro,Não
+924,37,3250.0,Fortaleza,WhatsApp,Pix,Não,Sim,5,82.4,0,0,8,Satisfeito,Não
+925,38,2970.0,Eusébio,Loja,Pix,Sim,Sim,4,82.16,2,1,6,Insatisfeito,Sim
+926,39,2240.0,Fortaleza,Site,Crédito,Não,Não,6,143.25,1,0,20,Insatisfeito,Sim
+927,67,3920.0,Fortaleza,Loja,Crédito,Sim,Não,3,182.24,2,0,3,Insatisfeito,Não
+928,47,3390.0,Aquiraz,Loja,Débito,Não,Não,2,175.17,2,1,2,Neutro,Não
+929,44,7960.0,Fortaleza,Loja,Débito,Não,Não,12,139.94,4,1,2,Satisfeito,Não
+930,40,6410.0,Caucaia,Loja,Pix,Sim,Não,2,135.2,2,0,8,Insatisfeito,Não
+931,39,3470.0,Fortaleza,Loja,Crédito,Sim,Não,7,138.74,3,0,11,Neutro,Não
+932,54,5580.0,Fortaleza,Loja,Dinheiro,Não,Sim,7,131.27,2,0,6,Neutro,Não
+933,65,4270.0,Fortaleza,Loja,Débito,Não,Não,3,126.92,0,0,17,Muito satisfeito,Não
+934,52,2720.0,Fortaleza,Loja,Crédito,Sim,Sim,9,128.78,5,0,3,Neutro,Não
+935,33,1410.0,Maracanaú,App,Débito,Sim,Sim,6,56.82,3,0,1,Satisfeito,Não
+936,42,4690.0,Caucaia,Loja,Pix,Não,Não,5,72.96,2,0,5,Insatisfeito,Não
+937,41,4650.0,Caucaia,Loja,Débito,Não,Não,1,99.3,2,0,6,Satisfeito,Sim
+938,18,1800.0,Fortaleza,App,Débito,Sim,Não,1,90.07,1,0,10,Neutro,Sim
+939,48,3620.0,Maracanaú,Loja,Débito,Sim,Não,2,127.97,0,1,89,Muito insatisfeito,Sim
+940,23,3190.0,Eusébio,Loja,Pix,Sim,Não,2,117.48,2,0,10,Neutro,Sim
+941,44,1920.0,Aquiraz,Loja,Pix,Sim,Sim,4,131.61,3,2,14,Neutro,Não
+942,38,2830.0,Fortaleza,App,Crédito,Sim,Sim,7,187.52,2,1,23,Insatisfeito,Sim
+943,22,3140.0,Fortaleza,App,Débito,Sim,Não,6,51.19,1,2,1,Muito insatisfeito,Não
+944,18,6510.0,Fortaleza,App,Pix,Sim,Sim,9,195.87,3,0,0,Muito satisfeito,Não
+945,53,5380.0,Eusébio,Loja,Pix,Sim,Não,3,95.9,0,0,18,Neutro,Sim
+946,38,7200.0,Fortaleza,Loja,Crédito,Não,Sim,5,77.32,5,1,3,Neutro,Não
+947,50,2650.0,Fortaleza,Loja,Dinheiro,Não,Não,15,100.52,3,2,1,Neutro,Não
+948,21,2020.0,Eusébio,WhatsApp,Pix,Não,Sim,8,55.86,4,1,5,Satisfeito,Não
+949,37,2710.0,Caucaia,WhatsApp,Pix,Não,Não,2,121.58,0,0,37,Insatisfeito,Sim
+950,55,3050.0,Fortaleza,Loja,Pix,Não,Não,4,158.5,1,0,1,Neutro,Não
+951,40,4260.0,Fortaleza,Loja,Crédito,Não,Sim,3,108.69,4,1,11,Satisfeito,Não
+952,33,2730.0,Caucaia,Loja,Crédito,Não,Não,5,87.71,2,1,26,Neutro,Não
+953,50,3520.0,Fortaleza,Loja,Pix,Não,Não,3,83.57,2,1,3,Neutro,Não
+954,46,3940.0,Aquiraz,Loja,Crédito,Não,Não,8,71.79,0,0,2,Neutro,Não
+955,49,3870.0,Caucaia,App,Pix,Sim,Sim,3,227.31,2,0,11,Neutro,Não
+956,50,9720.0,Maracanaú,App,Débito,Sim,Não,2,101.78,1,0,71,Insatisfeito,Sim
+957,39,4830.0,Caucaia,Loja,Crédito,Não,Não,5,71.29,1,0,4,Muito satisfeito,Não
+958,43,1590.0,Fortaleza,Site,Débito,Não,Não,3,208.72,0,0,3,Neutro,Sim
+959,49,5270.0,Fortaleza,Loja,Pix,Não,Não,4,180.1,1,0,2,Neutro,Não
+960,36,2000.0,Eusébio,App,Débito,Sim,Sim,4,229.32,4,0,22,Neutro,Não
+961,27,1410.0,Fortaleza,Loja,Débito,Não,Não,6,116.54,4,1,27,Insatisfeito,Não
+962,31,3040.0,Maracanaú,Loja,Pix,Sim,Sim,5,73.56,0,0,8,Insatisfeito,Não
+963,43,5420.0,Fortaleza,Loja,Crédito,Sim,Não,3,121.31,1,0,5,Neutro,Não
+964,32,3770.0,Aquiraz,Site,Crédito,Não,Sim,12,106.74,2,0,0,Insatisfeito,Não
+965,24,3350.0,Fortaleza,Loja,Pix,Sim,Não,2,101.09,5,0,24,Insatisfeito,Não
+966,48,2520.0,Aquiraz,Loja,Débito,Não,Não,1,70.28,3,1,8,Neutro,Sim
+967,40,5720.0,Eusébio,App,Débito,Sim,Sim,6,136.45,1,0,4,Satisfeito,Não
+968,74,8060.0,Aquiraz,App,Pix,Sim,Sim,10,185.66,3,0,2,Insatisfeito,Não
+969,37,6770.0,Fortaleza,WhatsApp,Crédito,Não,Sim,2,92.24,3,0,9,Satisfeito,Não
+970,52,6910.0,Aquiraz,Loja,Pix,Não,Não,10,145.13,0,0,6,Neutro,Não
+971,39,1760.0,Maracanaú,Loja,Débito,Não,Não,4,120.12,0,2,37,Insatisfeito,Sim
+972,40,4130.0,Eusébio,App,Pix,Sim,Sim,3,84.78,3,0,17,Muito satisfeito,Não
+973,54,5740.0,Fortaleza,Loja,Pix,Sim,Sim,7,92.51,6,0,2,Insatisfeito,Não
+974,25,2860.0,Fortaleza,Site,Crédito,Não,Sim,5,120.14,2,0,1,Neutro,Não
+975,43,3830.0,Fortaleza,Loja,Débito,Não,Sim,6,107.87,2,1,5,Satisfeito,Não
+976,33,4220.0,Fortaleza,Loja,Pix,Sim,Não,16,114.14,1,0,1,Satisfeito,Não
+977,58,2040.0,Eusébio,Site,Débito,Não,Sim,5,84.4,3,0,8,Insatisfeito,Não
+978,58,3840.0,Fortaleza,Loja,Pix,Não,Sim,7,56.78,7,0,4,Insatisfeito,Não
+979,33,3030.0,Fortaleza,Loja,Crédito,Não,Não,2,131.36,2,1,9,Satisfeito,Não
+980,55,2110.0,Aquiraz,Loja,Débito,Não,Sim,9,79.35,3,0,0,Muito satisfeito,Não
+981,34,1410.0,Eusébio,Loja,Crédito,Não,Não,12,97.7,3,0,6,Satisfeito,Não
+982,46,3740.0,Caucaia,Loja,Débito,Sim,Sim,2,100.16,3,1,15,Neutro,Não
+983,50,5130.0,Eusébio,Loja,Dinheiro,Sim,Não,5,133.11,2,1,17,Satisfeito,Não
+984,20,8000.0,Aquiraz,Loja,Pix,Não,Não,2,150.52,1,0,35,Neutro,Sim
+985,38,4850.0,Eusébio,Loja,Crédito,Não,Não,2,219.27,0,0,9,Muito satisfeito,Não
+986,18,6200.0,Caucaia,App,Débito,Sim,Sim,2,135.53,3,1,26,Insatisfeito,Sim
+987,53,4790.0,Aquiraz,Loja,Débito,Não,Não,3,133.14,1,1,11,Satisfeito,Não
+988,29,6330.0,Maracanaú,WhatsApp,Débito,Não,Não,2,231.29,3,0,20,Satisfeito,Não
+989,21,2350.0,Fortaleza,Site,Crédito,Não,Não,8,190.59,2,1,19,Neutro,Não
+990,47,1920.0,Caucaia,Loja,Débito,Não,Sim,7,83.44,4,0,5,Neutro,Não
+991,30,3330.0,Caucaia,App,Débito,Sim,Sim,5,82.79,1,0,20,Neutro,Sim
+992,19,2750.0,Aquiraz,Site,Débito,Não,Não,8,71.92,5,0,3,Satisfeito,Não
+993,61,8360.0,Fortaleza,Loja,Pix,Não,Sim,4,133.53,2,0,1,Satisfeito,Não
+994,62,3050.0,Fortaleza,Site,Pix,Sim,Sim,4,84.23,1,1,7,Muito satisfeito,Não
+995,20,2670.0,Fortaleza,App,Dinheiro,Sim,Não,5,48.44,0,0,12,Satisfeito,Não
+996,36,2070.0,Fortaleza,Loja,Crédito,Não,Sim,5,145.33,0,0,6,Muito satisfeito,Não
+997,18,3480.0,Fortaleza,Loja,Pix,Não,Sim,7,132.5,2,0,2,Satisfeito,Não
+998,41,3740.0,Aquiraz,Loja,Débito,Não,Não,7,102.53,2,3,9,Muito insatisfeito,Não
+999,32,3330.0,Fortaleza,Loja,Crédito,Sim,Não,6,80.67,5,1,9,Neutro,Não
+1000,44,2310.0,Fortaleza,Loja,Débito,Não,Não,4,121.41,0,1,19,Satisfeito,Sim
+1001,32,2800.0,Maracanaú,Loja,Crédito,Não,Não,3,87.76,3,0,4,Satisfeito,Não
+1002,43,3850.0,Caucaia,Loja,Crédito,Não,Sim,6,50.23,3,0,5,Satisfeito,Não
+1003,23,1640.0,Caucaia,App,Débito,Sim,Sim,4,119.34,0,0,14,Muito satisfeito,Não
+1004,66,8160.0,Fortaleza,Loja,Pix,Sim,Sim,6,99.21,2,0,1,Satisfeito,Não
+1005,54,5460.0,Fortaleza,Loja,Crédito,Não,Não,2,75.16,4,0,8,Neutro,Não
+1006,58,5270.0,Fortaleza,App,Crédito,Sim,Sim,4,244.45,1,0,10,Neutro,Não
+1007,30,3980.0,Caucaia,Loja,Débito,Não,Não,4,95.45,1,0,19,Insatisfeito,Não
+1008,38,2730.0,Maracanaú,Loja,Pix,Não,Não,3,119.23,0,1,9,Neutro,Não
+1009,60,4420.0,Maracanaú,Loja,Pix,Não,Sim,4,110.3,3,1,5,Insatisfeito,Não
+1010,46,3620.0,Fortaleza,Loja,Crédito,Sim,Sim,3,132.09,6,0,7,Satisfeito,Não
+1011,60,3420.0,Fortaleza,Loja,Pix,Não,Não,2,76.05,2,1,25,Insatisfeito,Sim
+1012,48,4090.0,Maracanaú,Loja,Pix,Não,Não,3,99.6,2,0,26,Neutro,Não
+1013,35,2450.0,Eusébio,Loja,Pix,Não,Não,5,140.0,1,1,9,Neutro,Não
+1014,49,5900.0,Caucaia,Loja,Dinheiro,Sim,Sim,7,139.6,4,1,1,Neutro,Não
+1015,63,5180.0,Fortaleza,Loja,Pix,Não,Sim,11,105.29,2,0,3,Neutro,Não
+1016,61,2960.0,Aquiraz,Loja,Crédito,Não,Não,4,58.44,4,1,10,Insatisfeito,Não
+1017,51,4800.0,Fortaleza,Loja,Crédito,Não,Sim,3,140.29,1,1,15,Neutro,Não
+1018,30,4040.0,Fortaleza,WhatsApp,Débito,Não,Não,3,140.81,1,0,15,Satisfeito,Não
+1019,38,2400.0,Caucaia,Loja,Pix,Não,Não,5,100.72,3,0,1,Neutro,Não
+1020,28,2270.0,Eusébio,App,Crédito,Sim,Sim,8,80.1,4,1,11,Muito insatisfeito,Não
+1021,47,2600.0,Fortaleza,Loja,Pix,Não,Sim,5,93.61,1,0,4,Satisfeito,Não
+1022,52,1970.0,Fortaleza,Loja,Crédito,Não,Não,3,83.48,2,0,5,Muito satisfeito,Não
+1023,45,3430.0,Fortaleza,Loja,Pix,Sim,Sim,12,67.55,3,3,2,Insatisfeito,Não
+1024,46,4180.0,Fortaleza,Loja,Crédito,Sim,Sim,4,63.95,1,1,28,Insatisfeito,Sim
+1025,42,3520.0,Caucaia,Loja,Crédito,Não,Não,3,120.69,2,0,36,Satisfeito,Sim
+1026,61,3790.0,Maracanaú,App,Débito,Sim,Não,5,74.04,1,0,12,Neutro,Não
+1027,37,7410.0,Fortaleza,Loja,Crédito,Não,Sim,5,134.55,2,1,11,Satisfeito,Não
+1028,33,3390.0,Eusébio,Loja,Pix,Não,Não,5,75.29,6,0,6,Insatisfeito,Não
+1029,66,2810.0,Eusébio,Loja,Pix,Não,Sim,2,178.48,2,0,16,Insatisfeito,Não
+1030,51,3710.0,Fortaleza,Loja,Débito,Não,Não,1,124.91,1,0,1,Satisfeito,Não
+1031,29,4630.0,Caucaia,WhatsApp,Pix,Não,Sim,7,98.24,1,0,3,Neutro,Não
+1032,37,3410.0,Fortaleza,Loja,Pix,Não,Não,2,106.84,2,1,17,Muito satisfeito,Não
+1033,41,2900.0,Eusébio,WhatsApp,Pix,Não,Não,7,209.91,1,1,3,Insatisfeito,Não
+1034,46,6530.0,Eusébio,Loja,Pix,Não,Sim,8,125.41,5,0,0,Neutro,Não
+1035,40,2500.0,Maracanaú,WhatsApp,Crédito,Não,Sim,5,64.04,2,0,5,Neutro,Não
+1036,52,4970.0,Caucaia,Site,Pix,Não,Sim,4,116.59,1,0,8,Muito satisfeito,Não
+1037,40,2400.0,Caucaia,App,Crédito,Sim,Não,3,112.02,1,0,9,Muito satisfeito,Não
+1038,46,2650.0,Fortaleza,Loja,Crédito,Não,Não,5,96.04,2,1,9,Insatisfeito,Não
+1039,49,7220.0,Fortaleza,Loja,Débito,Não,Sim,3,50.86,4,1,10,Satisfeito,Não
+1040,49,2900.0,Maracanaú,Loja,Crédito,Não,Não,1,104.51,1,0,48,Neutro,Sim
+1041,27,1760.0,Eusébio,Site,Débito,Sim,Não,4,79.93,2,0,11,Neutro,Não
+1042,54,5810.0,Fortaleza,Loja,Crédito,Não,Não,4,209.69,0,3,52,Insatisfeito,Sim
+1043,32,6700.0,Aquiraz,Loja,Débito,Não,Não,7,94.53,3,0,2,Neutro,Não
+1044,48,4570.0,Eusébio,Loja,Pix,Sim,Sim,4,61.28,2,0,6,Satisfeito,Não
+1045,45,5400.0,Fortaleza,Loja,Pix,Não,Não,5,114.76,3,2,23,Neutro,Não
+1046,33,1830.0,Maracanaú,App,Débito,Sim,Não,9,84.96,4,1,6,Muito satisfeito,Não
+1047,24,4710.0,Maracanaú,App,Débito,Sim,Sim,13,145.1,8,0,1,Insatisfeito,Não
+1048,26,2430.0,Fortaleza,Site,Crédito,Não,Sim,5,84.83,4,0,12,Insatisfeito,Não
+1049,50,5460.0,Eusébio,WhatsApp,Crédito,Não,Sim,3,72.6,1,0,9,Insatisfeito,Não
+1050,36,3810.0,Eusébio,App,Dinheiro,Sim,Não,8,150.74,2,1,2,Satisfeito,Não
+1051,62,5990.0,Aquiraz,Loja,Débito,Sim,Sim,5,118.68,4,0,6,Satisfeito,Não
+1052,30,3550.0,Maracanaú,Loja,Débito,Não,Não,3,147.79,0,0,28,Muito insatisfeito,Sim
+1053,38,3550.0,Caucaia,Loja,Pix,Não,Não,4,130.52,4,0,33,Satisfeito,Sim
+1054,54,3050.0,Caucaia,Loja,Dinheiro,Sim,Sim,10,101.3,3,1,2,Neutro,Não
+1055,44,2930.0,Fortaleza,Loja,Crédito,Não,Não,1,105.37,1,2,34,Satisfeito,Sim
+1056,38,4060.0,Caucaia,Loja,Pix,Sim,Sim,4,52.56,3,1,21,Muito insatisfeito,Sim
+1057,51,4640.0,Fortaleza,Loja,Pix,Não,Não,3,48.9,2,0,2,Satisfeito,Não
+1058,51,3160.0,Eusébio,Loja,Débito,Não,Sim,4,125.31,3,1,4,Satisfeito,Não
+1059,33,4030.0,Eusébio,Loja,Débito,Não,Não,4,196.42,6,0,5,Satisfeito,Não
+1060,26,1880.0,Fortaleza,App,Crédito,Sim,Não,2,58.83,1,1,22,Muito satisfeito,Sim
+1061,41,1610.0,Maracanaú,Loja,Débito,Não,Não,3,100.89,1,0,11,Neutro,Sim
+1062,33,8210.0,Maracanaú,App,Débito,Sim,Não,4,56.83,0,0,6,Neutro,Não
+1063,47,2160.0,Maracanaú,Loja,Débito,Não,Sim,10,90.99,3,0,3,Satisfeito,Não
+1064,60,3270.0,Eusébio,Loja,Crédito,Não,Sim,3,181.47,4,0,10,Satisfeito,Não
+1065,65,5550.0,Fortaleza,Loja,Crédito,Não,Não,3,120.82,1,0,4,Satisfeito,Não
+1066,58,2750.0,Fortaleza,Loja,Crédito,Não,Não,3,123.56,1,1,12,Satisfeito,Não
+1067,27,3840.0,Eusébio,App,Crédito,Sim,Não,4,84.92,0,0,3,Satisfeito,Não
+1068,59,4260.0,Maracanaú,Loja,Crédito,Sim,Sim,3,96.51,4,1,7,Muito insatisfeito,Não
+1069,43,4490.0,Caucaia,Loja,Crédito,Não,Sim,4,112.88,1,0,7,Satisfeito,Não
+1070,40,3790.0,Fortaleza,Loja,Crédito,Não,Não,11,141.3,2,0,2,Satisfeito,Não
+1071,35,4070.0,Maracanaú,Site,Pix,Não,Não,4,107.96,3,0,10,Neutro,Sim
+1072,21,7280.0,Fortaleza,Loja,Débito,Não,Não,3,105.45,0,0,10,Insatisfeito,Sim
+1073,22,2570.0,Maracanaú,Loja,Débito,Sim,Sim,8,165.24,3,0,5,Neutro,Não
+1074,36,9580.0,Maracanaú,App,Pix,Sim,Não,2,212.96,1,1,16,Neutro,Não
+1075,50,5810.0,Maracanaú,Loja,Crédito,Não,Não,6,136.1,1,0,2,Insatisfeito,Não
+1076,24,4390.0,Caucaia,Loja,Pix,Sim,Não,3,76.06,0,0,2,Neutro,Não
+1077,29,1800.0,Fortaleza,App,Pix,Sim,Sim,6,75.32,2,0,5,Neutro,Não
+1078,46,4100.0,Caucaia,Loja,Pix,Sim,Sim,3,112.77,1,0,1,Muito satisfeito,Sim
+1079,28,6580.0,Fortaleza,Loja,Dinheiro,Não,Sim,5,109.72,4,0,4,Neutro,Não
+1080,47,4220.0,Maracanaú,Loja,Pix,Não,Não,2,204.57,2,1,8,Neutro,Sim
+1081,55,3680.0,Maracanaú,WhatsApp,Crédito,Não,Não,4,115.18,0,3,18,Muito insatisfeito,Sim
+1082,56,3760.0,Maracanaú,Loja,Dinheiro,Sim,Não,1,102.05,2,0,1,Muito satisfeito,Não
+1083,52,2750.0,Fortaleza,App,Pix,Sim,Não,6,74.96,1,0,1,Satisfeito,Não
+1084,38,3630.0,Fortaleza,Loja,Crédito,Não,Sim,8,134.82,5,0,2,Neutro,Não
+1085,48,3390.0,Caucaia,Loja,Pix,Não,Não,3,127.84,1,0,7,Muito satisfeito,Não
+1086,38,4640.0,Fortaleza,Loja,Crédito,Não,Não,10,109.23,3,0,4,Neutro,Não
+1087,44,2150.0,Fortaleza,Loja,Crédito,Não,Não,5,68.03,3,2,28,Neutro,Sim
+1088,54,1670.0,Fortaleza,Loja,Débito,Não,Sim,5,67.72,5,0,3,Satisfeito,Não
+1089,33,4270.0,Fortaleza,App,Débito,Sim,Sim,5,67.17,3,0,11,Satisfeito,Não
+1090,36,7080.0,Fortaleza,Loja,Pix,Não,Não,1,104.38,0,0,9,Satisfeito,Não
+1091,22,5440.0,Fortaleza,WhatsApp,Pix,Não,Não,5,171.61,0,0,6,Neutro,Não
+1092,40,5860.0,Fortaleza,Site,Pix,Não,Sim,4,193.85,2,2,9,Neutro,Não
+1093,38,4920.0,Fortaleza,Loja,Débito,Sim,Não,2,124.0,1,0,9,Satisfeito,Não
+1094,44,5880.0,Caucaia,WhatsApp,Débito,Não,Não,4,145.27,1,0,13,Satisfeito,Não
+1095,61,5500.0,Fortaleza,Loja,Pix,Não,Não,5,107.56,3,0,11,Satisfeito,Não
+1096,53,7600.0,Caucaia,Loja,Débito,Não,Sim,4,84.84,1,1,4,Muito satisfeito,Não
+1097,34,6360.0,Fortaleza,Loja,Dinheiro,Não,Não,7,106.41,4,0,3,Neutro,Não
+1098,60,8270.0,Fortaleza,Loja,Pix,Não,Sim,6,113.7,4,0,13,Insatisfeito,Não
+1099,44,2830.0,Maracanaú,Loja,Pix,Sim,Sim,2,81.92,3,0,3,Satisfeito,Não
+1100,18,2090.0,Fortaleza,Loja,Débito,Não,Não,4,91.91,1,0,6,Insatisfeito,Não
+1101,54,2450.0,Fortaleza,Loja,Crédito,Não,Sim,10,129.75,4,0,2,Insatisfeito,Não
+1102,58,7420.0,Fortaleza,Loja,Crédito,Não,Não,2,179.47,1,0,33,Satisfeito,Sim
+1103,77,4450.0,Fortaleza,WhatsApp,Débito,Sim,Sim,4,75.91,3,0,4,Neutro,Não
+1104,33,2530.0,Caucaia,App,Pix,Sim,Sim,7,110.79,1,2,6,Insatisfeito,Não
+1105,42,4530.0,Fortaleza,Loja,Crédito,Não,Não,3,205.93,1,0,2,Neutro,Não
+1106,19,2260.0,Fortaleza,App,Pix,Sim,Sim,2,109.15,5,0,3,Muito satisfeito,Não
+1107,46,5680.0,Aquiraz,Loja,Pix,Sim,Não,4,161.83,1,1,13,Insatisfeito,Não
+1108,60,2620.0,Fortaleza,Loja,Pix,Não,Sim,4,187.66,3,0,7,Neutro,Não
+1109,47,5050.0,Fortaleza,Loja,Crédito,Não,Sim,2,58.9,3,1,7,Insatisfeito,Não
+1110,34,2130.0,Fortaleza,Loja,Crédito,Não,Não,6,149.9,1,1,5,Neutro,Não
+1111,45,7650.0,Fortaleza,Loja,Dinheiro,Não,Sim,3,115.14,3,0,2,Satisfeito,Não
+1112,60,5010.0,Fortaleza,Loja,Pix,Não,Sim,4,112.47,4,0,4,Satisfeito,Não
+1113,46,6880.0,Caucaia,Loja,Pix,Sim,Não,3,146.47,2,0,18,Satisfeito,Não
+1114,45,3300.0,Fortaleza,Loja,Pix,Não,Não,5,65.42,1,1,11,Neutro,Não
+1115,39,3670.0,Fortaleza,Loja,Débito,Não,Sim,5,99.89,1,0,18,Insatisfeito,Sim
+1116,41,4010.0,Caucaia,App,Crédito,Sim,Sim,4,144.34,4,1,1,Insatisfeito,Não
+1117,57,4920.0,Fortaleza,Loja,Crédito,Não,Não,3,130.07,1,0,4,Satisfeito,Não
+1118,29,1870.0,Maracanaú,Loja,Crédito,Não,Não,3,145.45,2,0,2,Satisfeito,Não
+1119,50,6540.0,Eusébio,WhatsApp,Pix,Não,Não,2,154.54,0,0,31,Satisfeito,Sim
+1120,29,7200.0,Fortaleza,Site,Crédito,Não,Não,2,198.8,0,0,46,Insatisfeito,Sim
+1121,41,2910.0,Fortaleza,App,Pix,Sim,Não,4,178.35,2,0,4,Satisfeito,Não
+1122,18,4380.0,Maracanaú,App,Pix,Sim,Não,7,80.4,3,0,7,Neutro,Não
+1123,63,4460.0,Fortaleza,Loja,Crédito,Não,Não,9,111.81,2,1,5,Neutro,Não
+1124,65,2790.0,Aquiraz,Loja,Pix,Não,Não,7,98.91,0,2,17,Neutro,Não
+1125,40,3770.0,Fortaleza,App,Dinheiro,Sim,Sim,9,120.5,5,1,3,Insatisfeito,Não
+1126,18,5490.0,Caucaia,App,Pix,Sim,Sim,4,72.82,3,1,12,Neutro,Sim
+1127,25,8080.0,Fortaleza,Loja,Pix,Não,Não,1,83.85,0,0,9,Neutro,Sim
+1128,26,2230.0,Fortaleza,Site,Pix,Não,Sim,3,89.44,2,0,24,Insatisfeito,Sim
+1129,55,4070.0,Fortaleza,Loja,Débito,Não,Sim,6,170.1,3,2,15,Neutro,Não
+1130,56,4700.0,Maracanaú,Loja,Débito,Não,Sim,3,108.68,4,2,18,Insatisfeito,Sim
+1131,52,4230.0,Fortaleza,Loja,Pix,Sim,Sim,4,101.86,2,0,5,Satisfeito,Não
+1132,51,2840.0,Fortaleza,App,Crédito,Sim,Não,3,116.19,0,1,46,Satisfeito,Sim
+1133,18,4050.0,Maracanaú,App,Débito,Sim,Sim,4,374.82,3,0,3,Satisfeito,Não
+1134,49,2220.0,Caucaia,Loja,Crédito,Não,Sim,6,68.31,2,2,7,Insatisfeito,Não
+1135,35,4150.0,Fortaleza,Loja,Crédito,Não,Sim,7,140.83,7,0,7,Neutro,Não
+1136,35,3700.0,Fortaleza,App,Crédito,Sim,Sim,4,109.43,6,0,6,Satisfeito,Não
+1137,41,8500.0,Fortaleza,Loja,Débito,Não,Não,4,110.32,2,2,16,Insatisfeito,Sim
+1138,40,8890.0,Maracanaú,Loja,Pix,Não,Sim,3,134.2,3,0,9,Satisfeito,Não
+1139,44,1570.0,Caucaia,WhatsApp,Pix,Não,Sim,5,126.39,4,0,4,Satisfeito,Não
+1140,47,12450.0,Fortaleza,Loja,Pix,Não,Sim,8,189.51,3,0,3,Satisfeito,Não
+1141,53,7660.0,Fortaleza,WhatsApp,Débito,Não,Não,2,163.61,1,0,3,Neutro,Não
+1142,38,1670.0,Fortaleza,WhatsApp,Dinheiro,Não,Sim,5,88.74,1,0,9,Satisfeito,Não
+1143,52,5420.0,Maracanaú,Loja,Crédito,Não,Não,5,143.69,3,1,15,Neutro,Não
+1144,28,5480.0,Aquiraz,App,Crédito,Sim,Não,9,53.37,3,0,7,Muito satisfeito,Não
+1145,34,3150.0,Eusébio,Site,Crédito,Sim,Sim,6,90.68,4,1,4,Neutro,Não
+1146,59,5720.0,Fortaleza,Loja,Dinheiro,Não,Não,4,145.73,3,0,10,Insatisfeito,Não
+1147,50,2850.0,Maracanaú,Loja,Crédito,Não,Não,1,61.57,0,1,63,Insatisfeito,Sim
+1148,26,4340.0,Eusébio,Site,Débito,Sim,Sim,5,118.46,3,0,1,Muito satisfeito,Não
+1149,41,3890.0,Fortaleza,Loja,Débito,Não,Sim,3,110.07,4,0,3,Satisfeito,Não
+1150,39,3380.0,Fortaleza,Site,Crédito,Não,Sim,12,107.62,4,0,0,Muito insatisfeito,Não
+1151,30,3090.0,Fortaleza,App,Débito,Sim,Sim,5,45.72,2,1,6,Neutro,Não
+1152,44,1930.0,Caucaia,Loja,Pix,Não,Sim,5,182.11,4,0,2,Muito satisfeito,Não
+1153,22,4240.0,Caucaia,App,Pix,Sim,Não,3,156.29,2,0,17,Neutro,Não
+1154,49,8040.0,Aquiraz,Loja,Débito,Sim,Não,4,89.75,2,0,6,Satisfeito,Não
+1155,53,2730.0,Maracanaú,Loja,Crédito,Não,Sim,7,79.67,1,0,3,Satisfeito,Não
+1156,36,4570.0,Fortaleza,App,Pix,Sim,Não,7,123.03,3,1,6,Neutro,Não
+1157,22,4330.0,Caucaia,App,Crédito,Sim,Não,2,134.06,1,0,13,Insatisfeito,Sim
+1158,43,5120.0,Caucaia,Site,Crédito,Não,Sim,8,128.11,5,1,1,Insatisfeito,Não
+1159,35,1790.0,Maracanaú,Site,Débito,Não,Sim,5,252.85,3,0,12,Neutro,Não
+1160,43,4600.0,Fortaleza,Loja,Pix,Não,Não,3,139.89,1,1,10,Neutro,Não
+1161,62,4450.0,Eusébio,Loja,Pix,Não,Sim,4,128.15,2,0,2,Neutro,Não
+1162,53,2140.0,Fortaleza,Loja,Dinheiro,Não,Sim,9,88.82,5,1,4,Insatisfeito,Não
+1163,46,5750.0,Fortaleza,Loja,Pix,Não,Sim,3,118.0,3,1,32,Neutro,Sim
+1164,61,3870.0,Maracanaú,Loja,Débito,Não,Não,2,180.81,1,1,42,Muito insatisfeito,Sim
+1165,63,6520.0,Eusébio,Loja,Débito,Sim,Não,8,380.81,1,1,6,Neutro,Não
+1166,54,5620.0,Fortaleza,App,Dinheiro,Sim,Sim,5,86.93,1,1,8,Muito satisfeito,Não
+1167,28,5330.0,Aquiraz,App,Crédito,Sim,Sim,4,74.3,0,0,9,Neutro,Não
+1168,44,5230.0,Fortaleza,Loja,Pix,Não,Não,3,117.9,0,0,9,Satisfeito,Não
+1169,18,3480.0,Aquiraz,App,Pix,Sim,Não,3,85.99,1,0,23,Satisfeito,Não
+1170,44,5850.0,Fortaleza,App,Pix,Sim,Sim,6,109.26,4,1,1,Neutro,Não
+1171,74,2700.0,Aquiraz,Loja,Crédito,Não,Não,3,140.65,2,0,8,Neutro,Não
+1172,45,3070.0,Maracanaú,Loja,Dinheiro,Sim,Não,3,81.46,0,0,10,Neutro,Não
+1173,41,3140.0,Maracanaú,Loja,Débito,Não,Sim,2,107.95,3,0,6,Neutro,Não
+1174,62,8060.0,Fortaleza,Loja,Pix,Não,Sim,8,125.9,3,0,3,Muito satisfeito,Não
+1175,45,8010.0,Maracanaú,Loja,Pix,Não,Não,3,72.1,1,0,15,Satisfeito,Sim
+1176,44,3020.0,Fortaleza,WhatsApp,Pix,Sim,Não,2,138.3,1,0,41,Satisfeito,Sim
+1177,41,3650.0,Caucaia,Loja,Dinheiro,Não,Sim,4,186.27,3,2,3,Muito insatisfeito,Não
+1178,57,4730.0,Fortaleza,WhatsApp,Pix,Não,Não,1,119.36,1,1,11,Insatisfeito,Não
+1179,55,4030.0,Maracanaú,Loja,Pix,Não,Sim,5,142.04,3,0,2,Muito satisfeito,Não
+1180,58,2520.0,Fortaleza,WhatsApp,Débito,Sim,Não,3,98.38,1,0,8,Muito satisfeito,Não
+1181,24,2700.0,Maracanaú,Site,Crédito,Sim,Sim,3,107.77,1,1,7,Insatisfeito,Não
+1182,54,10490.0,Fortaleza,WhatsApp,Crédito,Não,Não,2,194.87,1,0,18,Insatisfeito,Não
+1183,55,4210.0,Fortaleza,WhatsApp,Pix,Não,Não,2,153.97,1,2,33,Insatisfeito,Sim
+1184,38,9460.0,Fortaleza,Loja,Pix,Não,Sim,6,100.49,1,0,10,Neutro,Não
+1185,53,1910.0,Fortaleza,WhatsApp,Pix,Não,Não,1,96.2,0,0,13,Insatisfeito,Sim
+1186,31,3440.0,Fortaleza,Loja,Pix,Sim,Não,3,179.99,0,0,8,Neutro,Não
+1187,37,3630.0,Caucaia,Loja,Débito,Não,Não,1,89.24,1,2,57,Neutro,Sim
+1188,42,8810.0,Eusébio,Loja,Pix,Não,Não,3,104.65,1,0,17,Neutro,Não
+1189,35,4600.0,Caucaia,App,Pix,Sim,Não,4,60.34,1,0,7,Satisfeito,Não
+1190,32,3150.0,Fortaleza,Site,Pix,Não,Não,4,136.81,1,0,21,Insatisfeito,Sim
+1191,49,4430.0,Eusébio,Loja,Pix,Não,Não,12,79.53,3,0,3,Neutro,Não
+1192,31,3240.0,Caucaia,App,Pix,Sim,Sim,6,106.63,2,2,3,Neutro,Não
+1193,50,2010.0,Aquiraz,Loja,Pix,Não,Sim,4,365.69,4,1,4,Neutro,Não
+1194,35,5240.0,Eusébio,Loja,Crédito,Não,Sim,3,104.47,5,1,27,Muito insatisfeito,Não
+1195,35,8600.0,Eusébio,Loja,Crédito,Não,Não,5,126.38,1,2,27,Insatisfeito,Sim
+1196,56,3570.0,Fortaleza,Loja,Débito,Não,Sim,6,60.89,2,1,4,Satisfeito,Não
+1197,31,3210.0,Aquiraz,Loja,Crédito,Não,Não,9,132.56,2,2,6,Muito satisfeito,Não
+1198,54,5760.0,Fortaleza,Loja,Crédito,Não,Não,5,137.45,2,0,1,Satisfeito,Não
+1199,29,3120.0,Fortaleza,Loja,Pix,Não,Não,3,112.03,2,0,21,Insatisfeito,Não
+1200,47,1990.0,Maracanaú,Loja,Dinheiro,Não,Sim,5,165.23,2,0,6,Neutro,Não
+1201,34,4390.0,Fortaleza,App,Pix,Sim,Sim,5,98.41,2,1,9,Neutro,Não
+1202,55,2100.0,Maracanaú,Loja,Débito,Não,Não,5,74.98,3,0,6,Neutro,Não
+1203,54,1910.0,Caucaia,Loja,Crédito,Sim,Sim,4,50.82,4,0,9,Insatisfeito,Não
+1204,42,3770.0,Fortaleza,Site,Crédito,Não,Sim,3,74.55,1,0,5,Satisfeito,Não
+1205,53,1770.0,Caucaia,WhatsApp,Crédito,Não,Não,2,75.19,2,0,5,Satisfeito,Não
+1206,31,2410.0,Fortaleza,Site,Débito,Não,Sim,6,121.94,6,0,8,Muito satisfeito,Não
+1207,63,2630.0,Aquiraz,Loja,Débito,Não,Não,3,107.14,0,0,8,Neutro,Não
+1208,36,2970.0,Fortaleza,Loja,Débito,Não,Sim,6,154.42,4,0,5,Neutro,Não
+1209,45,3280.0,Caucaia,Loja,Crédito,Não,Sim,2,105.44,1,0,11,Neutro,Não
+1210,38,3680.0,Fortaleza,App,Crédito,Sim,Sim,4,143.12,4,1,5,Insatisfeito,Não
+1211,33,2120.0,Maracanaú,Loja,Pix,Não,Não,2,104.66,0,1,34,Neutro,Sim
+1212,28,3020.0,Fortaleza,Loja,Dinheiro,Não,Sim,3,111.03,1,0,9,Satisfeito,Não
+1213,34,2030.0,Fortaleza,WhatsApp,Débito,Não,Não,7,98.84,2,0,2,Insatisfeito,Não
+1214,27,5050.0,Fortaleza,Site,Crédito,Sim,Sim,3,125.57,5,0,11,Neutro,Não
+1215,26,3450.0,Caucaia,Loja,Débito,Não,Não,11,159.74,2,0,3,Muito satisfeito,Não
+1216,22,2980.0,Fortaleza,Loja,Crédito,Sim,Não,1,78.78,0,0,4,Satisfeito,Não
+1217,42,4710.0,Caucaia,App,Pix,Sim,Não,6,102.35,0,2,10,Insatisfeito,Não
+1218,57,8180.0,Caucaia,Loja,Débito,Não,Sim,10,157.69,4,0,1,Muito satisfeito,Não
+1219,23,3840.0,Fortaleza,Loja,Dinheiro,Não,Não,2,183.77,1,0,27,Insatisfeito,Sim
+1220,28,8840.0,Caucaia,Loja,Débito,Sim,Sim,5,117.73,3,1,10,Satisfeito,Não
+1221,44,9350.0,Fortaleza,WhatsApp,Pix,Não,Não,3,176.01,3,1,22,Satisfeito,Sim
+1222,42,2550.0,Fortaleza,Loja,Crédito,Não,Sim,7,104.65,2,0,6,Satisfeito,Não
+1223,49,4270.0,Eusébio,Loja,Débito,Não,Não,2,93.45,0,0,23,Satisfeito,Não
+1224,36,2040.0,Fortaleza,Loja,Crédito,Não,Sim,6,130.67,4,2,14,Insatisfeito,Não
+1225,48,2740.0,Fortaleza,Site,Débito,Não,Sim,5,71.13,0,0,8,Satisfeito,Não
+1226,45,4510.0,Fortaleza,Loja,Dinheiro,Não,Sim,6,148.59,1,1,7,Insatisfeito,Não
+1227,24,2070.0,Fortaleza,Site,Pix,Não,Não,5,122.72,3,1,12,Satisfeito,Não
+1228,74,7600.0,Fortaleza,Loja,Crédito,Não,Não,2,155.68,1,1,6,Insatisfeito,Não
+1229,44,3930.0,Eusébio,Loja,Débito,Não,Sim,8,80.93,3,0,2,Satisfeito,Não
+1230,40,3200.0,Fortaleza,Loja,Crédito,Não,Não,3,69.27,2,0,38,Satisfeito,Sim
+1231,35,2830.0,Fortaleza,App,Débito,Sim,Não,2,115.27,0,1,34,Insatisfeito,Sim
+1232,18,9180.0,Caucaia,Site,Pix,Não,Não,6,284.08,2,0,9,Satisfeito,Não
+1233,41,3260.0,Fortaleza,Loja,Dinheiro,Não,Não,4,123.03,0,0,34,Neutro,Não
+1234,33,4650.0,Fortaleza,Loja,Crédito,Não,Sim,3,106.58,1,1,1,Insatisfeito,Não
+1235,22,2150.0,Aquiraz,Loja,Pix,Sim,Sim,5,119.74,2,1,9,Insatisfeito,Não
+1236,49,4380.0,Caucaia,Loja,Pix,Não,Não,2,89.62,0,0,7,Satisfeito,Não
+1237,53,4820.0,Fortaleza,Loja,Crédito,Não,Não,9,78.16,2,1,28,Neutro,Sim
+1238,49,2090.0,Caucaia,Loja,Débito,Sim,Não,3,126.21,2,0,16,Satisfeito,Sim
+1239,56,3450.0,Maracanaú,Loja,Débito,Não,Não,1,111.96,0,0,3,Muito satisfeito,Não
+1240,35,4630.0,Aquiraz,App,Crédito,Sim,Não,2,137.14,1,0,8,Muito satisfeito,Sim
+1241,55,1980.0,Fortaleza,Loja,Débito,Não,Não,3,112.2,1,0,21,Neutro,Sim
+1242,23,1410.0,Caucaia,WhatsApp,Débito,Sim,Sim,4,69.32,4,0,4,Neutro,Não
+1243,53,3480.0,Caucaia,Loja,Débito,Não,Não,3,149.02,2,0,1,Insatisfeito,Não
+1244,41,4690.0,Caucaia,App,Débito,Sim,Não,4,170.08,1,0,10,Satisfeito,Não
+1245,42,1920.0,Fortaleza,WhatsApp,Pix,Não,Sim,3,224.79,4,0,16,Satisfeito,Sim
+1246,46,2760.0,Caucaia,WhatsApp,Pix,Não,Não,2,59.09,0,2,67,Muito insatisfeito,Sim
+1247,63,2290.0,Fortaleza,Site,Crédito,Não,Sim,3,63.24,0,0,19,Neutro,Sim
+1248,21,2660.0,Caucaia,Loja,Crédito,Não,Sim,5,107.69,4,0,13,Neutro,Não
+1249,29,5660.0,Fortaleza,App,Pix,Sim,Sim,4,82.74,3,0,11,Neutro,Não
+1250,71,3240.0,Caucaia,Loja,Pix,Não,Não,9,77.32,1,1,3,Satisfeito,Não
+1251,61,6510.0,Fortaleza,Loja,Crédito,Sim,Sim,9,147.18,4,0,6,Satisfeito,Não
+1252,48,3630.0,Aquiraz,WhatsApp,Débito,Não,Sim,3,63.68,1,0,15,Satisfeito,Não
+1253,35,2920.0,Fortaleza,Loja,Crédito,Não,Sim,8,56.1,2,0,5,Neutro,Não
+1254,49,4360.0,Fortaleza,WhatsApp,Débito,Não,Sim,3,235.38,0,0,12,Insatisfeito,Não
+1255,47,2750.0,Maracanaú,Loja,Pix,Não,Não,3,141.81,2,0,16,Satisfeito,Não
+1256,26,2680.0,Fortaleza,Loja,Débito,Não,Não,6,107.37,2,0,12,Neutro,Não
+1257,27,2460.0,Aquiraz,Loja,Pix,Não,Não,2,95.16,1,0,12,Satisfeito,Não
+1258,28,10380.0,Fortaleza,App,Pix,Sim,Não,4,245.56,1,0,10,Satisfeito,Não
+1259,28,5560.0,Caucaia,Loja,Pix,Não,Sim,4,146.25,1,0,7,Satisfeito,Não
+1260,54,2870.0,Fortaleza,Loja,Crédito,Sim,Não,7,74.66,2,0,7,Neutro,Não
+1261,38,5190.0,Maracanaú,Loja,Pix,Não,Não,3,102.44,1,0,26,Insatisfeito,Não
+1262,46,2680.0,Maracanaú,Loja,Débito,Não,Não,1,105.49,1,1,13,Muito satisfeito,Não
+1263,35,3540.0,Eusébio,Loja,Débito,Não,Não,3,101.69,1,0,13,Insatisfeito,Não
+1264,43,9100.0,Fortaleza,Loja,Pix,Não,Não,5,149.99,0,1,17,Neutro,Não
+1265,63,3160.0,Eusébio,Loja,Dinheiro,Não,Não,7,128.06,1,0,1,Muito satisfeito,Não
+1266,42,9000.0,Eusébio,App,Pix,Sim,Sim,4,175.95,6,1,4,Neutro,Não
+1267,43,4060.0,Maracanaú,Loja,Débito,Não,Não,1,142.01,1,0,27,Neutro,Sim
+1268,64,4240.0,Fortaleza,Loja,Crédito,Sim,Sim,5,110.61,4,0,7,Satisfeito,Não
+1269,42,3410.0,Fortaleza,App,Pix,Sim,Sim,8,227.74,7,0,1,Satisfeito,Não
+1270,21,5270.0,Fortaleza,Loja,Débito,Não,Sim,6,114.16,5,0,4,Muito satisfeito,Não
+1271,34,7810.0,Maracanaú,Loja,Crédito,Não,Sim,4,188.93,4,0,5,Satisfeito,Não
+1272,76,6510.0,Fortaleza,Site,Débito,Não,Não,3,142.05,1,0,24,Satisfeito,Sim
+1273,35,5700.0,Aquiraz,Loja,Pix,Não,Não,4,85.39,1,1,21,Insatisfeito,Não
+1274,26,9610.0,Fortaleza,WhatsApp,Pix,Não,Não,2,169.56,0,0,7,Satisfeito,Não
+1275,62,2700.0,Maracanaú,Loja,Débito,Não,Não,2,89.28,0,1,38,Insatisfeito,Sim
+1276,18,2750.0,Eusébio,Site,Débito,Sim,Sim,2,98.48,1,2,41,Insatisfeito,Sim
+1277,40,3220.0,Eusébio,Site,Débito,Sim,Sim,11,87.05,4,0,2,Satisfeito,Não
+1278,42,2760.0,Fortaleza,Site,Pix,Não,Não,2,157.49,1,2,25,Neutro,Sim
+1279,52,4700.0,Maracanaú,Loja,Pix,Não,Não,3,184.43,0,0,10,Insatisfeito,Não
+1280,72,3420.0,Aquiraz,Loja,Pix,Não,Sim,4,91.7,5,0,2,Neutro,Não
+1281,38,3770.0,Fortaleza,App,Pix,Sim,Não,2,94.37,0,0,11,Satisfeito,Não
+1282,51,2330.0,Fortaleza,App,Débito,Sim,Sim,5,143.65,2,0,5,Neutro,Não
+1283,38,7610.0,Fortaleza,Loja,Pix,Sim,Não,5,124.45,2,0,13,Insatisfeito,Não
+1284,51,1850.0,Maracanaú,Loja,Pix,Não,Sim,6,160.18,3,0,3,Neutro,Não
+1285,55,2850.0,Aquiraz,App,Crédito,Sim,Não,3,87.89,2,1,33,Muito insatisfeito,Sim
+1286,49,5280.0,Maracanaú,App,Débito,Sim,Sim,5,101.81,3,1,5,Neutro,Não
+1287,30,6770.0,Fortaleza,Site,Crédito,Não,Não,8,96.68,2,1,3,Neutro,Não
+1288,46,3170.0,Fortaleza,Loja,Débito,Sim,Sim,4,46.36,7,0,5,Muito satisfeito,Não
+1289,43,4970.0,Fortaleza,WhatsApp,Pix,Não,Sim,5,69.69,1,0,7,Muito satisfeito,Não
+1290,48,4270.0,Caucaia,WhatsApp,Pix,Não,Sim,6,132.84,4,0,5,Satisfeito,Não
+1291,41,1590.0,Fortaleza,Site,Crédito,Não,Sim,3,173.17,3,1,11,Satisfeito,Não
+1292,39,2160.0,Fortaleza,Loja,Pix,Não,Não,6,112.56,1,0,20,Insatisfeito,Não
+1293,41,7290.0,Caucaia,WhatsApp,Crédito,Não,Sim,8,173.65,3,1,2,Neutro,Não
+1294,39,2130.0,Fortaleza,App,Débito,Sim,Não,2,84.81,2,0,12,Neutro,Não
+1295,44,3260.0,Fortaleza,Loja,Débito,Não,Não,1,99.86,1,0,10,Neutro,Sim
+1296,34,4640.0,Fortaleza,Loja,Crédito,Não,Sim,6,191.87,2,0,6,Satisfeito,Não
+1297,39,4070.0,Maracanaú,App,Pix,Sim,Sim,4,118.66,2,1,2,Neutro,Não
+1298,56,5590.0,Eusébio,Loja,Crédito,Não,Não,1,96.39,1,1,39,Satisfeito,Sim
+1299,46,3590.0,Fortaleza,Loja,Pix,Não,Sim,3,147.14,4,3,9,Insatisfeito,Não
+1300,61,2840.0,Fortaleza,Loja,Crédito,Não,Sim,6,118.28,2,0,3,Muito satisfeito,Não
+1301,26,5850.0,Fortaleza,App,Crédito,Sim,Não,5,113.47,1,0,6,Satisfeito,Não
+1302,51,6540.0,Caucaia,Loja,Crédito,Não,Não,3,130.35,0,0,2,Neutro,Não
+1303,46,3090.0,Caucaia,Loja,Crédito,Não,Não,1,135.17,3,0,2,Satisfeito,Não
+1304,52,7810.0,Fortaleza,Loja,Dinheiro,Sim,Não,1,76.72,0,1,16,Neutro,Sim
+1305,55,2380.0,Maracanaú,Loja,Crédito,Não,Não,4,146.81,1,0,6,Neutro,Sim
+1306,43,2990.0,Maracanaú,App,Crédito,Sim,Não,4,146.16,2,0,19,Muito satisfeito,Não
+1307,38,7940.0,Aquiraz,Loja,Pix,Não,Sim,5,122.37,4,0,9,Neutro,Não
+1308,39,2960.0,Fortaleza,App,Débito,Sim,Não,6,73.05,4,0,16,Neutro,Não
+1309,59,5700.0,Fortaleza,Loja,Pix,Não,Sim,3,76.78,2,0,2,Muito satisfeito,Não
+1310,47,2720.0,Maracanaú,WhatsApp,Pix,Sim,Sim,5,107.43,4,0,3,Satisfeito,Não
+1311,54,7990.0,Aquiraz,WhatsApp,Crédito,Não,Sim,7,129.5,5,0,1,Satisfeito,Não
+1312,45,5490.0,Fortaleza,App,Débito,Sim,Sim,8,95.07,2,0,2,Muito satisfeito,Não
+1313,61,3670.0,Caucaia,Loja,Débito,Sim,Sim,4,204.28,1,0,10,Neutro,Não
+1314,30,2690.0,Caucaia,Loja,Crédito,Sim,Não,5,159.8,2,0,8,Satisfeito,Não
+1315,36,2340.0,Eusébio,Site,Pix,Não,Não,6,149.18,2,1,7,Insatisfeito,Sim
+1316,71,3080.0,Fortaleza,Loja,Crédito,Sim,Sim,4,98.93,4,0,8,Satisfeito,Sim
+1317,36,4990.0,Aquiraz,Loja,Pix,Sim,Sim,11,93.4,1,1,1,Satisfeito,Não
+1318,42,5650.0,Aquiraz,Loja,Pix,Sim,Sim,6,77.85,2,1,3,Satisfeito,Não
+1319,49,7070.0,Caucaia,App,Crédito,Sim,Sim,10,111.41,5,0,2,Muito satisfeito,Não
+1320,43,2140.0,Fortaleza,Loja,Pix,Não,Não,4,130.7,0,0,11,Satisfeito,Não
+1321,51,3780.0,Fortaleza,Loja,Crédito,Não,Não,5,42.98,0,0,7,Neutro,Não
+1322,47,4590.0,Caucaia,Loja,Débito,Não,Não,4,150.41,1,2,28,Muito insatisfeito,Não
+1323,53,3110.0,Aquiraz,Site,Pix,Não,Não,3,130.22,0,1,40,Insatisfeito,Sim
+1324,65,11230.0,Maracanaú,Loja,Crédito,Não,Sim,5,195.76,2,0,4,Satisfeito,Não
+1325,20,3600.0,Fortaleza,Site,Pix,Não,Não,2,179.79,0,0,9,Neutro,Não
+1326,64,2810.0,Eusébio,WhatsApp,Pix,Sim,Sim,3,170.89,2,1,1,Muito satisfeito,Não
+1327,59,3650.0,Eusébio,Loja,Pix,Não,Sim,8,71.53,3,0,3,Neutro,Não
+1328,45,2860.0,Aquiraz,Loja,Débito,Não,Sim,7,141.83,3,0,3,Neutro,Não
+1329,52,1410.0,Fortaleza,Loja,Pix,Não,Sim,5,65.21,4,0,4,Satisfeito,Não
+1330,32,3700.0,Fortaleza,Site,Débito,Não,Não,3,94.97,1,0,3,Satisfeito,Não
+1331,27,7410.0,Fortaleza,Site,Débito,Não,Sim,5,97.82,5,0,4,Satisfeito,Não
+1332,45,1960.0,Fortaleza,App,Débito,Sim,Não,4,174.74,3,0,2,Satisfeito,Não
+1333,33,7850.0,Caucaia,App,Pix,Sim,Não,1,122.99,0,2,47,Muito insatisfeito,Sim
+1334,46,4280.0,Fortaleza,Loja,Crédito,Não,Sim,4,260.48,3,2,27,Neutro,Não
+1335,26,5480.0,Caucaia,App,Débito,Sim,Não,4,137.16,1,0,19,Neutro,Sim
+1336,31,5270.0,Fortaleza,Site,Crédito,Sim,Sim,3,222.1,4,0,6,Muito satisfeito,Não
+1337,54,4430.0,Eusébio,Loja,Crédito,Não,Não,4,88.31,0,0,3,Satisfeito,Não
+1338,58,5790.0,Fortaleza,Loja,Pix,Sim,Sim,8,74.96,2,2,2,Satisfeito,Não
+1339,38,2300.0,Fortaleza,App,Pix,Sim,Não,3,87.33,1,0,20,Satisfeito,Não
+1340,39,3910.0,Maracanaú,Loja,Pix,Não,Não,8,145.22,2,0,7,Neutro,Não
+1341,26,2660.0,Fortaleza,App,Débito,Sim,Não,6,87.78,1,0,13,Neutro,Não
+1342,25,6650.0,Fortaleza,App,Crédito,Sim,Não,3,122.53,0,0,9,Satisfeito,Sim
+1343,25,3160.0,Aquiraz,Loja,Débito,Não,Não,2,142.25,0,0,25,Satisfeito,Não
+1344,46,4640.0,Fortaleza,Loja,Dinheiro,Não,Não,4,146.46,1,0,5,Muito satisfeito,Não
+1345,49,6640.0,Caucaia,App,Pix,Sim,Não,2,97.98,1,0,5,Satisfeito,Não
+1346,25,2570.0,Fortaleza,App,Crédito,Sim,Não,10,113.57,2,0,2,Neutro,Não
+1347,50,5010.0,Eusébio,Loja,Pix,Não,Não,5,104.89,1,0,3,Satisfeito,Não
+1348,29,4430.0,Fortaleza,Loja,Crédito,Não,Não,4,111.4,1,0,6,Satisfeito,Não
+1349,63,3550.0,Maracanaú,WhatsApp,Dinheiro,Não,Não,2,246.36,0,0,18,Satisfeito,Não
+1350,31,2410.0,Caucaia,Loja,Pix,Sim,Não,3,132.17,3,0,24,Satisfeito,Não
+1351,49,1980.0,Maracanaú,Loja,Pix,Não,Não,2,209.45,0,0,4,Neutro,Não
+1352,44,2000.0,Fortaleza,Loja,Crédito,Não,Não,2,138.19,0,1,47,Insatisfeito,Sim
+1353,47,2700.0,Fortaleza,App,Pix,Sim,Não,2,123.32,0,0,65,Insatisfeito,Sim
+1354,51,5300.0,Fortaleza,Loja,Débito,Sim,Sim,4,89.97,0,1,3,Satisfeito,Não
+1355,47,4500.0,Caucaia,App,Crédito,Sim,Não,6,178.86,3,1,10,Neutro,Não
+1356,54,4660.0,Eusébio,App,Crédito,Sim,Sim,4,248.22,6,1,10,Muito satisfeito,Não
+1357,42,2040.0,Fortaleza,App,Pix,Sim,Não,1,110.04,1,1,16,Insatisfeito,Sim
+1358,44,7920.0,Eusébio,Site,Pix,Não,Sim,5,74.53,3,0,5,Satisfeito,Não
+1359,22,4740.0,Fortaleza,Site,Pix,Não,Sim,7,80.02,2,0,6,Neutro,Não
+1360,27,3640.0,Caucaia,App,Pix,Sim,Sim,6,81.51,1,0,1,Satisfeito,Não
+1361,32,6600.0,Fortaleza,Loja,Crédito,Não,Não,5,72.91,2,0,3,Muito satisfeito,Não
+1362,54,2090.0,Caucaia,Loja,Débito,Não,Sim,4,124.99,3,0,10,Satisfeito,Não
+1363,45,3610.0,Fortaleza,App,Crédito,Sim,Sim,10,43.74,4,2,2,Insatisfeito,Não
+1364,42,3460.0,Maracanaú,Loja,Débito,Não,Não,5,122.24,2,0,8,Satisfeito,Não
+1365,57,10440.0,Fortaleza,Loja,Débito,Não,Não,6,97.21,2,0,34,Neutro,Não
+1366,25,5990.0,Maracanaú,Loja,Crédito,Não,Sim,7,129.63,3,0,1,Muito satisfeito,Não
+1367,24,3320.0,Caucaia,Loja,Pix,Não,Não,3,225.97,1,0,29,Muito satisfeito,Sim
+1368,54,3300.0,Fortaleza,Loja,Pix,Não,Sim,4,110.11,2,0,8,Satisfeito,Não
+1369,58,4860.0,Caucaia,WhatsApp,Débito,Sim,Sim,4,80.44,1,0,11,Muito satisfeito,Não
+1370,30,2680.0,Caucaia,Loja,Crédito,Não,Não,3,128.31,0,1,21,Neutro,Não
+1371,47,2740.0,Fortaleza,App,Crédito,Sim,Não,10,101.91,2,1,1,Neutro,Não
+1372,34,4770.0,Caucaia,Loja,Crédito,Sim,Não,4,124.91,2,1,24,Insatisfeito,Sim
+1373,61,3440.0,Fortaleza,Loja,Dinheiro,Não,Não,5,74.23,3,0,17,Insatisfeito,Não
+1374,60,6230.0,Fortaleza,Loja,Pix,Não,Não,12,139.41,3,1,1,Satisfeito,Não
+1375,41,3460.0,Caucaia,Loja,Crédito,Sim,Não,4,209.71,1,2,16,Muito insatisfeito,Sim
+1376,54,2750.0,Fortaleza,Loja,Débito,Não,Não,1,89.17,2,0,10,Neutro,Sim
+1377,36,2810.0,Fortaleza,Loja,Débito,Sim,Não,3,95.81,1,0,1,Satisfeito,Não
+1378,39,3700.0,Aquiraz,Loja,Débito,Não,Não,7,170.65,1,0,5,Neutro,Não
+1379,49,4450.0,Caucaia,WhatsApp,Pix,Não,Não,2,70.51,2,0,5,Neutro,Não
+1380,45,2160.0,Fortaleza,WhatsApp,Pix,Não,Não,11,131.25,2,0,1,Insatisfeito,Não
+1381,22,3380.0,Fortaleza,App,Pix,Sim,Não,1,103.78,0,2,36,Insatisfeito,Sim
+1382,64,2000.0,Fortaleza,Loja,Crédito,Não,Não,2,133.47,3,0,17,Insatisfeito,Sim
+1383,36,3780.0,Fortaleza,Loja,Crédito,Não,Sim,4,104.79,5,1,14,Neutro,Não
+1384,43,12450.0,Caucaia,Loja,Pix,Não,Sim,4,184.56,4,0,3,Satisfeito,Não
+1385,52,6260.0,Eusébio,Loja,Dinheiro,Sim,Não,5,126.78,2,1,3,Neutro,Não
+1386,18,3660.0,Caucaia,App,Débito,Sim,Sim,10,88.4,5,1,1,Satisfeito,Não
+1387,49,2330.0,Eusébio,Loja,Pix,Não,Não,2,80.68,0,0,10,Muito satisfeito,Não
+1388,37,1710.0,Fortaleza,Loja,Pix,Não,Não,8,72.12,2,0,21,Muito insatisfeito,Não
+1389,35,1410.0,Fortaleza,Loja,Crédito,Não,Não,1,71.31,2,1,5,Insatisfeito,Não
+1390,52,2030.0,Aquiraz,Loja,Crédito,Não,Sim,6,215.98,3,0,20,Neutro,Não
+1391,31,5280.0,Fortaleza,App,Pix,Sim,Sim,4,152.64,3,0,3,Muito satisfeito,Não
+1392,41,2560.0,Fortaleza,Loja,Pix,Não,Sim,9,136.05,3,0,4,Satisfeito,Não
+1393,33,3120.0,Fortaleza,Loja,Débito,Sim,Sim,4,95.8,1,1,3,Neutro,Não
+1394,49,4540.0,Fortaleza,Loja,Crédito,Não,Sim,5,123.09,3,1,11,Neutro,Não
+1395,29,3790.0,Fortaleza,Loja,Pix,Sim,Sim,5,119.93,2,2,8,Muito insatisfeito,Não
+1396,43,17130.0,Maracanaú,Loja,Débito,Não,Não,4,197.4,1,0,7,Neutro,Não
+1397,38,1880.0,Maracanaú,Loja,Débito,Não,Não,7,150.63,0,1,14,Muito insatisfeito,Sim
+1398,34,4060.0,Maracanaú,Site,Crédito,Não,Sim,3,130.94,3,1,5,Satisfeito,Não
+1399,43,2660.0,Caucaia,Loja,Pix,Não,Sim,6,52.85,3,0,6,Insatisfeito,Não
+1400,32,4010.0,Fortaleza,WhatsApp,Pix,Não,Sim,3,232.12,3,0,11,Neutro,Sim
+1401,42,4520.0,Maracanaú,Loja,Pix,Não,Sim,3,99.73,2,0,4,Satisfeito,Não
+1402,50,3570.0,Fortaleza,Loja,Crédito,Não,Não,4,106.12,1,0,7,Satisfeito,Não
+1403,34,5470.0,Fortaleza,App,Crédito,Sim,Sim,3,182.11,2,1,3,Neutro,Não
+1404,32,4210.0,Eusébio,Loja,Pix,Não,Não,12,64.86,2,1,10,Neutro,Não
+1405,41,3510.0,Caucaia,Site,Débito,Sim,Sim,3,107.76,7,1,8,Insatisfeito,Não
+1406,47,1660.0,Fortaleza,Loja,Crédito,Não,Não,3,103.74,0,0,10,Neutro,Não
+1407,50,2390.0,Fortaleza,Loja,Dinheiro,Não,Sim,7,116.31,3,0,3,Satisfeito,Não
+1408,52,3100.0,Fortaleza,Site,Dinheiro,Não,Sim,9,108.48,2,1,8,Neutro,Não
+1409,49,1680.0,Fortaleza,Loja,Pix,Não,Sim,2,84.52,6,0,7,Muito satisfeito,Não
+1410,45,2250.0,Maracanaú,App,Crédito,Sim,Não,5,105.78,1,0,8,Insatisfeito,Não
+1411,42,2270.0,Aquiraz,Loja,Dinheiro,Sim,Não,2,147.31,2,0,5,Muito satisfeito,Não
+1412,28,7630.0,Fortaleza,App,Pix,Sim,Não,4,145.82,1,1,5,Muito satisfeito,Não
+1413,47,6050.0,Fortaleza,Loja,Pix,Não,Não,1,115.41,1,0,6,Muito satisfeito,Não
+1414,47,3290.0,Eusébio,Loja,Pix,Não,Não,5,134.1,1,0,4,Muito insatisfeito,Não
+1415,46,3790.0,Fortaleza,Loja,Pix,Não,Não,4,85.98,2,0,9,Neutro,Não
+1416,49,3810.0,Caucaia,Loja,Crédito,Não,Sim,3,143.33,5,1,4,Satisfeito,Não
+1417,51,6700.0,Caucaia,Loja,Crédito,Sim,Não,3,80.48,0,2,22,Muito insatisfeito,Sim
+1418,42,3710.0,Eusébio,App,Crédito,Sim,Sim,2,91.11,3,0,22,Neutro,Sim
+1419,36,4370.0,Caucaia,Loja,Pix,Não,Sim,5,116.75,4,0,5,Muito satisfeito,Não
+1420,63,10270.0,Fortaleza,Loja,Crédito,Não,Não,8,94.61,2,1,21,Satisfeito,Não
+1421,22,2450.0,Eusébio,Site,Débito,Não,Sim,8,52.15,1,1,8,Neutro,Não
+1422,28,3830.0,Fortaleza,Loja,Crédito,Não,Não,4,98.4,0,0,1,Neutro,Não
+1423,29,1800.0,Caucaia,App,Pix,Sim,Sim,9,93.42,2,0,2,Insatisfeito,Não
+1424,39,3330.0,Caucaia,Loja,Crédito,Não,Sim,5,137.99,5,1,28,Neutro,Sim
+1425,18,3480.0,Fortaleza,Site,Pix,Não,Sim,3,92.57,1,1,43,Neutro,Sim
+1426,35,6230.0,Fortaleza,Loja,Débito,Não,Não,3,93.72,1,1,22,Satisfeito,Não
+1427,51,2710.0,Caucaia,Loja,Pix,Sim,Não,3,123.06,1,1,8,Neutro,Não
+1428,53,1970.0,Fortaleza,WhatsApp,Pix,Não,Não,7,62.75,2,0,3,Satisfeito,Não
+1429,22,6680.0,Fortaleza,Site,Pix,Sim,Não,6,103.17,1,2,28,Muito insatisfeito,Sim
+1430,45,7210.0,Fortaleza,App,Dinheiro,Sim,Sim,9,100.38,4,0,2,Satisfeito,Não
+1431,38,4450.0,Fortaleza,Loja,Pix,Não,Sim,9,106.2,3,1,2,Insatisfeito,Não
+1432,35,6770.0,Fortaleza,WhatsApp,Débito,Sim,Sim,11,85.98,3,1,2,Neutro,Não
+1433,56,6320.0,Fortaleza,Loja,Crédito,Não,Não,8,112.52,1,1,2,Satisfeito,Não
+1434,20,3080.0,Maracanaú,App,Crédito,Sim,Não,5,79.87,2,0,5,Neutro,Não
+1435,56,1900.0,Fortaleza,Loja,Débito,Não,Sim,4,68.29,0,1,11,Neutro,Não
+1436,18,3960.0,Caucaia,Loja,Crédito,Não,Não,2,321.48,1,2,36,Insatisfeito,Sim
+1437,49,2390.0,Maracanaú,Site,Débito,Sim,Não,7,113.8,4,0,4,Satisfeito,Não
+1438,64,6530.0,Fortaleza,Loja,Pix,Sim,Não,4,263.8,1,1,31,Satisfeito,Não
+1439,34,10330.0,Maracanaú,Loja,Pix,Não,Não,4,149.9,0,0,5,Neutro,Não
+1440,31,3550.0,Maracanaú,App,Débito,Sim,Sim,9,168.8,0,0,2,Muito satisfeito,Não
+1441,28,1960.0,Maracanaú,App,Pix,Sim,Não,3,182.66,2,0,4,Insatisfeito,Não
+1442,60,3650.0,Fortaleza,Loja,Débito,Não,Não,1,151.74,0,0,12,Muito satisfeito,Não
+1443,45,4370.0,Fortaleza,Loja,Pix,Não,Não,6,140.94,2,0,20,Muito insatisfeito,Não
+1444,32,3090.0,Eusébio,Loja,Pix,Sim,Não,2,123.39,1,1,59,Neutro,Sim
+1445,50,2990.0,Fortaleza,Loja,Crédito,Não,Não,2,72.32,0,0,7,Neutro,Sim
+1446,30,1870.0,Fortaleza,Loja,Crédito,Não,Sim,10,138.07,7,1,5,Insatisfeito,Não
+1447,50,5720.0,Fortaleza,Loja,Pix,Não,Não,5,140.75,1,0,9,Muito satisfeito,Não
+1448,38,2480.0,Maracanaú,Site,Crédito,Não,Não,1,96.61,0,0,21,Neutro,Sim
+1449,48,3270.0,Maracanaú,WhatsApp,Pix,Não,Sim,6,262.21,4,0,0,Neutro,Não
+1450,33,2150.0,Eusébio,Loja,Débito,Não,Sim,4,49.21,2,0,3,Neutro,Não
+1451,35,2630.0,Fortaleza,Loja,Débito,Não,Sim,6,130.95,4,1,7,Neutro,Não
+1452,52,2800.0,Eusébio,Loja,Crédito,Não,Não,14,77.09,2,1,4,Neutro,Não
+1453,39,2860.0,Fortaleza,Site,Pix,Não,Sim,4,81.69,4,0,8,Satisfeito,Não
+1454,32,2550.0,Fortaleza,Loja,Débito,Sim,Sim,5,116.07,1,0,3,Neutro,Não
+1455,53,1410.0,Caucaia,Loja,Débito,Não,Não,5,76.11,2,0,10,Neutro,Não
+1456,31,4580.0,Fortaleza,Loja,Dinheiro,Sim,Sim,6,82.84,0,2,10,Neutro,Não
+1457,29,4450.0,Fortaleza,Loja,Crédito,Não,Não,5,118.54,1,0,5,Neutro,Não
+1458,43,5740.0,Fortaleza,Site,Débito,Não,Sim,3,106.88,4,2,7,Satisfeito,Não
+1459,42,4280.0,Aquiraz,Loja,Pix,Sim,Não,5,121.21,2,0,11,Insatisfeito,Não
+1460,45,2930.0,Aquiraz,Loja,Débito,Sim,Sim,8,118.8,6,0,2,Neutro,Não
+1461,44,2140.0,Fortaleza,Loja,Crédito,Sim,Não,17,61.77,1,0,1,Neutro,Não
+1462,21,4060.0,Maracanaú,App,Débito,Sim,Sim,3,151.43,3,1,12,Insatisfeito,Não
+1463,41,6040.0,Fortaleza,Loja,Crédito,Não,Sim,6,294.5,2,0,13,Satisfeito,Não
+1464,21,3620.0,Fortaleza,App,Dinheiro,Sim,Não,2,89.61,0,1,11,Muito insatisfeito,Sim
+1465,24,2420.0,Fortaleza,Loja,Débito,Não,Não,9,104.22,3,0,2,Satisfeito,Não
+1466,65,4350.0,Caucaia,Loja,Débito,Não,Não,5,142.6,1,0,21,Neutro,Não
+1467,33,4430.0,Aquiraz,Loja,Débito,Sim,Não,5,212.85,0,0,9,Muito satisfeito,Não
+1468,25,2920.0,Caucaia,Loja,Pix,Não,Sim,4,54.91,5,0,9,Muito satisfeito,Não
+1469,35,11240.0,Caucaia,App,Débito,Sim,Não,8,194.12,2,1,8,Neutro,Sim
+1470,42,1660.0,Fortaleza,App,Pix,Sim,Não,3,106.24,0,0,22,Insatisfeito,Sim
+1471,38,6230.0,Maracanaú,Site,Pix,Não,Não,4,161.24,0,1,45,Neutro,Sim
+1472,32,2710.0,Fortaleza,Loja,Pix,Sim,Não,5,95.44,1,1,6,Neutro,Não
+1473,65,4070.0,Fortaleza,Loja,Pix,Não,Não,2,102.81,0,0,16,Neutro,Sim
+1474,18,5430.0,Fortaleza,Loja,Débito,Não,Não,9,130.94,1,1,3,Insatisfeito,Não
+1475,51,6360.0,Fortaleza,Loja,Débito,Sim,Sim,7,91.77,4,1,4,Neutro,Não
+1476,67,8540.0,Fortaleza,Loja,Crédito,Não,Não,3,119.65,0,0,1,Insatisfeito,Sim
+1477,39,1790.0,Fortaleza,App,Pix,Sim,Não,6,104.79,1,1,39,Neutro,Sim
+1478,24,2520.0,Maracanaú,Site,Crédito,Não,Não,5,205.77,1,1,6,Neutro,Não
+1479,32,4350.0,Fortaleza,Loja,Crédito,Sim,Não,1,67.81,0,2,8,Satisfeito,Sim
+1480,51,2320.0,Eusébio,App,Dinheiro,Sim,Sim,3,55.57,2,2,20,Insatisfeito,Sim
+1481,46,4260.0,Fortaleza,Loja,Débito,Não,Não,5,60.49,1,0,10,Neutro,Não
+1482,44,6070.0,Caucaia,Site,Crédito,Não,Não,6,199.76,2,1,41,Insatisfeito,Sim
+1483,30,3070.0,Fortaleza,WhatsApp,Dinheiro,Não,Sim,3,119.74,2,1,7,Neutro,Não
+1484,22,2900.0,Fortaleza,Loja,Crédito,Não,Sim,5,101.32,5,0,5,Neutro,Não
+1485,22,2240.0,Eusébio,Loja,Débito,Sim,Não,5,153.58,1,0,10,Neutro,Não
+1486,53,4830.0,Fortaleza,Loja,Dinheiro,Não,Não,4,98.11,3,0,17,Satisfeito,Não
+1487,47,2330.0,Fortaleza,Loja,Pix,Não,Não,3,103.5,1,0,15,Neutro,Sim
+1488,61,3840.0,Fortaleza,Loja,Débito,Não,Não,14,104.56,3,0,1,Muito satisfeito,Não
+1489,64,6500.0,Maracanaú,Loja,Crédito,Não,Não,3,151.79,0,0,50,Neutro,Sim
+1490,59,2370.0,Aquiraz,Loja,Débito,Não,Não,4,97.92,4,0,4,Satisfeito,Não
+1491,35,5200.0,Caucaia,Loja,Débito,Não,Não,6,191.25,4,0,3,Insatisfeito,Não
+1492,27,6140.0,Aquiraz,Loja,Débito,Não,Não,4,178.55,1,0,10,Muito satisfeito,Não
+1493,40,3200.0,Fortaleza,Loja,Crédito,Sim,Não,2,251.44,1,0,4,Satisfeito,Não
+1494,48,5790.0,Maracanaú,Site,Crédito,Não,Sim,6,120.67,2,0,4,Muito satisfeito,Não
+1495,73,2070.0,Caucaia,WhatsApp,Pix,Não,Não,9,78.77,5,0,3,Insatisfeito,Não
+1496,36,2290.0,Fortaleza,Loja,Débito,Não,Sim,3,132.84,2,2,30,Muito insatisfeito,Sim
+1497,38,3920.0,Maracanaú,Loja,Pix,Não,Não,1,80.16,3,0,14,Satisfeito,Sim
+1498,63,4170.0,Fortaleza,Loja,Débito,Não,Não,1,93.59,0,1,20,Satisfeito,Sim
+1499,34,2840.0,Maracanaú,Loja,Débito,Não,Não,3,86.52,0,0,6,Satisfeito,Não
+1500,65,2210.0,Fortaleza,Loja,Pix,Não,Não,4,92.57,0,1,11,Neutro,Não
+1501,26,3880.0,Maracanaú,App,Pix,Sim,Não,4,161.14,1,2,4,Insatisfeito,Não
+1502,29,2140.0,Aquiraz,Loja,Pix,Não,Não,4,84.16,3,1,14,Insatisfeito,Não
+1503,43,7050.0,Aquiraz,App,Débito,Sim,Não,1,76.3,0,0,5,Muito satisfeito,Não
+1504,31,2610.0,Caucaia,Loja,Débito,Não,Não,7,46.13,2,0,13,Neutro,Não
+1505,49,1660.0,Caucaia,Loja,Dinheiro,Não,Não,5,122.45,1,1,5,Neutro,Não
+1506,41,7160.0,Fortaleza,Loja,Pix,Não,Não,7,214.66,3,1,10,Neutro,Não
+1507,42,3620.0,Caucaia,WhatsApp,Crédito,Sim,Não,5,85.03,1,1,19,Satisfeito,Sim
+1508,23,2650.0,Fortaleza,Loja,Crédito,Não,Não,3,127.24,2,1,9,Satisfeito,Não
+1509,62,4170.0,Aquiraz,Loja,Débito,Não,Sim,11,110.35,7,1,1,Satisfeito,Não
+1510,37,3780.0,Fortaleza,Loja,Débito,Não,Não,5,80.24,2,0,5,Neutro,Não
+1511,34,6450.0,Fortaleza,App,Crédito,Sim,Não,2,115.34,2,0,20,Insatisfeito,Não
+1512,36,5390.0,Eusébio,App,Débito,Sim,Sim,9,171.21,6,1,3,Neutro,Não
+1513,32,5320.0,Fortaleza,App,Débito,Sim,Não,1,160.69,0,1,12,Insatisfeito,Não
+1514,39,2930.0,Maracanaú,Loja,Crédito,Não,Não,2,75.48,1,1,25,Insatisfeito,Sim
+1515,45,3430.0,Maracanaú,Loja,Crédito,Não,Não,5,127.32,2,0,3,Satisfeito,Não
+1516,50,2570.0,Maracanaú,Loja,Crédito,Não,Sim,7,83.0,4,0,4,Satisfeito,Não
+1517,32,2160.0,Caucaia,Loja,Pix,Não,Sim,4,173.48,2,2,21,Neutro,Não
+1518,80,3040.0,Fortaleza,Loja,Pix,Não,Não,2,64.18,0,0,14,Insatisfeito,Sim
+1519,55,4690.0,Fortaleza,Loja,Débito,Sim,Não,8,122.58,1,0,1,Neutro,Não
+1520,50,5160.0,Fortaleza,Loja,Pix,Não,Não,4,125.56,1,2,6,Insatisfeito,Não
+1521,50,2630.0,Caucaia,Loja,Dinheiro,Não,Sim,8,172.23,3,0,1,Satisfeito,Não
+1522,27,1480.0,Maracanaú,Loja,Débito,Não,Sim,6,71.9,2,0,6,Muito satisfeito,Não
+1523,32,2510.0,Fortaleza,WhatsApp,Crédito,Não,Sim,3,241.53,1,0,13,Muito satisfeito,Não
+1524,27,2080.0,Fortaleza,App,Crédito,Sim,Sim,5,105.94,2,0,5,Satisfeito,Não
+1525,38,5140.0,Fortaleza,App,Débito,Sim,Não,5,122.72,2,1,9,Satisfeito,Não
+1526,45,7150.0,Fortaleza,App,Débito,Sim,Sim,9,146.72,1,0,1,Insatisfeito,Não
+1527,53,2990.0,Fortaleza,WhatsApp,Dinheiro,Não,Não,2,149.53,2,0,2,Muito satisfeito,Não
+1528,18,6760.0,Aquiraz,WhatsApp,Débito,Não,Não,2,157.84,2,0,5,Satisfeito,Não
+1529,51,5260.0,Maracanaú,Loja,Crédito,Não,Não,5,308.89,2,1,4,Neutro,Não
+1530,29,4310.0,Caucaia,App,Pix,Sim,Não,4,110.88,2,1,18,Insatisfeito,Não
+1531,60,3630.0,Eusébio,Loja,Pix,Sim,Não,1,73.9,1,1,3,Satisfeito,Sim
+1532,37,6000.0,Fortaleza,App,Dinheiro,Sim,Sim,3,112.61,5,0,2,Satisfeito,Não
+1533,70,2590.0,Fortaleza,Loja,Pix,Sim,Sim,11,119.44,6,1,7,Insatisfeito,Não
+1534,24,1490.0,Fortaleza,App,Crédito,Sim,Sim,8,84.88,3,0,3,Satisfeito,Não
+1535,18,1850.0,Fortaleza,Site,Crédito,Não,Sim,4,58.04,7,0,21,Muito satisfeito,Não
+1536,31,1410.0,Caucaia,Loja,Pix,Não,Não,5,87.34,1,0,3,Insatisfeito,Não
+1537,44,4100.0,Maracanaú,Loja,Débito,Não,Sim,8,86.47,6,0,2,Satisfeito,Não
+1538,45,2000.0,Fortaleza,Loja,Débito,Não,Não,2,140.58,1,1,26,Satisfeito,Sim
+1539,42,3440.0,Fortaleza,App,Pix,Sim,Não,3,92.51,0,0,3,Neutro,Não
+1540,64,3700.0,Aquiraz,WhatsApp,Dinheiro,Sim,Sim,5,116.3,6,0,3,Muito satisfeito,Não
+1541,37,5650.0,Fortaleza,Loja,Débito,Sim,Sim,3,105.0,11,0,4,Neutro,Não
+1542,44,5110.0,Caucaia,WhatsApp,Débito,Não,Não,3,144.86,1,0,15,Satisfeito,Não
+1543,45,4670.0,Caucaia,App,Pix,Sim,Não,3,237.84,0,0,8,Neutro,Não
+1544,37,3490.0,Caucaia,Loja,Crédito,Não,Não,4,82.78,1,0,11,Muito satisfeito,Não
+1545,57,3740.0,Fortaleza,Loja,Pix,Não,Não,12,91.86,1,2,4,Insatisfeito,Não
+1546,39,4790.0,Fortaleza,Loja,Pix,Não,Não,3,196.69,0,0,7,Insatisfeito,Não
+1547,29,2890.0,Caucaia,App,Pix,Sim,Não,5,148.54,3,0,5,Neutro,Não
+1548,39,5110.0,Fortaleza,Loja,Pix,Sim,Não,1,194.86,2,0,14,Insatisfeito,Não
+1549,34,3510.0,Maracanaú,App,Crédito,Sim,Não,2,104.07,2,1,6,Neutro,Sim
+1550,51,2410.0,Fortaleza,Loja,Pix,Não,Não,3,85.69,1,4,15,Muito insatisfeito,Sim
+1551,41,4450.0,Fortaleza,Site,Pix,Não,Sim,2,123.48,2,1,18,Neutro,Sim
+1552,48,6550.0,Fortaleza,Loja,Débito,Sim,Sim,2,113.26,2,0,3,Neutro,Não
+1553,30,2490.0,Fortaleza,Loja,Pix,Não,Não,11,68.68,6,0,3,Satisfeito,Não
+1554,60,3030.0,Fortaleza,Loja,Pix,Sim,Sim,3,132.89,4,2,2,Muito insatisfeito,Não
+1555,69,6380.0,Fortaleza,Loja,Dinheiro,Sim,Não,2,118.7,3,0,12,Muito satisfeito,Não
+1556,63,9590.0,Fortaleza,Loja,Dinheiro,Não,Sim,5,206.14,4,1,7,Neutro,Não
+1557,30,2430.0,Fortaleza,WhatsApp,Dinheiro,Não,Sim,4,141.04,3,0,1,Muito satisfeito,Não
+1558,56,3530.0,Fortaleza,Loja,Crédito,Sim,Sim,6,116.45,4,0,8,Satisfeito,Não
+1559,49,9140.0,Fortaleza,Site,Pix,Não,Não,2,79.4,3,1,38,Neutro,Sim
+1560,43,1410.0,Fortaleza,Loja,Crédito,Sim,Sim,5,89.51,5,0,5,Insatisfeito,Não
+1561,43,6110.0,Maracanaú,Loja,Pix,Não,Não,3,156.33,2,1,9,Neutro,Não
+1562,41,2130.0,Maracanaú,Loja,Pix,Não,Não,1,125.24,2,0,11,Neutro,Não
+1563,24,5700.0,Fortaleza,App,Pix,Sim,Sim,4,97.92,6,1,12,Satisfeito,Não
+1564,24,3060.0,Fortaleza,Site,Pix,Não,Sim,9,125.06,3,0,4,Neutro,Não
+1565,55,3600.0,Fortaleza,Loja,Pix,Sim,Sim,4,115.24,4,1,4,Neutro,Não
+1566,44,5820.0,Maracanaú,Loja,Dinheiro,Não,Sim,6,115.76,4,0,3,Satisfeito,Não
+1567,44,3660.0,Eusébio,Loja,Crédito,Não,Sim,4,308.75,4,0,7,Insatisfeito,Não
+1568,47,3470.0,Maracanaú,WhatsApp,Débito,Não,Sim,7,142.05,2,0,4,Satisfeito,Sim
+1569,24,2640.0,Eusébio,App,Débito,Sim,Não,6,142.05,0,1,3,Satisfeito,Não
+1570,38,4070.0,Maracanaú,Loja,Pix,Não,Sim,4,156.13,3,1,7,Muito satisfeito,Não
+1571,28,2960.0,Aquiraz,Loja,Pix,Não,Não,3,64.22,1,0,41,Insatisfeito,Sim
+1572,63,5740.0,Eusébio,Loja,Pix,Sim,Não,1,157.89,0,0,15,Insatisfeito,Sim
+1573,26,7510.0,Fortaleza,App,Pix,Sim,Não,4,116.98,2,1,11,Insatisfeito,Não
+1574,44,6550.0,Fortaleza,App,Crédito,Sim,Não,2,94.97,1,1,37,Satisfeito,Sim
+1575,30,2870.0,Fortaleza,Site,Crédito,Não,Não,5,89.64,3,0,5,Neutro,Não
+1576,45,3850.0,Fortaleza,Loja,Pix,Sim,Sim,5,113.52,1,1,2,Neutro,Não
+1577,24,5270.0,Fortaleza,Loja,Pix,Não,Sim,2,121.43,2,1,3,Insatisfeito,Não
+1578,52,5540.0,Eusébio,Loja,Pix,Não,Sim,5,129.42,2,0,1,Neutro,Não
+1579,25,4990.0,Fortaleza,Loja,Pix,Não,Sim,5,104.27,1,0,4,Neutro,Não
+1580,47,2620.0,Fortaleza,WhatsApp,Crédito,Não,Não,6,49.96,4,0,4,Satisfeito,Não
+1581,28,2270.0,Fortaleza,App,Pix,Sim,Não,2,206.99,1,1,4,Neutro,Não
+1582,40,1410.0,Fortaleza,Loja,Débito,Não,Não,6,112.29,2,2,10,Satisfeito,Não
+1583,62,4890.0,Eusébio,Loja,Pix,Não,Não,7,99.71,4,0,4,Neutro,Não
+1584,24,4700.0,Fortaleza,Site,Dinheiro,Não,Sim,7,195.99,6,3,14,Muito insatisfeito,Não
+1585,18,1920.0,Eusébio,Site,Débito,Não,Sim,4,102.96,5,0,4,Muito satisfeito,Não
+1586,30,5200.0,Maracanaú,Site,Crédito,Não,Sim,7,104.09,6,2,3,Neutro,Não
+1587,18,10140.0,Fortaleza,App,Crédito,Sim,Sim,4,85.15,2,0,1,Muito satisfeito,Não
+1588,46,3380.0,Fortaleza,Loja,Crédito,Não,Não,4,115.72,0,1,45,Neutro,Sim
+1589,50,5570.0,Caucaia,Loja,Crédito,Sim,Não,10,110.28,2,0,3,Muito satisfeito,Não
+1590,33,6730.0,Caucaia,Loja,Pix,Não,Sim,6,105.01,4,0,2,Satisfeito,Não
+1591,37,5500.0,Aquiraz,Loja,Pix,Sim,Sim,2,54.69,0,0,5,Neutro,Não
+1592,44,4210.0,Maracanaú,Loja,Débito,Não,Não,6,125.32,0,1,22,Neutro,Não
+1593,41,9790.0,Fortaleza,Loja,Pix,Não,Não,2,102.41,1,1,7,Muito satisfeito,Não
+1594,28,3970.0,Fortaleza,WhatsApp,Crédito,Não,Não,9,128.21,1,0,4,Insatisfeito,Não
+1595,58,5540.0,Fortaleza,Site,Débito,Não,Não,3,119.74,0,0,16,Neutro,Sim
+1596,47,3940.0,Fortaleza,Loja,Crédito,Sim,Sim,6,116.22,2,0,4,Satisfeito,Não
+1597,47,6620.0,Fortaleza,App,Crédito,Sim,Não,9,151.29,0,0,3,Satisfeito,Não
+1598,56,3760.0,Caucaia,Loja,Dinheiro,Não,Não,7,98.95,1,0,2,Satisfeito,Não
+1599,46,1730.0,Fortaleza,Loja,Dinheiro,Sim,Sim,5,77.53,2,0,5,Satisfeito,Não
+1600,24,2310.0,Fortaleza,App,Pix,Sim,Não,4,84.01,0,0,3,Insatisfeito,Não
+1601,71,4730.0,Fortaleza,Loja,Pix,Sim,Não,3,205.67,1,0,7,Muito satisfeito,Não
+1602,60,4740.0,Aquiraz,Loja,Pix,Não,Não,2,93.22,2,0,25,Neutro,Sim
+1603,48,2370.0,Fortaleza,Loja,Crédito,Não,Sim,6,128.94,4,0,6,Satisfeito,Não
+1604,39,4820.0,Fortaleza,App,Pix,Sim,Sim,5,91.34,2,0,19,Neutro,Não
+1605,42,5560.0,Maracanaú,Loja,Débito,Não,Não,8,123.35,0,0,12,Neutro,Não
+1606,36,3570.0,Fortaleza,Loja,Débito,Não,Não,5,148.45,0,1,18,Insatisfeito,Não
+1607,22,6300.0,Fortaleza,Site,Crédito,Sim,Não,3,112.58,2,0,7,Satisfeito,Não
+1608,31,4050.0,Fortaleza,Loja,Crédito,Não,Não,5,140.75,3,0,11,Insatisfeito,Sim
+1609,40,4720.0,Fortaleza,App,Pix,Sim,Não,4,75.63,2,0,8,Neutro,Sim
+1610,57,2920.0,Fortaleza,Loja,Crédito,Não,Não,1,76.93,3,2,26,Neutro,Sim
+1611,30,9750.0,Caucaia,Loja,Pix,Sim,Não,8,141.96,7,1,2,Neutro,Não
+1612,31,3970.0,Maracanaú,Site,Crédito,Sim,Não,2,101.97,1,0,56,Insatisfeito,Sim
+1613,49,3580.0,Maracanaú,App,Pix,Sim,Não,10,98.81,3,0,2,Neutro,Não
+1614,64,4510.0,Caucaia,App,Débito,Sim,Sim,8,195.71,2,0,3,Satisfeito,Não
+1615,32,2990.0,Fortaleza,Loja,Pix,Não,Não,4,145.62,0,0,1,Neutro,Não
+1616,34,3420.0,Maracanaú,App,Débito,Sim,Não,2,84.4,2,1,5,Insatisfeito,Sim
+1617,40,8270.0,Caucaia,App,Débito,Sim,Não,2,96.79,0,0,3,Neutro,Sim
+1618,56,5140.0,Aquiraz,Loja,Débito,Não,Não,3,226.43,0,0,9,Satisfeito,Sim
+1619,47,2290.0,Aquiraz,Loja,Pix,Não,Sim,5,98.14,1,0,6,Muito satisfeito,Não
+1620,47,3500.0,Maracanaú,App,Pix,Sim,Não,3,149.56,0,1,41,Satisfeito,Sim
+1621,57,4760.0,Fortaleza,Loja,Crédito,Não,Não,4,168.9,1,1,38,Muito insatisfeito,Sim
+1622,42,7600.0,Fortaleza,Loja,Débito,Não,Sim,5,86.2,6,1,10,Insatisfeito,Não
+1623,53,2420.0,Maracanaú,Loja,Crédito,Não,Não,5,193.24,2,1,55,Insatisfeito,Sim
+1624,18,3750.0,Caucaia,Loja,Crédito,Não,Não,5,129.99,1,1,40,Insatisfeito,Sim
+1625,46,5060.0,Fortaleza,App,Pix,Sim,Sim,7,75.82,7,1,4,Satisfeito,Não
+1626,59,3990.0,Fortaleza,Loja,Pix,Não,Sim,8,94.3,4,1,4,Neutro,Não
+1627,46,3630.0,Fortaleza,App,Débito,Sim,Não,2,100.87,4,1,7,Satisfeito,Não
+1628,27,4640.0,Maracanaú,WhatsApp,Crédito,Não,Sim,2,87.92,5,0,23,Insatisfeito,Não
+1629,32,4650.0,Fortaleza,Site,Crédito,Sim,Não,3,81.09,0,1,57,Neutro,Sim
+1630,56,3690.0,Maracanaú,Loja,Crédito,Não,Sim,3,85.91,2,1,17,Neutro,Sim
+1631,20,5560.0,Eusébio,Site,Crédito,Não,Não,3,110.82,1,0,22,Neutro,Sim
+1632,51,3960.0,Fortaleza,App,Débito,Sim,Não,8,114.32,3,1,2,Neutro,Não
+1633,33,7500.0,Fortaleza,Loja,Pix,Não,Não,3,110.53,0,0,3,Neutro,Não
+1634,37,3710.0,Fortaleza,Loja,Crédito,Não,Não,2,82.99,2,0,30,Neutro,Não
+1635,32,2900.0,Eusébio,App,Crédito,Sim,Não,6,142.2,1,0,23,Insatisfeito,Não
+1636,45,8810.0,Fortaleza,Loja,Dinheiro,Não,Não,7,146.36,2,2,6,Muito insatisfeito,Não
+1637,48,7420.0,Fortaleza,App,Pix,Sim,Sim,13,100.79,5,0,1,Satisfeito,Não
+1638,44,4480.0,Maracanaú,Loja,Crédito,Não,Não,2,115.84,1,1,18,Neutro,Sim
+1639,73,7470.0,Eusébio,Loja,Crédito,Não,Sim,7,66.0,3,0,2,Satisfeito,Não
+1640,73,5880.0,Fortaleza,Loja,Débito,Não,Sim,11,93.52,3,2,3,Insatisfeito,Não
+1641,38,3080.0,Fortaleza,Loja,Débito,Não,Não,9,120.71,0,2,3,Insatisfeito,Não
+1642,39,5880.0,Fortaleza,Loja,Pix,Não,Não,5,145.36,7,0,13,Satisfeito,Não
+1643,72,2450.0,Fortaleza,Loja,Crédito,Não,Sim,4,105.97,1,1,9,Muito satisfeito,Não
+1644,30,5600.0,Aquiraz,Loja,Crédito,Não,Não,1,53.32,1,0,6,Satisfeito,Sim
+1645,21,2910.0,Aquiraz,App,Débito,Sim,Não,3,133.14,1,0,25,Neutro,Não
+1646,38,5070.0,Maracanaú,App,Crédito,Sim,Não,4,130.9,2,0,11,Neutro,Sim
+1647,32,2490.0,Fortaleza,Loja,Pix,Não,Sim,4,264.39,0,0,13,Insatisfeito,Não
+1648,65,2540.0,Fortaleza,Loja,Dinheiro,Sim,Sim,3,69.04,2,1,26,Neutro,Sim
+1649,62,2600.0,Caucaia,Loja,Débito,Não,Não,7,47.85,1,1,4,Satisfeito,Não
+1650,48,3150.0,Fortaleza,Site,Pix,Não,Não,3,102.88,0,2,15,Insatisfeito,Sim
+1651,18,2800.0,Fortaleza,Loja,Pix,Não,Não,2,170.2,2,1,12,Muito insatisfeito,Não
+1652,77,5290.0,Eusébio,Loja,Pix,Não,Não,4,208.5,0,0,4,Neutro,Não
+1653,46,4210.0,Fortaleza,Loja,Pix,Não,Não,3,113.29,1,0,3,Muito satisfeito,Não
+1654,56,3590.0,Caucaia,Loja,Pix,Não,Sim,2,77.37,1,0,4,Neutro,Não
+1655,29,2060.0,Fortaleza,Loja,Débito,Não,Sim,4,95.51,3,0,6,Satisfeito,Não
+1656,53,5320.0,Caucaia,Loja,Pix,Não,Sim,7,99.43,2,0,2,Muito satisfeito,Não
+1657,49,5850.0,Caucaia,Loja,Crédito,Não,Não,3,145.43,1,0,25,Neutro,Sim
+1658,54,3700.0,Caucaia,Loja,Pix,Não,Sim,6,128.47,3,0,2,Neutro,Não
+1659,30,2030.0,Fortaleza,Loja,Crédito,Não,Sim,11,134.7,5,1,1,Muito satisfeito,Não
+1660,32,4380.0,Fortaleza,Loja,Pix,Não,Sim,9,97.88,1,0,3,Insatisfeito,Não
+1661,56,6990.0,Fortaleza,Loja,Pix,Sim,Sim,4,72.07,3,1,4,Satisfeito,Não
+1662,33,1820.0,Fortaleza,Loja,Crédito,Não,Não,2,96.37,1,0,4,Neutro,Não
+1663,55,5270.0,Caucaia,Loja,Débito,Não,Sim,8,148.89,3,0,2,Satisfeito,Não
+1664,33,3710.0,Caucaia,Site,Dinheiro,Não,Sim,4,133.92,5,3,16,Insatisfeito,Não
+1665,69,2070.0,Eusébio,Loja,Pix,Não,Não,5,96.04,1,0,3,Satisfeito,Não
+1666,50,2480.0,Fortaleza,Site,Crédito,Não,Não,2,100.4,1,0,40,Muito insatisfeito,Sim
+1667,47,4310.0,Fortaleza,Loja,Pix,Sim,Sim,8,84.9,1,1,8,Neutro,Não
+1668,32,5640.0,Fortaleza,App,Pix,Sim,Sim,4,216.54,4,0,13,Muito satisfeito,Não
+1669,42,6630.0,Fortaleza,App,Pix,Sim,Sim,5,160.07,3,0,1,Muito satisfeito,Não
+1670,61,4420.0,Fortaleza,Loja,Pix,Não,Sim,3,98.19,2,0,3,Neutro,Não
+1671,48,6420.0,Eusébio,Loja,Débito,Não,Não,1,107.94,1,1,27,Insatisfeito,Sim
+1672,18,2410.0,Eusébio,App,Pix,Sim,Não,3,147.79,1,0,35,Muito insatisfeito,Sim
+1673,47,3860.0,Eusébio,Loja,Pix,Não,Não,6,82.59,2,1,8,Neutro,Não
+1674,49,3050.0,Caucaia,Loja,Crédito,Não,Sim,8,141.84,3,0,2,Satisfeito,Não
+1675,28,7190.0,Eusébio,Loja,Pix,Não,Sim,5,102.7,4,0,3,Satisfeito,Não
+1676,26,1730.0,Maracanaú,Site,Pix,Sim,Sim,2,64.9,3,0,15,Neutro,Não
+1677,55,7030.0,Maracanaú,Loja,Crédito,Não,Sim,5,303.32,4,1,3,Satisfeito,Não
+1678,32,1800.0,Caucaia,Loja,Pix,Não,Não,2,144.37,1,0,9,Muito satisfeito,Não
+1679,57,4200.0,Fortaleza,Site,Crédito,Não,Sim,7,115.11,2,0,3,Satisfeito,Não
+1680,29,2960.0,Fortaleza,App,Pix,Sim,Não,5,91.39,2,0,1,Satisfeito,Não
+1681,45,9030.0,Caucaia,Loja,Pix,Não,Não,3,194.82,0,0,13,Muito satisfeito,Não
+1682,41,2230.0,Fortaleza,Loja,Crédito,Não,Sim,6,53.53,3,1,10,Satisfeito,Não
+1683,25,4440.0,Caucaia,Loja,Crédito,Não,Não,3,176.88,1,0,8,Neutro,Sim
+1684,18,3460.0,Fortaleza,Loja,Débito,Sim,Não,4,62.06,1,0,10,Muito satisfeito,Não
+1685,48,5020.0,Fortaleza,Loja,Crédito,Não,Não,3,126.75,1,1,37,Neutro,Sim
+1686,41,8210.0,Maracanaú,Loja,Crédito,Não,Não,3,162.73,2,0,4,Neutro,Não
+1687,32,2740.0,Maracanaú,Loja,Pix,Não,Não,3,126.63,1,0,11,Satisfeito,Não
+1688,34,4500.0,Eusébio,Loja,Pix,Não,Sim,7,85.29,3,0,6,Satisfeito,Não
+1689,25,3780.0,Fortaleza,Site,Pix,Não,Sim,3,139.84,3,2,26,Neutro,Sim
+1690,23,3160.0,Fortaleza,Loja,Crédito,Não,Não,10,83.22,3,1,2,Satisfeito,Não
+1691,49,3330.0,Fortaleza,Loja,Débito,Sim,Não,2,73.66,1,0,10,Neutro,Não
+1692,62,1670.0,Fortaleza,Loja,Pix,Sim,Não,5,103.02,4,0,2,Muito satisfeito,Não
+1693,56,9800.0,Fortaleza,Loja,Crédito,Sim,Sim,5,109.95,6,0,2,Satisfeito,Não
+1694,49,2220.0,Fortaleza,WhatsApp,Crédito,Não,Não,1,105.0,0,0,38,Neutro,Sim
+1695,50,2840.0,Fortaleza,Loja,Débito,Sim,Sim,5,161.71,2,3,7,Neutro,Não
+1696,48,8980.0,Fortaleza,Loja,Pix,Não,Sim,4,162.08,2,1,17,Insatisfeito,Não
+1697,58,5180.0,Fortaleza,Loja,Crédito,Não,Sim,4,89.0,7,0,3,Insatisfeito,Não
+1698,45,4980.0,Caucaia,Loja,Crédito,Sim,Não,4,206.82,0,0,2,Insatisfeito,Não
+1699,38,7480.0,Maracanaú,Loja,Pix,Não,Sim,4,46.68,3,0,8,Muito satisfeito,Não
+1700,43,2330.0,Fortaleza,Loja,Pix,Não,Sim,3,56.39,2,0,1,Muito insatisfeito,Não
+1701,36,2570.0,Fortaleza,App,Débito,Sim,Sim,6,119.13,2,1,6,Neutro,Não
+1702,36,4090.0,Fortaleza,Loja,Pix,Não,Não,8,241.64,0,0,0,Satisfeito,Não
+1703,30,3910.0,Fortaleza,WhatsApp,Débito,Não,Sim,4,170.51,3,0,17,Neutro,Não
+1704,36,3770.0,Fortaleza,Site,Pix,Não,Não,3,121.9,2,0,18,Neutro,Sim
+1705,18,4450.0,Caucaia,Loja,Pix,Não,Sim,3,47.15,0,0,10,Neutro,Não
+1706,49,4410.0,Fortaleza,Loja,Débito,Não,Não,2,106.55,1,0,11,Insatisfeito,Sim
+1707,45,8310.0,Caucaia,App,Pix,Sim,Não,3,43.89,0,0,9,Neutro,Sim
+1708,46,4040.0,Maracanaú,Loja,Pix,Não,Não,2,108.02,1,0,1,Neutro,Não
+1709,55,6970.0,Caucaia,Loja,Crédito,Não,Sim,3,76.42,4,1,9,Muito satisfeito,Não
+1710,62,5690.0,Maracanaú,Loja,Pix,Sim,Sim,5,120.57,1,0,4,Satisfeito,Não
+1711,48,3310.0,Fortaleza,Loja,Pix,Não,Não,7,165.45,3,1,2,Neutro,Não
+1712,30,4060.0,Fortaleza,App,Pix,Sim,Sim,4,71.04,3,1,16,Neutro,Não
+1713,31,1960.0,Fortaleza,App,Débito,Sim,Não,15,155.67,1,1,1,Muito satisfeito,Não
+1714,44,4200.0,Caucaia,Site,Crédito,Sim,Não,3,86.31,1,1,12,Muito satisfeito,Não
+1715,33,5720.0,Fortaleza,Loja,Débito,Não,Não,4,90.55,1,0,8,Neutro,Não
+1716,18,2680.0,Caucaia,App,Débito,Sim,Sim,7,78.32,2,0,3,Satisfeito,Não
+1717,46,3090.0,Fortaleza,WhatsApp,Pix,Não,Sim,5,74.97,0,0,8,Satisfeito,Não
+1718,34,1410.0,Caucaia,App,Débito,Sim,Não,3,124.0,2,0,9,Neutro,Não
+1719,20,4790.0,Maracanaú,Loja,Pix,Não,Sim,4,140.45,4,3,4,Muito insatisfeito,Não
+1720,51,2940.0,Eusébio,WhatsApp,Pix,Não,Não,3,142.76,1,0,14,Satisfeito,Não
+1721,27,4940.0,Aquiraz,Loja,Crédito,Não,Não,12,69.11,4,0,2,Insatisfeito,Não
+1722,38,6790.0,Caucaia,App,Pix,Sim,Não,1,150.39,0,0,24,Neutro,Sim
+1723,49,5970.0,Fortaleza,Site,Débito,Não,Não,3,67.28,1,0,22,Neutro,Sim
+1724,31,2050.0,Fortaleza,App,Pix,Sim,Não,5,85.94,3,2,4,Insatisfeito,Não
+1725,48,2350.0,Fortaleza,Loja,Pix,Não,Não,8,103.4,2,0,4,Neutro,Não
+1726,49,10100.0,Eusébio,App,Pix,Sim,Sim,4,128.26,1,0,1,Satisfeito,Não
+1727,59,3880.0,Fortaleza,WhatsApp,Pix,Não,Não,5,59.06,1,0,15,Insatisfeito,Não
+1728,54,3810.0,Fortaleza,Loja,Crédito,Não,Sim,2,236.19,2,1,4,Satisfeito,Não
+1729,18,2380.0,Fortaleza,WhatsApp,Pix,Não,Não,2,88.24,0,0,2,Muito satisfeito,Não
+1730,34,3290.0,Eusébio,Loja,Pix,Não,Sim,6,137.96,3,1,14,Muito insatisfeito,Não
+1731,56,4480.0,Fortaleza,Loja,Débito,Não,Não,7,129.22,3,1,4,Neutro,Não
+1732,37,3270.0,Fortaleza,App,Pix,Sim,Sim,7,128.6,3,0,9,Neutro,Não
+1733,55,8000.0,Fortaleza,Loja,Pix,Não,Sim,6,113.35,4,1,4,Insatisfeito,Não
+1734,30,2570.0,Fortaleza,App,Dinheiro,Sim,Não,3,99.01,3,0,6,Neutro,Não
+1735,56,3900.0,Fortaleza,Loja,Pix,Não,Não,7,137.13,0,0,13,Neutro,Não
+1736,45,5710.0,Fortaleza,WhatsApp,Débito,Sim,Não,2,103.7,1,1,28,Neutro,Sim
+1737,33,2030.0,Fortaleza,App,Crédito,Sim,Não,2,125.91,0,2,18,Neutro,Sim
+1738,25,2030.0,Fortaleza,App,Crédito,Sim,Sim,6,92.25,5,0,3,Muito satisfeito,Não
+1739,27,4180.0,Eusébio,Site,Crédito,Não,Não,6,182.57,0,0,8,Satisfeito,Não
+1740,51,4250.0,Fortaleza,Loja,Pix,Não,Não,1,85.78,2,0,32,Neutro,Sim
+1741,44,6300.0,Fortaleza,Loja,Pix,Não,Não,12,85.45,5,1,7,Neutro,Não
+1742,41,4270.0,Eusébio,Loja,Pix,Não,Sim,7,78.98,7,0,1,Insatisfeito,Não
+1743,44,3320.0,Fortaleza,Loja,Crédito,Não,Sim,4,112.1,3,0,4,Satisfeito,Não
+1744,37,2070.0,Fortaleza,Loja,Débito,Não,Não,4,131.7,4,0,14,Neutro,Não
+1745,19,6080.0,Caucaia,App,Crédito,Sim,Não,4,174.99,2,0,14,Neutro,Não
+1746,45,1730.0,Maracanaú,App,Crédito,Sim,Não,2,80.15,0,0,26,Neutro,Não
+1747,46,3100.0,Maracanaú,WhatsApp,Crédito,Não,Sim,8,107.43,5,3,10,Satisfeito,Não
+1748,47,5420.0,Maracanaú,Loja,Débito,Não,Sim,10,134.01,4,0,1,Neutro,Não
+1749,80,2480.0,Fortaleza,Loja,Débito,Não,Não,6,135.98,2,0,17,Neutro,Não
+1750,51,6210.0,Caucaia,WhatsApp,Crédito,Não,Não,5,93.54,2,1,8,Satisfeito,Não
+1751,46,2170.0,Maracanaú,Loja,Pix,Não,Não,2,142.34,1,0,17,Satisfeito,Não
+1752,56,2520.0,Caucaia,Loja,Débito,Sim,Não,2,161.91,3,1,28,Muito satisfeito,Não
+1753,40,9890.0,Eusébio,Loja,Crédito,Não,Não,4,96.89,1,0,26,Neutro,Não
+1754,58,4390.0,Caucaia,App,Débito,Sim,Não,5,140.22,2,1,8,Insatisfeito,Não
+1755,28,1990.0,Fortaleza,Loja,Crédito,Não,Sim,10,109.96,4,0,2,Muito satisfeito,Não
+1756,19,4930.0,Maracanaú,Site,Pix,Não,Sim,3,155.56,7,0,4,Neutro,Não
+1757,34,4840.0,Aquiraz,Loja,Crédito,Sim,Não,2,149.23,2,2,87,Insatisfeito,Sim
+1758,47,5220.0,Fortaleza,Loja,Débito,Não,Não,4,70.51,0,2,12,Insatisfeito,Não
+1759,58,4610.0,Fortaleza,Loja,Pix,Não,Não,5,143.66,4,0,15,Neutro,Não
+1760,35,6190.0,Fortaleza,Loja,Débito,Não,Não,3,51.95,2,1,9,Neutro,Não
+1761,41,3640.0,Fortaleza,Loja,Pix,Não,Sim,4,113.97,3,0,5,Satisfeito,Não
+1762,24,1820.0,Fortaleza,App,Pix,Sim,Não,4,127.33,1,0,13,Insatisfeito,Não
+1763,18,2420.0,Fortaleza,Site,Pix,Não,Sim,6,96.17,4,0,9,Satisfeito,Não
+1764,28,4620.0,Fortaleza,Loja,Crédito,Não,Não,5,83.56,3,0,11,Satisfeito,Não
+1765,66,6390.0,Fortaleza,Loja,Pix,Não,Sim,3,145.16,6,0,1,Satisfeito,Não
+1766,42,2710.0,Fortaleza,Loja,Débito,Não,Sim,4,139.32,2,0,7,Insatisfeito,Não
+1767,38,2420.0,Fortaleza,Loja,Débito,Não,Sim,4,74.14,6,1,4,Neutro,Não
+1768,41,2410.0,Fortaleza,Loja,Pix,Sim,Sim,4,124.99,2,0,1,Satisfeito,Não
+1769,53,5670.0,Fortaleza,App,Pix,Sim,Sim,7,107.03,4,1,7,Neutro,Não
+1770,49,6670.0,Maracanaú,Site,Pix,Não,Sim,11,99.0,4,0,0,Satisfeito,Não
+1771,49,1410.0,Maracanaú,Site,Débito,Não,Não,3,173.26,0,3,87,Insatisfeito,Sim
+1772,37,2520.0,Fortaleza,Loja,Débito,Não,Não,2,120.56,2,0,16,Satisfeito,Não
+1773,33,3930.0,Fortaleza,Site,Débito,Sim,Sim,8,124.34,1,2,1,Satisfeito,Não
+1774,48,2680.0,Maracanaú,Loja,Débito,Não,Sim,3,74.95,5,0,2,Neutro,Não
+1775,45,2010.0,Aquiraz,Loja,Crédito,Não,Não,2,180.01,0,0,16,Neutro,Não
+1776,45,15000.0,Caucaia,Loja,Crédito,Não,Sim,4,130.9,6,0,4,Neutro,Não
+1777,29,2650.0,Maracanaú,Site,Crédito,Não,Não,3,188.03,3,0,8,Neutro,Não
+1778,35,1530.0,Fortaleza,Loja,Crédito,Não,Sim,7,98.72,6,2,1,Insatisfeito,Não
+1779,43,3050.0,Fortaleza,Loja,Crédito,Não,Sim,6,81.55,3,1,3,Neutro,Não
+1780,35,4330.0,Maracanaú,App,Crédito,Sim,Sim,5,97.85,6,1,4,Neutro,Não
+1781,30,3360.0,Caucaia,App,Crédito,Sim,Não,2,102.14,0,0,44,Insatisfeito,Sim
+1782,34,5530.0,Maracanaú,Loja,Crédito,Sim,Sim,4,205.73,4,0,4,Muito satisfeito,Não
+1783,57,3500.0,Eusébio,App,Pix,Sim,Não,3,59.79,1,1,15,Neutro,Não
+1784,35,7990.0,Maracanaú,Loja,Pix,Sim,Sim,10,83.93,6,0,1,Satisfeito,Não
+1785,53,1530.0,Fortaleza,Loja,Débito,Não,Sim,3,101.5,2,0,14,Neutro,Sim
+1786,43,3800.0,Eusébio,Loja,Crédito,Não,Sim,5,61.06,4,1,15,Satisfeito,Não
+1787,47,2160.0,Fortaleza,Loja,Pix,Sim,Não,5,88.66,1,1,8,Insatisfeito,Não
+1788,56,4170.0,Fortaleza,Loja,Débito,Não,Não,9,173.93,1,0,5,Insatisfeito,Não
+1789,22,5190.0,Fortaleza,Site,Crédito,Sim,Não,2,178.78,0,0,16,Neutro,Não
+1790,45,3110.0,Maracanaú,Loja,Dinheiro,Não,Não,1,113.69,1,0,12,Muito satisfeito,Não
+1791,41,8580.0,Maracanaú,App,Crédito,Sim,Não,3,123.75,1,0,25,Satisfeito,Sim
+1792,28,4360.0,Caucaia,Loja,Pix,Não,Sim,4,75.09,1,2,24,Insatisfeito,Sim
+1793,54,2100.0,Fortaleza,Loja,Crédito,Não,Sim,4,86.58,6,0,8,Neutro,Não
+1794,41,2710.0,Aquiraz,App,Débito,Sim,Não,2,54.88,1,1,22,Neutro,Sim
+1795,52,5540.0,Caucaia,WhatsApp,Pix,Não,Não,5,125.69,0,1,49,Insatisfeito,Sim
+1796,42,6680.0,Maracanaú,Site,Débito,Sim,Não,6,156.34,0,1,19,Neutro,Não
+1797,38,5180.0,Fortaleza,Loja,Crédito,Sim,Sim,5,148.26,1,0,4,Neutro,Não
+1798,48,3920.0,Maracanaú,Loja,Pix,Não,Não,2,87.02,1,0,9,Insatisfeito,Não
+1799,58,8800.0,Maracanaú,Loja,Débito,Não,Sim,2,172.75,1,0,15,Satisfeito,Não
+1800,66,4910.0,Eusébio,WhatsApp,Crédito,Não,Não,1,166.24,0,0,5,Satisfeito,Não
+1801,50,2370.0,Maracanaú,App,Crédito,Sim,Não,4,71.02,1,1,7,Insatisfeito,Não
+1802,42,4720.0,Fortaleza,Loja,Pix,Sim,Sim,5,209.54,4,0,6,Satisfeito,Não
+1803,53,4070.0,Eusébio,Loja,Pix,Não,Não,2,64.1,2,0,5,Satisfeito,Não
+1804,57,2430.0,Fortaleza,App,Crédito,Sim,Sim,2,82.78,4,2,4,Neutro,Não
+1805,36,6670.0,Fortaleza,Loja,Dinheiro,Sim,Não,9,104.22,1,0,5,Neutro,Não
+1806,36,2890.0,Fortaleza,App,Débito,Sim,Não,6,82.65,0,0,7,Neutro,Não
+1807,32,3180.0,Fortaleza,Loja,Crédito,Não,Sim,4,78.45,6,0,3,Satisfeito,Não
+1808,44,2710.0,Eusébio,WhatsApp,Pix,Não,Não,9,96.34,1,0,3,Insatisfeito,Não
+1809,46,3700.0,Fortaleza,Loja,Pix,Não,Não,7,97.18,1,0,7,Insatisfeito,Não
+1810,27,3160.0,Fortaleza,WhatsApp,Pix,Não,Não,4,108.14,2,1,16,Insatisfeito,Não
+1811,49,2520.0,Fortaleza,WhatsApp,Dinheiro,Sim,Sim,4,164.08,4,0,9,Muito satisfeito,Não
+1812,45,3880.0,Fortaleza,App,Débito,Sim,Não,6,117.09,2,1,3,Neutro,Não
+1813,39,3060.0,Fortaleza,Loja,Dinheiro,Não,Não,3,73.81,1,0,10,Insatisfeito,Não
+1814,73,4050.0,Eusébio,Loja,Crédito,Não,Sim,10,189.61,1,0,1,Muito satisfeito,Não
+1815,49,5430.0,Maracanaú,Loja,Crédito,Sim,Sim,4,67.59,1,0,7,Satisfeito,Não
+1816,32,5400.0,Caucaia,App,Pix,Sim,Sim,6,158.65,3,0,7,Muito satisfeito,Não
+1817,23,4450.0,Fortaleza,App,Pix,Sim,Não,4,95.11,0,0,5,Satisfeito,Sim
+1818,54,2730.0,Maracanaú,WhatsApp,Dinheiro,Não,Sim,10,65.75,4,1,2,Satisfeito,Não
+1819,63,2520.0,Fortaleza,Loja,Débito,Não,Não,5,181.42,0,1,26,Satisfeito,Não
+1820,34,3030.0,Fortaleza,Loja,Dinheiro,Não,Não,2,93.76,1,0,17,Neutro,Sim
+1821,32,3840.0,Fortaleza,Site,Dinheiro,Sim,Não,5,78.59,0,2,14,Neutro,Não
+1822,48,4830.0,Fortaleza,App,Dinheiro,Sim,Sim,4,126.59,5,0,5,Muito satisfeito,Não
+1823,57,2200.0,Aquiraz,Loja,Dinheiro,Não,Sim,6,105.1,3,1,1,Insatisfeito,Não
+1824,48,2930.0,Eusébio,Loja,Crédito,Não,Sim,4,92.12,2,1,6,Satisfeito,Não
+1825,40,3070.0,Fortaleza,Loja,Crédito,Sim,Não,5,165.53,1,0,5,Muito satisfeito,Não
+1826,38,4610.0,Fortaleza,Loja,Crédito,Não,Não,2,154.62,1,0,5,Satisfeito,Não
+1827,47,6350.0,Fortaleza,App,Crédito,Sim,Sim,4,78.57,2,0,8,Neutro,Não
+1828,42,3100.0,Caucaia,Site,Pix,Não,Não,3,139.22,0,1,12,Satisfeito,Não
+1829,29,1510.0,Fortaleza,Loja,Débito,Não,Sim,9,56.39,6,0,7,Insatisfeito,Não
+1830,21,4350.0,Maracanaú,WhatsApp,Crédito,Sim,Sim,4,137.37,0,0,12,Insatisfeito,Não
+1831,52,7360.0,Eusébio,Loja,Pix,Não,Sim,4,135.88,2,2,16,Neutro,Não
+1832,63,4090.0,Fortaleza,Loja,Crédito,Não,Não,2,87.49,0,0,31,Satisfeito,Sim
+1833,50,3530.0,Fortaleza,WhatsApp,Débito,Não,Não,9,120.58,2,1,6,Neutro,Não
+1834,32,4940.0,Fortaleza,Loja,Crédito,Não,Sim,3,105.6,7,1,4,Satisfeito,Não
+1835,35,2810.0,Maracanaú,App,Dinheiro,Sim,Não,3,119.92,0,0,8,Satisfeito,Não
+1836,62,4960.0,Maracanaú,Loja,Débito,Não,Não,7,135.03,3,0,6,Satisfeito,Não
+1837,60,3860.0,Fortaleza,Loja,Crédito,Sim,Sim,5,80.53,2,0,3,Muito satisfeito,Não
+1838,30,4010.0,Maracanaú,Site,Crédito,Não,Não,2,257.59,3,0,64,Neutro,Sim
+1839,37,3250.0,Aquiraz,Loja,Pix,Não,Sim,5,129.08,4,1,14,Satisfeito,Não
+1840,62,4180.0,Eusébio,Loja,Dinheiro,Não,Não,5,134.14,2,2,22,Insatisfeito,Sim
+1841,43,2480.0,Maracanaú,Site,Débito,Não,Não,2,112.85,1,0,20,Satisfeito,Sim
+1842,37,3650.0,Fortaleza,App,Débito,Sim,Não,1,102.15,0,0,18,Satisfeito,Sim
+1843,42,2880.0,Fortaleza,Loja,Pix,Não,Não,1,261.52,3,1,29,Satisfeito,Não
+1844,36,3320.0,Aquiraz,Loja,Débito,Não,Sim,7,93.81,3,0,3,Satisfeito,Não
+1845,41,5310.0,Fortaleza,Loja,Crédito,Sim,Não,3,158.27,3,1,18,Satisfeito,Sim
+1846,51,3990.0,Maracanaú,Loja,Pix,Não,Não,5,131.23,0,1,14,Neutro,Não
+1847,40,4770.0,Maracanaú,Site,Crédito,Não,Sim,4,182.52,3,0,1,Muito satisfeito,Não
+1848,47,1540.0,Eusébio,Loja,Crédito,Não,Sim,10,56.37,4,0,0,Neutro,Não
+1849,31,4840.0,Caucaia,Loja,Crédito,Não,Sim,3,90.66,6,0,2,Satisfeito,Não
+1850,38,2700.0,Eusébio,App,Pix,Sim,Sim,4,128.97,4,0,6,Neutro,Não
+1851,46,6400.0,Fortaleza,Loja,Débito,Não,Não,3,153.96,5,1,8,Satisfeito,Não
+1852,29,2200.0,Caucaia,App,Pix,Sim,Não,6,88.56,0,0,1,Neutro,Não
+1853,48,2090.0,Fortaleza,Loja,Débito,Não,Não,2,123.82,0,0,4,Muito satisfeito,Não
+1854,42,6660.0,Fortaleza,Loja,Crédito,Não,Não,4,70.18,3,0,2,Muito satisfeito,Não
+1855,34,4200.0,Fortaleza,Loja,Crédito,Sim,Sim,4,112.08,2,0,2,Muito satisfeito,Não
+1856,37,10090.0,Maracanaú,Loja,Crédito,Sim,Sim,7,280.13,4,0,6,Neutro,Não
+1857,61,1670.0,Fortaleza,Loja,Crédito,Não,Sim,8,117.21,2,0,1,Satisfeito,Não
+1858,47,3300.0,Maracanaú,Loja,Débito,Não,Sim,11,88.39,1,0,1,Neutro,Não
+1859,35,5160.0,Fortaleza,App,Crédito,Sim,Não,3,114.13,1,2,9,Insatisfeito,Não
+1860,66,5950.0,Maracanaú,Loja,Pix,Não,Sim,12,148.61,7,2,5,Muito insatisfeito,Não
+1861,37,9780.0,Fortaleza,Loja,Pix,Não,Não,3,125.41,4,3,69,Insatisfeito,Sim
+1862,55,3240.0,Maracanaú,App,Débito,Sim,Sim,9,70.28,2,0,2,Satisfeito,Não
+1863,36,2120.0,Maracanaú,Site,Pix,Não,Sim,4,123.88,2,0,6,Muito satisfeito,Não
+1864,50,2350.0,Fortaleza,Loja,Pix,Não,Não,1,116.77,0,1,56,Satisfeito,Sim
+1865,30,6980.0,Fortaleza,WhatsApp,Crédito,Não,Não,3,159.92,2,0,3,Muito satisfeito,Não
+1866,41,3310.0,Fortaleza,Loja,Pix,Não,Sim,4,66.4,3,2,42,Insatisfeito,Sim
+1867,19,10210.0,Maracanaú,App,Débito,Sim,Não,3,242.97,1,0,14,Neutro,Não
+1868,28,2980.0,Maracanaú,Loja,Pix,Sim,Sim,3,65.43,3,0,7,Neutro,Não
+1869,29,6200.0,Fortaleza,App,Crédito,Sim,Não,9,143.82,1,1,3,Satisfeito,Não
+1870,32,3000.0,Fortaleza,Loja,Crédito,Não,Não,6,112.31,1,0,8,Muito insatisfeito,Não
+1871,42,4670.0,Fortaleza,App,Crédito,Sim,Sim,9,226.24,7,1,1,Neutro,Não
+1872,49,3220.0,Fortaleza,App,Pix,Sim,Não,5,146.53,1,2,10,Neutro,Não
+1873,38,2770.0,Fortaleza,Site,Crédito,Não,Não,6,66.54,1,0,8,Muito satisfeito,Não
+1874,37,5140.0,Maracanaú,Site,Débito,Não,Sim,2,113.32,0,0,24,Satisfeito,Não
+1875,47,5460.0,Caucaia,Loja,Dinheiro,Não,Não,5,87.08,1,0,7,Satisfeito,Não
+1876,75,5370.0,Maracanaú,Loja,Débito,Não,Sim,7,141.98,2,1,23,Satisfeito,Não
+1877,27,2730.0,Fortaleza,Loja,Débito,Não,Não,2,70.08,0,0,32,Neutro,Não
+1878,33,4790.0,Fortaleza,Loja,Pix,Não,Sim,3,57.19,1,1,26,Insatisfeito,Sim
+1879,44,5720.0,Caucaia,Loja,Débito,Não,Não,3,163.58,2,1,3,Satisfeito,Não
+1880,45,4090.0,Fortaleza,Loja,Pix,Não,Não,4,118.9,0,0,11,Neutro,Não
+1881,55,4180.0,Fortaleza,Loja,Pix,Não,Não,4,118.08,2,0,11,Satisfeito,Sim
+1882,42,2500.0,Fortaleza,Loja,Débito,Não,Não,3,109.63,3,3,8,Muito satisfeito,Não
+1883,63,7380.0,Aquiraz,Loja,Pix,Sim,Não,3,132.46,0,0,3,Satisfeito,Não
+1884,55,5430.0,Fortaleza,Loja,Pix,Não,Sim,2,100.85,0,0,4,Satisfeito,Não
+1885,53,2970.0,Maracanaú,Loja,Débito,Sim,Não,9,44.39,1,1,1,Satisfeito,Não
+1886,50,2550.0,Fortaleza,Loja,Pix,Não,Não,6,110.51,2,1,7,Neutro,Não
+1887,38,3560.0,Fortaleza,App,Crédito,Sim,Não,5,111.4,1,1,3,Insatisfeito,Não
+1888,18,2920.0,Maracanaú,Loja,Crédito,Não,Sim,6,99.07,3,1,4,Muito satisfeito,Não
+1889,37,1610.0,Fortaleza,App,Pix,Sim,Sim,5,110.98,4,1,20,Satisfeito,Não
+1890,55,5250.0,Fortaleza,Loja,Débito,Não,Sim,7,98.48,6,0,5,Satisfeito,Não
+1891,33,1470.0,Aquiraz,Site,Pix,Sim,Não,3,127.25,2,0,4,Insatisfeito,Sim
+1892,48,2190.0,Caucaia,Loja,Pix,Não,Sim,8,92.5,1,0,2,Satisfeito,Não
+1893,27,3550.0,Caucaia,App,Pix,Sim,Não,4,46.19,3,0,16,Muito satisfeito,Não
+1894,45,2670.0,Caucaia,App,Pix,Sim,Sim,4,73.3,3,1,12,Neutro,Sim
+1895,43,2800.0,Fortaleza,Loja,Débito,Sim,Sim,7,86.1,2,0,1,Satisfeito,Não
+1896,30,1810.0,Fortaleza,Loja,Pix,Não,Sim,4,87.54,1,0,1,Satisfeito,Não
+1897,30,3190.0,Fortaleza,Loja,Crédito,Não,Não,3,113.6,1,0,3,Insatisfeito,Sim
+1898,64,5960.0,Maracanaú,Loja,Pix,Não,Sim,11,137.26,4,0,1,Muito satisfeito,Não
+1899,21,4150.0,Fortaleza,App,Débito,Sim,Sim,4,122.38,3,1,3,Muito satisfeito,Não
+1900,22,3430.0,Fortaleza,App,Pix,Sim,Sim,4,148.1,5,0,6,Neutro,Não
+1901,32,2320.0,Caucaia,Loja,Crédito,Sim,Sim,5,91.99,6,0,5,Satisfeito,Não
+1902,39,1880.0,Fortaleza,Loja,Débito,Sim,Não,3,175.6,0,0,28,Neutro,Sim
+1903,47,4460.0,Fortaleza,Loja,Crédito,Sim,Sim,6,109.22,2,0,12,Muito satisfeito,Não
+1904,32,6870.0,Eusébio,App,Pix,Sim,Não,6,131.32,3,0,1,Neutro,Não
+1905,36,3930.0,Fortaleza,Loja,Pix,Não,Sim,4,137.2,1,1,10,Neutro,Não
+1906,67,4810.0,Fortaleza,Loja,Débito,Sim,Sim,2,128.93,3,0,11,Muito satisfeito,Não
+1907,43,5220.0,Aquiraz,WhatsApp,Débito,Não,Sim,6,147.28,3,0,3,Satisfeito,Não
+1908,43,9470.0,Caucaia,Loja,Pix,Sim,Não,2,188.28,0,1,8,Neutro,Não
+1909,29,1600.0,Caucaia,Loja,Crédito,Sim,Não,4,88.66,1,0,20,Insatisfeito,Sim
+1910,31,4660.0,Fortaleza,WhatsApp,Pix,Não,Não,4,115.61,2,0,1,Neutro,Não
+1911,56,2020.0,Fortaleza,WhatsApp,Crédito,Sim,Sim,5,112.62,2,0,4,Satisfeito,Não
+1912,34,4580.0,Maracanaú,Loja,Pix,Não,Não,6,133.6,0,0,14,Satisfeito,Não
+1913,52,2210.0,Caucaia,WhatsApp,Débito,Não,Não,1,88.42,1,0,25,Satisfeito,Sim
+1914,43,5150.0,Maracanaú,App,Pix,Sim,Sim,2,145.35,1,0,7,Neutro,Não
+1915,50,2880.0,Fortaleza,App,Pix,Sim,Não,5,41.32,3,0,3,Neutro,Não
+1916,41,3950.0,Caucaia,Loja,Pix,Não,Não,3,97.84,0,0,16,Neutro,Sim
+1917,55,6770.0,Fortaleza,Loja,Débito,Não,Não,5,196.45,1,0,22,Satisfeito,Sim
+1918,60,2550.0,Fortaleza,Loja,Pix,Não,Não,8,75.47,2,1,9,Muito satisfeito,Não
+1919,44,2700.0,Fortaleza,Loja,Crédito,Não,Não,5,125.27,1,0,10,Neutro,Não
+1920,31,3350.0,Fortaleza,Loja,Débito,Não,Não,4,115.42,1,1,6,Neutro,Não
+1921,44,6620.0,Fortaleza,Loja,Débito,Não,Não,4,132.89,1,1,10,Neutro,Sim
+1922,50,2560.0,Fortaleza,Site,Pix,Não,Não,6,98.44,1,0,2,Satisfeito,Não
+1923,30,2070.0,Fortaleza,Loja,Débito,Não,Não,2,80.55,1,0,20,Neutro,Sim
+1924,31,4540.0,Eusébio,Loja,Crédito,Sim,Sim,3,86.69,3,0,1,Satisfeito,Não
+1925,52,11840.0,Eusébio,Loja,Crédito,Não,Não,1,274.18,3,0,19,Satisfeito,Não
+1926,55,3180.0,Aquiraz,Loja,Débito,Não,Sim,6,130.66,5,2,3,Insatisfeito,Não
+1927,25,3940.0,Maracanaú,App,Pix,Sim,Não,7,174.15,1,1,8,Neutro,Não
+1928,19,1880.0,Fortaleza,Site,Pix,Não,Não,2,131.26,0,2,44,Insatisfeito,Sim
+1929,28,2910.0,Fortaleza,App,Pix,Sim,Não,4,107.31,2,0,4,Satisfeito,Não
+1930,25,3790.0,Eusébio,Loja,Pix,Não,Sim,3,96.47,2,0,5,Neutro,Não
+1931,31,3720.0,Maracanaú,Loja,Pix,Não,Não,5,142.09,2,1,16,Muito insatisfeito,Não
+1932,43,2980.0,Caucaia,Loja,Débito,Não,Não,2,96.75,2,0,15,Satisfeito,Sim
+1933,38,6360.0,Maracanaú,Loja,Dinheiro,Sim,Não,9,89.27,3,1,2,Neutro,Não
+1934,29,3710.0,Fortaleza,Loja,Pix,Não,Não,4,83.94,0,1,8,Satisfeito,Não
+1935,25,3980.0,Eusébio,App,Pix,Sim,Sim,3,117.97,3,1,11,Satisfeito,Não
+1936,48,1670.0,Aquiraz,WhatsApp,Crédito,Não,Não,1,124.23,0,0,33,Satisfeito,Sim
+1937,47,4640.0,Caucaia,Loja,Pix,Não,Não,8,147.03,3,0,4,Insatisfeito,Não
+1938,39,2510.0,Caucaia,Loja,Pix,Não,Sim,6,103.89,1,0,5,Muito satisfeito,Não
+1939,31,4450.0,Fortaleza,App,Pix,Sim,Não,3,159.98,0,0,10,Satisfeito,Não
+1940,34,2790.0,Fortaleza,Loja,Crédito,Não,Não,4,122.73,1,1,21,Neutro,Sim
+1941,56,4020.0,Fortaleza,App,Débito,Sim,Não,3,146.74,1,1,28,Neutro,Sim
+1942,31,2510.0,Fortaleza,WhatsApp,Débito,Sim,Não,3,111.35,2,1,10,Insatisfeito,Não
+1943,39,2350.0,Fortaleza,Site,Pix,Não,Sim,2,54.05,1,0,7,Neutro,Não
+1944,53,2850.0,Fortaleza,Loja,Crédito,Não,Sim,4,219.45,2,1,9,Neutro,Não
+1945,52,3430.0,Fortaleza,Loja,Dinheiro,Não,Não,5,88.14,0,0,23,Insatisfeito,Sim
+1946,18,5180.0,Caucaia,App,Pix,Sim,Sim,8,81.35,5,0,10,Insatisfeito,Não
+1947,47,4420.0,Eusébio,App,Crédito,Sim,Sim,2,106.46,3,0,9,Satisfeito,Não
+1948,44,10000.0,Fortaleza,Loja,Pix,Não,Sim,3,192.13,2,0,13,Neutro,Não
+1949,18,6270.0,Fortaleza,App,Pix,Sim,Não,3,140.85,1,1,12,Insatisfeito,Sim
+1950,53,3840.0,Aquiraz,Loja,Dinheiro,Não,Sim,4,150.64,6,2,15,Insatisfeito,Não
+1951,43,1790.0,Fortaleza,Loja,Pix,Não,Não,5,123.78,2,1,4,Insatisfeito,Não
+1952,75,5020.0,Eusébio,App,Crédito,Sim,Sim,6,125.31,3,0,5,Muito satisfeito,Não
+1953,55,3480.0,Aquiraz,Loja,Pix,Não,Não,2,105.7,2,0,14,Insatisfeito,Sim
+1954,37,1410.0,Fortaleza,Loja,Pix,Não,Não,9,57.1,1,0,1,Insatisfeito,Não
+1955,46,1420.0,Fortaleza,Loja,Crédito,Não,Não,4,137.36,2,0,5,Satisfeito,Não
+1956,58,3910.0,Caucaia,Loja,Débito,Sim,Sim,5,94.84,4,0,7,Satisfeito,Não
+1957,44,9170.0,Maracanaú,Loja,Crédito,Não,Sim,4,78.83,2,0,25,Satisfeito,Não
+1958,41,7200.0,Caucaia,Loja,Crédito,Não,Não,4,170.62,4,0,16,Neutro,Não
+1959,48,4240.0,Aquiraz,App,Débito,Sim,Não,3,194.47,1,0,9,Neutro,Não
+1960,28,4140.0,Fortaleza,App,Débito,Sim,Não,1,77.3,0,0,43,Muito satisfeito,Sim
+1961,35,4430.0,Aquiraz,Loja,Débito,Sim,Não,4,113.39,2,0,28,Neutro,Sim
+1962,44,5500.0,Fortaleza,Loja,Débito,Não,Sim,7,190.83,4,2,1,Insatisfeito,Não
+1963,37,2980.0,Eusébio,App,Débito,Sim,Sim,4,127.56,7,2,12,Muito insatisfeito,Não
+1964,64,2710.0,Maracanaú,Loja,Débito,Não,Sim,5,151.31,3,0,4,Satisfeito,Não
+1965,60,3050.0,Caucaia,Loja,Débito,Não,Sim,9,126.76,0,0,3,Satisfeito,Não
+1966,70,6560.0,Aquiraz,Site,Crédito,Não,Não,10,123.64,2,0,1,Muito satisfeito,Não
+1967,49,5570.0,Fortaleza,Loja,Pix,Não,Não,4,67.22,1,1,4,Satisfeito,Não
+1968,18,3910.0,Fortaleza,Loja,Crédito,Sim,Não,5,59.49,1,0,12,Neutro,Não
+1969,18,3100.0,Caucaia,Loja,Crédito,Não,Não,1,129.35,1,0,2,Satisfeito,Sim
+1970,36,4000.0,Fortaleza,Loja,Pix,Sim,Não,3,251.54,0,2,35,Muito insatisfeito,Sim
+1971,51,4600.0,Fortaleza,WhatsApp,Débito,Não,Não,6,144.21,3,0,6,Satisfeito,Não
+1972,18,4330.0,Eusébio,Site,Pix,Não,Não,1,146.91,2,0,20,Muito satisfeito,Não
+1973,34,6200.0,Caucaia,Loja,Débito,Não,Sim,12,231.15,4,1,2,Satisfeito,Não
+1974,26,9440.0,Fortaleza,Loja,Crédito,Não,Sim,4,165.53,8,0,10,Neutro,Não
+1975,22,2600.0,Eusébio,WhatsApp,Débito,Não,Não,3,88.0,2,1,5,Neutro,Não
+1976,32,2630.0,Caucaia,Site,Pix,Não,Sim,4,84.15,3,1,5,Satisfeito,Não
+1977,63,2380.0,Fortaleza,Loja,Débito,Sim,Sim,6,199.55,2,1,3,Satisfeito,Não
+1978,39,3320.0,Fortaleza,App,Pix,Sim,Não,4,75.43,0,0,12,Satisfeito,Não
+1979,46,2290.0,Fortaleza,Loja,Crédito,Não,Não,2,71.9,3,0,11,Satisfeito,Não
+1980,31,2240.0,Caucaia,Loja,Pix,Sim,Sim,6,59.45,8,0,14,Satisfeito,Não
+1981,36,2190.0,Fortaleza,Loja,Pix,Não,Sim,2,76.77,3,2,27,Muito insatisfeito,Sim
+1982,35,5150.0,Fortaleza,Loja,Débito,Sim,Sim,11,140.21,4,0,5,Satisfeito,Não
+1983,38,2810.0,Maracanaú,Loja,Pix,Não,Não,2,70.75,0,1,45,Neutro,Sim
+1984,61,7890.0,Fortaleza,Loja,Pix,Não,Não,2,166.63,1,0,25,Neutro,Sim
+1985,46,2220.0,Fortaleza,Loja,Pix,Não,Não,3,169.36,0,1,20,Muito insatisfeito,Sim
+1986,34,6200.0,Fortaleza,App,Pix,Sim,Sim,11,72.7,4,2,7,Neutro,Não
+1987,31,2790.0,Fortaleza,Loja,Débito,Não,Não,7,116.83,2,3,16,Insatisfeito,Sim
+1988,33,5950.0,Fortaleza,Site,Crédito,Sim,Sim,3,125.98,2,1,13,Neutro,Não
+1989,52,4210.0,Fortaleza,Site,Débito,Não,Não,4,105.3,1,0,2,Satisfeito,Não
+1990,59,3300.0,Fortaleza,Loja,Dinheiro,Sim,Não,5,72.17,0,0,1,Muito satisfeito,Não
+1991,37,3290.0,Aquiraz,App,Pix,Sim,Sim,3,125.69,1,1,20,Satisfeito,Não
+1992,40,4210.0,Caucaia,Site,Crédito,Não,Não,4,89.06,0,0,15,Insatisfeito,Sim
+1993,57,4650.0,Fortaleza,Loja,Crédito,Não,Sim,8,266.95,3,0,0,Muito satisfeito,Não
+1994,36,6270.0,Maracanaú,Loja,Pix,Sim,Sim,3,102.23,2,0,4,Satisfeito,Não
+1995,23,3280.0,Fortaleza,Loja,Dinheiro,Não,Não,1,126.16,1,1,23,Muito satisfeito,Não
+1996,51,4670.0,Maracanaú,Loja,Débito,Não,Sim,9,98.52,6,2,4,Muito satisfeito,Não
+1997,27,2660.0,Fortaleza,App,Crédito,Sim,Sim,6,72.57,3,0,5,Satisfeito,Não
+1998,20,5920.0,Maracanaú,WhatsApp,Crédito,Não,Não,2,125.85,0,1,16,Insatisfeito,Sim
+1999,48,6760.0,Fortaleza,Loja,Pix,Sim,Sim,6,97.14,5,1,6,Neutro,Não
+2000,53,4550.0,Eusébio,Loja,Pix,Não,Não,4,135.82,1,0,29,Muito insatisfeito,Sim

@@ -1,0 +1,104 @@
+{
+  "v": 5,
+  "attachments": {},
+  "cover": "cover",
+  "createdOnFiles": {
+    "at": "2026-11-26T22:30:00Z",
+    "v": 1
+  },
+  "designSystems": [
+    {
+      "artifact": "https://claude.ai/artifact/5JqqxMM9WW2vAiT9bgQqLd",
+      "copiedAt": "2026-11-26T22:30:00Z",
+      "namespace": "agendare",
+      "title": "Agendare Design System",
+      "version": null
+    }
+  ],
+  "faces": {
+    "montserrat": {
+      "family": "Montserrat",
+      "href": "https://fonts.googleapis.com/css2?family=Montserrat:wght@300..700&display=swap"
+    }
+  },
+  "format": {
+    "shared": [
+      "project/deck.css"
+    ],
+    "v": 1
+  },
+  "lists": "css",
+  "order": [
+    "cover",
+    "quiz",
+    "pergunta",
+    "ans-1",
+    "ans-2",
+    "ans-3",
+    "ans-4",
+    "ans-pergunta",
+    "anscombe",
+    "agenda",
+    "sec-introducao",
+    "crisp",
+    "sec-bons-ruins",
+    "feio-ruim-errado",
+    "eixo-truncado",
+    "erro-barras",
+    "erro-unidades",
+    "erro-eixos",
+    "erro-cores",
+    "erro-pizza",
+    "pizza-comer",
+    "sec-quantidades",
+    "barras",
+    "barras-agrupadas",
+    "barras-empilhadas",
+    "mapa-calor",
+    "sec-distribuicoes",
+    "distribuicoes",
+    "histograma",
+    "densidade",
+    "boxplot",
+    "sec-associacoes",
+    "associacoes",
+    "dispersao",
+    "linha",
+    "sec-encerramento",
+    "resumo",
+    "praticar",
+    "obrigado"
+  ],
+  "sections": {
+    "s1": {
+      "description": "Abertura: quiz de revisão, a pergunta de partida e a história do quarteto de Anscombe.",
+      "start": "cover"
+    },
+    "s2": {
+      "description": "Introdução: onde a visualização entra no CRISP-DM.",
+      "start": "sec-introducao"
+    },
+    "s3": {
+      "description": "Gráficos bons e ruins: o feio, o ruim, o errado e cinco erros reais.",
+      "start": "sec-bons-ruins"
+    },
+    "s4": {
+      "description": "Visualizando quantidades: barras, barras agrupadas e empilhadas, mapa de calor.",
+      "start": "sec-quantidades"
+    },
+    "s5": {
+      "description": "Visualizando distribuições: histograma, densidade e boxplot.",
+      "start": "sec-distribuicoes"
+    },
+    "s6": {
+      "description": "Visualizando associações: dispersão e linha.",
+      "start": "sec-associacoes"
+    },
+    "s7": {
+      "before": null,
+      "description": "Encerramento: intervalo, resumo, dúvidas e plano de ação.",
+      "start": "sec-encerramento"
+    }
+  },
+  "title": "02 - Ciência de Dados - Visualização de dados"
+}

@@ -1,0 +1,89 @@
+{
+  "v": 5,
+  "attachments": {},
+  "cover": "cover",
+  "createdOnFiles": {
+    "at": "2026-11-27T11:40:00Z",
+    "v": 1
+  },
+  "designSystems": [
+    {
+      "artifact": "https://claude.ai/artifact/5JqqxMM9WW2vAiT9bgQqLd",
+      "copiedAt": "2026-11-27T11:40:00Z",
+      "namespace": "agendare",
+      "title": "Agendare Design System",
+      "version": null
+    }
+  ],
+  "faces": {
+    "montserrat": {
+      "family": "Montserrat",
+      "href": "https://fonts.googleapis.com/css2?family=Montserrat:wght@300..700&display=swap"
+    }
+  },
+  "format": {
+    "shared": [
+      "project/deck.css"
+    ],
+    "v": 1
+  },
+  "lists": "css",
+  "order": [
+    "cover",
+    "quiz",
+    "pergunta",
+    "esclarecimento",
+    "agenda",
+    "sec-introducao",
+    "crisp",
+    "sec-ausentes",
+    "ausentes-tipos",
+    "ausentes-estrategias",
+    "delecao-linhas",
+    "delecao-colunas",
+    "imputacao-central",
+    "mediana-par",
+    "imputacao-vizinhos",
+    "ausentes-decisao",
+    "sec-discrepantes",
+    "outliers-o-que",
+    "metodo-desvio",
+    "metodo-iqr",
+    "metodo-ml",
+    "comparacao-detectores",
+    "outliers-e-agora",
+    "sec-encerramento",
+    "resumo",
+    "praticar",
+    "obrigado"
+  ],
+  "sections": {
+    "s1": {
+      "description": "Abertura: quiz de revisão, a pergunta de partida e o recorte da aula.",
+      "start": "cover"
+    },
+    "s2": {
+      "description": "Introdução: onde a limpeza entra no CRISP-DM.",
+      "start": "sec-introducao"
+    },
+    "s3": {
+      "description": "Dados ausentes: tipos de ausência, deleção, imputação e como escolher.",
+      "start": "sec-ausentes"
+    },
+    "s4": {
+      "before": "sec-discrepantes",
+      "description": "Intervalo.",
+      "seq": 0,
+      "start": null
+    },
+    "s5": {
+      "description": "Dados discrepantes: o que são outliers, três detectores e o que fazer depois.",
+      "start": "sec-discrepantes"
+    },
+    "s6": {
+      "description": "Encerramento: resumo, dúvidas, prática no notebook e plano de ação.",
+      "start": "sec-encerramento"
+    }
+  },
+  "title": "03 - Ciência de Dados - Limpeza de dados"
+}

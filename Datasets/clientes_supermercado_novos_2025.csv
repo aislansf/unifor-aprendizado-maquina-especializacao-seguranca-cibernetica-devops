@@ -1,0 +1,7 @@
+cliente_id,idade,renda_mensal,localidade,canal,pagamento,usa_app,fidelidade,visitas_mes,ticket_medio,cupons_usados,reclamacoes,dias_ultima_compra,satisfacao
+2001,34,3200.0,Caucaia,Site,Crédito,Não,Não,1,88.4,0,2,64,Insatisfeito
+2002,51,5100.0,Fortaleza,Loja,Pix,Sim,Sim,9,142.9,5,0,2,Muito satisfeito
+2003,29,2600.0,Maracanaú,App,Pix,Sim,Não,3,74.2,1,1,24,Neutro
+2004,45,4300.0,Eusébio,WhatsApp,Débito,Não,Sim,3,118.0,2,1,30,Insatisfeito
+2005,62,6800.0,Aquiraz,Loja,Dinheiro,Não,Não,2,210.5,0,0,6,Satisfeito
+2006,23,2100.0,Fortaleza,Site,Pix,Sim,Não,6,56.3,2,0,9,Neutro

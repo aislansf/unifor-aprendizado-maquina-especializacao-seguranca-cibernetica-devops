@@ -1,0 +1,98 @@
+{
+  "v": 5,
+  "attachments": {},
+  "cover": "cover",
+  "createdOnFiles": {
+    "at": "2026-11-27T18:00:00Z",
+    "v": 1
+  },
+  "designSystems": [
+    {
+      "artifact": "https://claude.ai/artifact/5JqqxMM9WW2vAiT9bgQqLd",
+      "copiedAt": "2026-11-27T18:00:00Z",
+      "namespace": "agendare",
+      "title": "Agendare Design System",
+      "version": null
+    }
+  ],
+  "faces": {
+    "montserrat": {
+      "family": "Montserrat",
+      "href": "https://fonts.googleapis.com/css2?family=Montserrat:wght@300..700&display=swap"
+    }
+  },
+  "format": {
+    "shared": [
+      "project/deck.css"
+    ],
+    "v": 1
+  },
+  "lists": "css",
+  "order": [
+    "cover",
+    "quiz",
+    "pergunta",
+    "agenda",
+    "sec-introducao",
+    "crisp",
+    "sec-aprendizado",
+    "tradicional-vs-ml",
+    "treino-predicao",
+    "conceitos-dados",
+    "conceitos-modelo",
+    "modelo-linear",
+    "residuo-erro",
+    "treinamento",
+    "o-que-fica",
+    "sec-exemplo",
+    "jogo-regras",
+    "jogo-aprender",
+    "pinguins",
+    "sec-cenarios",
+    "cenarios",
+    "sec-tarefas",
+    "classificacao",
+    "predicao",
+    "regressao",
+    "agrupamento",
+    "anomalias",
+    "reforco",
+    "tarefas-decisao",
+    "separavel",
+    "sec-encerramento",
+    "resumo",
+    "praticar",
+    "obrigado"
+  ],
+  "sections": {
+    "s1": {
+      "description": "Abertura: quiz de revisão da preparação dos dados, a pergunta de partida e o roteiro da aula.",
+      "start": "cover"
+    },
+    "s2": {
+      "description": "Introdução: onde a modelagem entra no CRISP-DM.",
+      "start": "sec-introducao"
+    },
+    "s3": {
+      "description": "Aprendizado de máquina: programação tradicional versus aprendizado, treino e predição, dados, modelo, erro e treinamento.",
+      "start": "sec-aprendizado"
+    },
+    "s4": {
+      "description": "Exemplo prático: pedra, papel e tesoura, das regras escritas à mão ao aprendizado com exemplos, e os pinguins de Palmer: características e classe.",
+      "start": "sec-exemplo"
+    },
+    "s5": {
+      "description": "Cenários de aprendizado: supervisionado, não supervisionado e por reforço.",
+      "start": "sec-cenarios"
+    },
+    "s6": {
+      "description": "Tarefas clássicas: classificação, predição com o modelo treinado, regressão, agrupamento, detecção de anomalias, aprendizado por reforço, como escolher e problemas linearmente separáveis ou não.",
+      "start": "sec-tarefas"
+    },
+    "s7": {
+      "description": "Encerramento: resumo, dúvidas, prática no notebook e plano de ação.",
+      "start": "sec-encerramento"
+    }
+  },
+  "title": "06 - Ciência de Dados - Introdução ao aprendizado de máquina"
+}

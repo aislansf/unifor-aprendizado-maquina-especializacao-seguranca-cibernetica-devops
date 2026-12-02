@@ -1,0 +1,35 @@
+<section id="conceitos-dados" data-transition="fade">
+<div class="vz-split">
+<div class="vz-info"><h2 class="title rise">Conceitos importantes:<br><span class="hl">os dados</span></h2>
+<div class="ml-rows rise" style="--i:1">
+<div class="ml-row mlh-out fragment" data-fragment-index="1"><p class="ml-f">(xᵢ, yᵢ)</p><div class="ml-rt"><p class="ml-rn">Amostras</p><p class="ml-rd">uma linha: entradas e saída</p></div></div>
+<div class="ml-row mlh-now fragment" data-fragment-index="1"><p class="ml-f">xᵢ</p><div class="ml-rt"><p class="ml-rn">Variáveis preditoras</p><p class="ml-rd">as colunas que entram no modelo</p></div></div>
+<div class="ml-row mlh-now fragment" data-fragment-index="2"><p class="ml-f">yᵢ</p><div class="ml-rt"><p class="ml-rn">Variável alvo</p><p class="ml-rd">a coluna que queremos prever</p></div></div>
+<div class="ml-row mlh-in fragment" data-fragment-index="3"><p class="ml-f">𝒟 = {(xᵢ, yᵢ)}ᵢ₌₁ᴺ</p><div class="ml-rt"><p class="ml-rn">Conjunto de dados</p><p class="ml-rd">todas as N amostras juntas</p></div></div>
+</div>
+<div class="lg-row lg-neu rise" style="--i:2"><p class="lg-line"><b>x</b> = entrada (variável preditora)</p><p class="lg-line"><b>y</b> = saída (variável alvo)</p><p class="lg-line"><b>i</b> = número da amostra (linha)</p><p class="lg-line"><b>N</b> = total de amostras</p><p class="lg-line"><b>𝒟</b> = conjunto de dados</p><p class="lg-line"><b>x₁, x₂</b> = área e quartos</p></div>
+</div>
+<div class="vz-chart rise" style="--i:2">
+<p class="vz-cap" style="left:50px;top:34px;width:660px">EXEMPLO: PREÇO DE CASAS</p>
+<div class="ml-ov fx-in fragment" data-fragment-index="3" style="left:40px;top:76px;width:680px;height:520px"></div>
+<p class="ml-lbl" style="left:185px;top:86px;width:70px">x₁</p>
+<p class="ml-lbl" style="left:360px;top:86px;width:70px">x₂</p>
+<p class="ml-lbl" style="left:560px;top:86px;width:70px">y</p>
+<div class="ml-tr ml-tr-h" style="top:134px"><p class="ml-th" style="width:80px">i</p><p class="ml-th" style="width:180px">área m²</p><p class="ml-th" style="width:170px">quartos</p><p class="ml-th" style="width:230px">preço R$ mil</p></div>
+<div class="ml-tr" style="top:210px"><p class="ml-td ml-td-i" style="width:80px">1</p><p class="ml-td" style="width:180px">72</p><p class="ml-td" style="width:170px">2</p><p class="ml-td" style="width:230px">310</p></div>
+<div class="ml-tr" style="top:286px"><p class="ml-td ml-td-i" style="width:80px">2</p><p class="ml-td" style="width:180px">95</p><p class="ml-td" style="width:170px">3</p><p class="ml-td" style="width:230px">420</p></div>
+<div class="ml-tr" style="top:362px"><p class="ml-td ml-td-i" style="width:80px">3</p><p class="ml-td" style="width:180px">120</p><p class="ml-td" style="width:170px">3</p><p class="ml-td" style="width:230px">515</p></div>
+<div class="ml-tr" style="top:438px"><p class="ml-td ml-td-i" style="width:80px">4</p><p class="ml-td" style="width:180px">58</p><p class="ml-td" style="width:170px">1</p><p class="ml-td" style="width:230px">245</p></div>
+<div class="ml-tr" style="top:514px;border-bottom:none"><p class="ml-td ml-td-i" style="width:80px">5</p><p class="ml-td" style="width:180px">150</p><p class="ml-td" style="width:170px">4</p><p class="ml-td" style="width:230px">690</p></div>
+<div class="ml-ov fx-out fragment" data-fragment-index="1" style="left:42px;top:356px;width:676px;height:86px"></div>
+<div class="ml-ov fx-now fragment" data-fragment-index="1" style="left:124px;top:128px;width:362px;height:466px"></div>
+<div class="ml-ov fx-now fragment" data-fragment-index="2" style="left:474px;top:128px;width:244px;height:466px"></div>
+<p class="ml-capc fx-out fragment" data-fragment-index="1" style="left:50px;top:640px;width:660px"><b>Amostra 3:</b> x₃ = (120, 3) e y₃ = 515</p>
+<p class="ml-capc fx-now fragment" data-fragment-index="1" style="left:50px;top:640px;width:660px"><b>Preditoras:</b> área e quartos, as entradas</p>
+<p class="ml-capc fx-now fragment" data-fragment-index="2" style="left:50px;top:640px;width:660px"><b>Alvo:</b> o preço, que queremos prever</p>
+<p class="ml-capc fx-in fragment" data-fragment-index="3" style="left:50px;top:640px;width:660px"><b>Conjunto de dados:</b> as N = 5 amostras</p>
+</div>
+</div>
+<div class="foot"><p class="ft">Ciência de dados · Aprendizado de Máquina</p><p class="pg"></p></div>
+<aside>Quatro conceitos que aparecem em todo modelo, mostrados na mesma tabela de casas. Uma amostra é uma linha: o par com as entradas e a saída, escrito (xᵢ, yᵢ), em que i é o número da linha. As variáveis preditoras, x, são as colunas que entram no modelo, aqui área e quartos. A variável alvo, y, é a coluna que queremos prever, o preço. E o conjunto de dados, 𝒟, reúne as N amostras, aqui N = 5. A cada clique, o destaque ciano passa para o próximo conceito, na lista e na tabela ao mesmo tempo.</aside>
+</section>

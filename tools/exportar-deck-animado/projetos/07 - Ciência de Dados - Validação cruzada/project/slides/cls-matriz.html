@@ -1,0 +1,22 @@
+<section id="cls-matriz" data-transition="fade">
+<div class="vz-split">
+<div class="vz-info"><h2 class="title rise">Matriz de<br><span class="hl">confusão</span></h2><div class="vz-block rise" style="--i:1"><p class="vz-k">O QUE É</p><div class="vz-li"><div class="vz-dot"></div><p class="vz-t">Tabela que mostra o desempenho do classificador pelos verdadeiros e falsos positivos e negativos</p></div><div class="vz-li"><div class="vz-dot"></div><p class="vz-t">Um bom classificador tem valores altos na diagonal principal e baixos na secundária</p></div></div><div class="lg lg-neu rise" style="--i:2"><p class="lg-k">LEGENDA</p><p class="lg-i"><b>Erro tipo I</b> = falso positivo (FP): alarme falso</p><p class="lg-i"><b>Erro tipo II</b> = falso negativo (FN): caso que escapou</p><p class="lg-i"><b>Especificidade</b> = <i>specificity</i>, acerto entre os negativos</p><p class="lg-i"><b>VPN</b> = valor preditivo negativo</p><p class="lg-i"><b>NPV</b> = <i>Negative Predictive Value</i>, o nome em inglês</p></div></div>
+<div class="vz-chart rise" style="--i:2">
+<p class="vz-cap" style="left:40px;top:34px;width:680px">MATRIZ DO EXEMPLO (100 CASOS)</p>
+<div class="mx">
+<div></div><p class="mx-h">Previsto<br>positivo</p><p class="mx-h">Previsto<br>negativo</p>
+<p class="mx-r">Real<br>positivo</p><div class="mx-c mx-ok" style="--i:3"><p class="mx-n">40</p><p class="mx-k">TP</p><p class="mx-s">acerto</p></div><div class="mx-c" style="--i:4"><p class="mx-n">10</p><p class="mx-k">FN</p><p class="mx-s">erro tipo II</p></div>
+<p class="mx-r">Real<br>negativo</p><div class="mx-c" style="--i:5"><p class="mx-n">15</p><p class="mx-k">FP</p><p class="mx-s">erro tipo I</p></div><div class="mx-c mx-ok" style="--i:6"><p class="mx-n">35</p><p class="mx-k">TN</p><p class="mx-s">acerto</p></div>
+</div>
+<div class="mx-list">
+<div class="mx-li"><p class="mx-lt"><b>Sensibilidade</b> = TP / (TP + FN)</p><p class="mx-lv">0,80</p></div>
+<div class="mx-li"><p class="mx-lt"><b>Especificidade</b> = TN / (TN + FP)</p><p class="mx-lv">0,70</p></div>
+<div class="mx-li"><p class="mx-lt"><b>Precisão</b> = TP / (TP + FP)</p><p class="mx-lv">0,73</p></div>
+<div class="mx-li"><p class="mx-lt"><b>VPN</b> = TN / (TN + FN)</p><p class="mx-lv">0,78</p></div>
+<div class="mx-li"><p class="mx-lt"><b>Acurácia</b> = (TP + TN) / total</p><p class="mx-lv">0,75</p></div>
+</div>
+</div>
+</div>
+<div class="foot"><p class="ft">Ciência de dados · Aprendizado de Máquina</p><p class="pg"></p></div>
+<aside>A matriz de confusão organiza os quatro resultados numa tabela: as linhas são a classe real e as colunas, a classe prevista. Na diagonal principal, em ciano, ficam os acertos: 40 verdadeiros positivos e 35 verdadeiros negativos. Na diagonal secundária, os erros: 15 falsos positivos, o erro tipo I, como um alarme falso, e 10 falsos negativos, o erro tipo II, um caso que escapou. Um bom classificador tem valores altos na diagonal principal e baixos na secundária. Da matriz saem as métricas: sensibilidade 40/50 = 0,80; especificidade, o acerto entre os negativos, 35/50 = 0,70; precisão 40/55 = 0,73; valor preditivo negativo, VPN, 35/45 = 0,78; e acurácia 75/100 = 0,75. No próximo slide, as quatro principais em detalhe.</aside>
+</section>

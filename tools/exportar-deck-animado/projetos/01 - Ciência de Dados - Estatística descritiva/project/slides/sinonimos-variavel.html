@@ -1,0 +1,63 @@
+<section id="sinonimos-variavel" data-transition="fade">
+<x-embed style="position:absolute;left:736px;top:332px;width:1056px;height:588px"><style>html,body{margin:0;width:100%;height:100%;overflow:hidden;background:transparent}canvas{display:block;width:100%;height:100%}</style><canvas id="c"></canvas><script>
+var c=document.getElementById('c'),g=c.getContext('2d'),W=0,H=0,D=1;
+function rs(){D=Math.min(window.devicePixelRatio||1,2);W=c.clientWidth;H=c.clientHeight;c.width=Math.round(W*D);c.height=Math.round(H*D);g.setTransform(D,0,0,D,0,0);}
+window.addEventListener('resize',rs);rs();
+var FONT='Montserrat,"Segoe UI",Arial,sans-serif',BLUE='#2942F2',B6='#0D24D9',INK='#121728',TINT='#F1F3FF',T2='#E3E7FD',CY='11,244,227';
+var WORDS=[['Variável',50,1],['feature',28,0],['Feature',46,1],['variável',30,0],['Característica',40,1],['coluna',28,0],['Variável independente',34,1],['característica',26,0],['Coluna',46,1],['Feature',30,0],['variável independente',24,0],['Coluna',30,0]];
+var GA=2.399963,i,j,P3=[];
+for(i=0;WORDS.length>i;i++){var y=1-2*(i+0.5)/WORDS.length,r=Math.sqrt(1-y*y),a=i*GA;P3.push([Math.cos(a)*r,y,Math.sin(a)*r]);}
+var COLS=['itens','valor_gasto','pagamento','localidade','satisfacao'],CW=[150,210,200,220,220];
+var ROWS=[['3','40,00','Pix','Fortaleza','Alta'],['7','100,00','Crédito','Sobral','Média'],['1','50,00','Débito','Fortaleza','Baixa'],['12','500,00','Pix','Juazeiro','Alta'],['5','70,00','Dinheiro','Crato','Média']];
+var CYC=14;
+function cl(x){return Math.max(0,Math.min(1,x));}
+function ez(x){x=cl(x);return x*x*(3-2*x);}
+function geo(){var tw=0;for(var k=0;CW.length>k;k++)tw+=CW[k];var s=Math.min(1,(W-24)/tw),x0=(W-tw*s)/2,xs=[x0];for(k=0;CW.length>k;k++)xs.push(xs[k]+CW[k]*s);return {s:s,xs:xs,hy:150,hh:64,rh:54};}
+function txt(t,x,y,sz,col,al,w,align){g.globalAlpha=al;g.fillStyle=col;g.font=(w||600)+' '+Math.max(24,sz)+'px '+FONT;g.textAlign=align||'center';g.textBaseline='middle';g.fillText(t,x,y);g.globalAlpha=1;}
+function rr(x,y,w,h,r){g.beginPath();g.moveTo(x+r,y);g.lineTo(x+w-r,y);g.quadraticCurveTo(x+w,y,x+w,y+r);g.lineTo(x+w,y+h-r);g.quadraticCurveTo(x+w,y+h,x+w-r,y+h);g.lineTo(x+r,y+h);g.quadraticCurveTo(x,y+h,x,y+h-r);g.lineTo(x,y+r);g.quadraticCurveTo(x,y,x+r,y);g.closePath();}
+function draw(t){
+var tc=t%CYC,q=geo(),cx=W/2,cy=H*0.5,R=Math.min(W*0.3,300),fade=1-ez((tc-13)/1);
+var fly=ez((tc-4)/2),hdr=ez((tc-5.2)/1),L=[],ang=t*0.35;
+/* nuvem 3D girando */
+for(i=0;WORDS.length>i;i++){var p=P3[i],ca=Math.cos(ang),sa=Math.sin(ang),x=p[0]*ca+p[2]*sa,z=-p[0]*sa+p[2]*ca,y=p[1],s=4/(4-z);
+var ap=ez((tc-i*0.18)/0.8);var sx=cx+x*R*s,sy=cy+y*H*0.36*s;var k=i%5,tx=(q.xs[k]+q.xs[k+1])/2,ty=q.hy+q.hh/2;
+var fx=sx+(tx-sx)*fly,fy=sy+(ty-sy)*fly;var al=ap*(0.35+0.65*(z+1)/2)*(1-fly)*fade+(fly>0?(1-fly)*0.4:0)*fade;
+L.push([z,WORDS[i][0],fx,fy,WORDS[i][1]*s*(1-0.4*fly),al,WORDS[i][2]]);}
+L.sort(function(u,v){return u[0]-v[0];});
+/* tabela */
+var ta=hdr*fade;
+if(ta>0.01){
+var pul=0.5+0.5*Math.sin(t*3),hx=q.xs[0],hw=q.xs[5]-q.xs[0];
+g.save();g.shadowColor='rgba('+CY+','+(0.55+0.35*pul)*ta+')';g.shadowBlur=26+14*pul;g.globalAlpha=ta;g.fillStyle=BLUE;rr(hx,q.hy,hw,q.hh,14);g.fill();g.restore();
+g.globalAlpha=ta;g.strokeStyle='rgba('+CY+',1)';g.lineWidth=4;rr(hx-6,q.hy-6,hw+12,q.hh+12,18);g.stroke();g.globalAlpha=1;
+for(j=0;COLS.length>j;j++){var mx=(q.xs[j]+q.xs[j+1])/2;txt(COLS[j],mx,q.hy+q.hh/2,26,'#FFFFFF',ta,700);
+if(j)g.globalAlpha=ta*0.4,g.fillStyle='#FFFFFF',g.fillRect(q.xs[j],q.hy+14,2,q.hh-28),g.globalAlpha=1;}
+/* rótulo do cabeçalho */
+var la=ez((tc-6)/0.8)*fade;
+g.globalAlpha=la;g.strokeStyle=BLUE;g.lineWidth=3;g.beginPath();g.moveTo(hx,q.hy-22);g.lineTo(hx,q.hy-36);g.lineTo(hx+hw,q.hy-36);g.lineTo(hx+hw,q.hy-22);g.stroke();g.globalAlpha=1;
+txt('cabeçalho = nomes das variáveis (features, colunas)',cx,q.hy-70,26,B6,la,700);
+/* linhas de dados */
+for(var r=0;ROWS.length>r;r++){var ra=ez((tc-6.6-r*0.3)/0.5)*fade,ry=q.hy+q.hh+8+r*q.rh+(1-ra)*14;if(ra>0.01){
+g.globalAlpha=ra;g.fillStyle=r%2?'#FFFFFF':TINT;rr(q.xs[0],ry,hw,q.rh-6,10);g.fill();g.globalAlpha=1;
+for(j=0;COLS.length>j;j++)txt(ROWS[r][j],(q.xs[j]+q.xs[j+1])/2,ry+(q.rh-6)/2,24,INK,ra,500);}}
+/* varredura: cada coluna é uma variável */
+var sw=(tc-9)/0.9;if(sw>=0&&5>sw){var cj=Math.floor(sw),f=sw-cj,sa2=Math.sin(Math.PI*f)*fade;
+g.globalAlpha=0.3*sa2;g.fillStyle='rgba('+CY+',1)';rr(q.xs[cj]+4,q.hy-4,q.xs[cj+1]-q.xs[cj]-8,q.hh+12+5*q.rh,12);g.fill();g.globalAlpha=1;}
+}
+/* palavras por cima da tabela enquanto voam */
+for(i=0;L.length>i;i++){var w=L[i];if(w[5]>0.01){g.font=(w[6]?700:600)+' '+Math.max(24,w[4])+'px '+FONT;var hw2=g.measureText(w[1]).width/2+8,xx=Math.max(hw2,Math.min(W-hw2,w[2]));txt(w[1],xx,w[3],w[4],w[6]?BLUE:'#93A0F9',Math.min(1,w[5]),w[6]?700:600);}}
+}
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches,t0=performance.now();
+function frame(now){var t=(now-t0)/1000;g.clearRect(0,0,W,H);draw(t);requestAnimationFrame(frame);}
+if(reduce){g.clearRect(0,0,W,H);draw(10.4);}else requestAnimationFrame(frame);
+</script></x-embed>
+<div class="es-head rise" style="--i:0"><h2 class="title">Outros nomes<br><span class="hl">para variável</span></h2></div>
+<div class="es-defs" style="width:600px">
+<div class="es-def rise" style="--i:1;padding:18px 0"><h3 class="es-def-h">Feature</h3><p class="es-def-t">O nome no aprendizado de máquina</p></div>
+<div class="es-def rise" style="--i:2;padding:18px 0"><h3 class="es-def-h">Característica</h3><p class="es-def-t">Tradução direta de <i>feature</i></p></div>
+<div class="es-def rise" style="--i:3;padding:18px 0"><h3 class="es-def-h">Variável independente</h3><p class="es-def-t">Na estatística, explica o alvo</p></div>
+<div class="es-def rise" style="--i:4;padding:18px 0"><h3 class="es-def-h">Coluna</h3><p class="es-def-t">Como aparece em uma tabela</p></div>
+</div>
+<div class="foot"><p class="ft">Ciência de dados · Aprendizado de Máquina</p><p class="pg"></p></div>
+<aside>No mundo da ciência de dados, variável também é chamada de feature, característica, variável independente ou coluna. A animação mostra a nuvem desses nomes se organizando no cabeçalho de uma tabela: os nomes das colunas (itens, valor_gasto, pagamento, localidade, satisfacao) são as variáveis. Depois cada coluna é destacada: cada uma é uma variável, e cada linha é uma observação (um cliente). Atenção: variável independente é a que usamos para explicar ou prever outra, a variável dependente (o alvo).</aside>
+</section>

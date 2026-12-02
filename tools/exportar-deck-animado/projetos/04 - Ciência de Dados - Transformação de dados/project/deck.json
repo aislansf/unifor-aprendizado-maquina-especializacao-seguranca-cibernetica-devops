@@ -1,0 +1,95 @@
+{
+  "v": 5,
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-11-27T20:00:00Z"
+  },
+  "lists": "css",
+  "format": {
+    "v": 1,
+    "shared": [
+      "project/deck.css"
+    ]
+  },
+  "title": "04 - Ciência de Dados - Transformação de dados",
+  "cover": "cover",
+  "order": [
+    "cover",
+    "quiz",
+    "pergunta",
+    "agenda",
+    "sec-introducao",
+    "crisp",
+    "sec-codificacao",
+    "cod-tipos",
+    "cod-onehot",
+    "cod-dummy",
+    "cod-ordinal",
+    "cod-frequencia",
+    "cod-binario",
+    "cod-target",
+    "cod-temporal",
+    "cod-ciclico",
+    "sec-enriquecimento",
+    "enr-o-que",
+    "enr-fontes",
+    "enr-log",
+    "enr-log-calculo",
+    "enr-faixas",
+    "enr-contexto",
+    "sec-normalizacao",
+    "norm-porque",
+    "norm-minmax",
+    "norm-maxabs",
+    "norm-zscore",
+    "norm-robust",
+    "norm-comparacao",
+    "norm-decisao",
+    "norm-decisao2",
+    "sec-encerramento",
+    "resumo",
+    "praticar",
+    "obrigado"
+  ],
+  "sections": {
+    "s1": {
+      "description": "Abertura: quiz de revisão da limpeza, a pergunta de partida e o roteiro da aula.",
+      "start": "cover"
+    },
+    "s2": {
+      "description": "Introdução: onde a transformação entra no CRISP-DM.",
+      "start": "sec-introducao"
+    },
+    "s3": {
+      "description": "Codificação de variáveis: one-hot, dummy, ordinal, frequência, binário, target, componentes de data e seno e cosseno.",
+      "start": "sec-codificacao"
+    },
+    "s4": {
+      "description": "Enriquecimento de dados: fontes externas, derivação de variáveis e integração de contexto.",
+      "start": "sec-enriquecimento"
+    },
+    "s5": {
+      "description": "Normalização de dados: por que escalar, Min-Max, MaxAbs, Z-score, Robusta e como escolher.",
+      "start": "sec-normalizacao"
+    },
+    "s6": {
+      "description": "Encerramento: resumo, dúvidas e prática no notebook.",
+      "start": "sec-encerramento"
+    }
+  },
+  "faces": {
+    "montserrat": {
+      "family": "Montserrat",
+      "href": "https://fonts.googleapis.com/css2?family=Montserrat:wght@300..700&display=swap"
+    }
+  },
+  "designSystems": [
+    {
+      "title": "Agendare Design System",
+      "namespace": "agendare",
+      "artifact": "https://claude.ai/artifact/5JqqxMM9WW2vAiT9bgQqLd",
+      "version": null,
+      "copiedAt": "2026-11-27T20:00:00Z"
+    }
+  ]
+}

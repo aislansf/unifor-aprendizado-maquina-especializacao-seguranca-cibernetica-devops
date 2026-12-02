@@ -1,0 +1,45 @@
+<section id="sec-kmeans" class="divider" data-transition="fade">
+<x-embed style="position:absolute;left:940px;top:120px;width:880px;height:840px"><style>html,body{margin:0;width:100%;height:100%;overflow:hidden;background:transparent}canvas{display:block;width:100%;height:100%}</style><canvas id="c"></canvas><script>var c=document.getElementById('c'),g=c.getContext('2d'),W=0,H=0,D=1;
+function rs(){D=Math.min(window.devicePixelRatio||1,2);W=c.clientWidth;H=c.clientHeight;c.width=Math.round(W*D);c.height=Math.round(H*D);g.setTransform(D,0,0,D,0,0);}
+window.addEventListener('resize',rs);rs();
+var cam={fov:40,dist:7,yaw:0,pitch:0.3,cx:0.5,cy:0.5};
+function P(x,y,z){var cy=Math.cos(cam.yaw),sy=Math.sin(cam.yaw),X=x*cy+z*sy,Z=-x*sy+z*cy;var cp=Math.cos(cam.pitch),sp=Math.sin(cam.pitch),Y=y*cp-Z*sp;Z=y*sp+Z*cp;var d=cam.dist-Z;if(0.2>d)return null;var f=(H*0.5)/Math.tan(cam.fov*Math.PI/360)/d;return [W*cam.cx+X*f,H*cam.cy-Y*f,d,f];}
+function rnd(s){return function(){s=s+0x6D2B79F5|0;var t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+function gauss(R){var u=R()||1e-6,v=R();return Math.sqrt(-2*Math.log(u))*Math.cos(6.2832*v);}
+function fog(d,a,b){var k=(d-a)/(b-a);k=Math.max(0,Math.min(1,k));return 1-0.78*k;}
+function rgba(cl,a){return 'rgba('+cl[0]+','+cl[1]+','+cl[2]+','+a.toFixed(3)+')';}
+function mix(a,b,k){return [Math.round(a[0]+(b[0]-a[0])*k),Math.round(a[1]+(b[1]-a[1])*k),Math.round(a[2]+(b[2]-a[2])*k)];}
+function sm(x){x=Math.max(0,Math.min(1,x));return x*x*(3-2*x);}
+function seg(a,b){if(a)if(b){g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke();}}
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches,t0=performance.now();
+function frame(now){var t=Math.max(0,(now-t0)/1000);g.clearRect(0,0,W,H);draw(t);requestAnimationFrame(frame);}
+function start(still){if(reduce){g.clearRect(0,0,W,H);draw(still);}else requestAnimationFrame(frame);}
+function near(p,C){var b=0,bd=1e9,k;for(k=0;C.length>k;k++){var s=0,j;for(j=0;p.length>j;j++){var e=p[j]-C[k][j];s+=e*e;}if(bd>s){bd=s;b=k;}}return b;}
+function kmeans(pts,C){var HS=[C],it,i,k,j;for(it=0;25>it;it++){C=HS[HS.length-1];var S=[],N=[],M=[],mv=0;for(k=0;C.length>k;k++){S.push(C[k].map(function(){return 0;}));N.push(0);}
+for(i=0;pts.length>i;i++){var a=near(pts[i],C);for(j=0;pts[i].length>j;j++)S[a][j]+=pts[i][j];N[a]++;}
+for(k=0;C.length>k;k++){var m=C[k].slice();if(N[k])for(j=0;m.length>j;j++)m[j]=S[k][j]/N[k];for(j=0;m.length>j;j++)mv+=Math.abs(m[j]-C[k][j]);M.push(m);}
+if(0.0005>mv)break;HS.push(M);}return HS;}
+function lerp(a,b,k){return a.map(function(v,j){return v+(b[j]-v)*k;});}
+/* K-means no chão: 90 clientes na areia e 3 quiosques (hastes ciano). Cada cliente liga no quiosque mais perto; cada quiosque anda para o meio dos seus clientes, até parar */
+var R=rnd(17),pts=[],i,k,C0=[[-1.9,-0.6],[1.6,-0.9],[0.1,1.3]];
+for(i=0;90>i;i++){var o=C0[i%3];pts.push([o[0]+0.55*gauss(R),o[1]+0.5*gauss(R)]);}
+var HS=kmeans(pts,[[-0.4,-1.4],[0.2,-1.2],[0.5,-1.6]]),NS=HS.length,ST=1.8,CYC=1+NS*ST+3;
+var COL=[[11,244,227],[255,255,255],[255,184,77]];
+cam.fov=36;cam.dist=9;cam.pitch=0.75;cam.cy=0.56;
+function draw(t){cam.yaw=Math.sin(t*0.1)*0.35;var u=t%CYC,s=Math.floor((u-1)/ST),f=0,q,q2,a0=cam.dist-3.5,b0=cam.dist+3.5;
+if(0>s)s=0;if(s>NS-1)s=NS-1;f=Math.min(1,Math.max(0,((u-1)-s*ST)/ST));
+var C=HS[s],CN=HS[Math.min(s+1,NS-1)],mv=sm((f-0.5)/0.4),CC=[];for(k=0;3>k;k++)CC.push(lerp(C[k],CN[k],mv));
+g.strokeStyle='rgba(255,255,255,0.12)';g.lineWidth=1.5;for(k=0;9>k;k++){seg(P(-3.2+k*0.8,0,-2.4),P(-3.2+k*0.8,0,2.4));}for(k=0;7>k;k++){seg(P(-3.2,0,-2.4+k*0.8),P(3.2,0,-2.4+k*0.8));}
+for(i=0;pts.length>i;i++){var p=pts[i],a=near(p,C);q=P(p[0],0,p[1]);q2=P(CC[a][0],0,CC[a][1]);if(q){var al=fog(q[2],a0,b0);g.strokeStyle=rgba(COL[a],0.28*al);g.lineWidth=1.5;seg(q,q2);g.fillStyle=rgba(COL[a],al);g.beginPath();g.arc(q[0],q[1],Math.max(3,0.05*q[3]),0,6.2832);g.fill();}}
+for(k=0;3>k;k++){q=P(CC[k][0],0,CC[k][1]);q2=P(CC[k][0],1.1+0.05*Math.sin(t*2+k),CC[k][1]);if(q)if(q2){g.strokeStyle=rgba(COL[k],1);g.lineWidth=5;seg(q,q2);var rr=0.09*q2[3];g.fillStyle=rgba(COL[k],1);g.strokeStyle='rgba(18,23,40,0.9)';g.lineWidth=4;g.beginPath();g.moveTo(q2[0],q2[1]-rr);g.lineTo(q2[0]+rr,q2[1]);g.lineTo(q2[0],q2[1]+rr);g.lineTo(q2[0]-rr,q2[1]);g.closePath();g.fill();g.stroke();}}
+g.fillStyle='rgba(11,244,227,1)';g.font='600 34px Arial, sans-serif';g.fillText('Etapa '+(s+1)+' de '+NS+(s==NS-1?': parou, convergiu':''),W*0.06,H*0.08);
+g.fillStyle='rgba(220,225,255,0.85)';g.font='500 26px Arial, sans-serif';g.fillText('atribuir ao mais perto, depois ir para o meio',W*0.06,H*0.08+40);
+}
+start(8);
+</script></x-embed>
+<p class="divnum rise">02</p>
+<h2 class="divtitle rise" style="--i:1">K-means</h2>
+<p class="divsub rise" style="--i:2">Cada cliente vai para o centro mais perto, e o centro vai para o meio do seu grupo</p>
+<div class="foot foot-dark"><p class="ft">Ciência de dados · Aprendizado de Máquina</p><p class="pg"></p></div>
+<aside>Início do K-means. Na animação, 90 clientes estão no chão e três quiosques, as hastes ciano, começam em lugares ruins. A cada etapa, cada cliente se liga ao quiosque mais perto e cada quiosque anda para o meio dos seus clientes. Quando eles param de andar, o método convergiu. O contador no alto mostra a etapa.</aside>
+</section>

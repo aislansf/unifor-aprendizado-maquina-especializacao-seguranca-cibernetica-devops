@@ -1,0 +1,11 @@
+<section id="resumo" class="rs-sm">
+<h2 class="title rise">Resumo geral<br><span class="hl">e dúvidas</span></h2>
+<div class="fill">
+<div class="es-sum5">
+<div class="scard rise" style="--i:1"><div class="ico"><x-icon name="Check"></x-icon></div><p class="stxt">Regressão: prever um número</p><p class="sst">Concluído</p></div><div class="scard rise" style="--i:2"><div class="ico"><x-icon name="Check"></x-icon></div><p class="stxt">Reta e descida do gradiente</p><p class="sst">Concluído</p></div><div class="scard rise" style="--i:3"><div class="ico"><x-icon name="Check"></x-icon></div><p class="stxt">KNN, árvore, floresta e SVR</p><p class="sst">Concluído</p></div><div class="scard rise" style="--i:4"><div class="ico"><x-icon name="Check"></x-icon></div><p class="stxt">Pipeline, validação e métricas</p><p class="sst">Concluído</p></div>
+<div class="scard-hi rise" style="--i:5"><div class="ico"><x-icon name="Chat"></x-icon></div><p class="stxt">Dúvidas?</p><p class="sst">Agora</p></div>
+</div>
+</div>
+<div class="foot"><p class="ft">Ciência de dados · Aprendizado de Máquina</p><p class="pg"></p></div>
+<aside>Recapitule: regressão é a tarefa de prever um número, como o gasto mensal em reais. A regressão linear ajusta ŷ = β₀ + β₁·x; os coeficientes se leem em reais (cada pessoa a mais na família, mais R$ 104) e são achados pela descida do gradiente ou, direto, pelos mínimos quadrados. Com todas as colunas, cada coeficiente é um peso. Quando a relação tem curva, entram o KNN (média dos vizinhos), a árvore (degraus), a floresta aleatória (média de 200 árvores) e o SVR (curva com um tubo de folga ε). Na prática: um pipeline por tipo de coluna (mediana, capping, escala, one-hot), GridSearchCV dentro de 10 sorteios do ShuffleSplit e as métricas MSE, RMSE, MAE, R², erro máximo e erro mediano. A floresta aleatória venceu (R² 0,920 na validação e 0,933 no teste, MAE de R$ 56,6), foi salva com joblib e previu o gasto de 5 clientes novos. Abra espaço para perguntas.</aside>
+</section>

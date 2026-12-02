@@ -1,0 +1,19 @@
+<section id="selecao-tabela" class="neu" data-transition="fade">
+<div class="es-toprow"><h2 class="title rise">Disponíveis ou<br><span class="hl">não vistos?</span></h2><p class="es-lead-r rise" style="--i:1"><b>Sobreajuste</b> (<i>overfitting</i>): decora os dados disponíveis e erra nos novos. <b>Subajuste</b> (<i>underfitting</i>): simples demais, erra nos dois.</p></div>
+<div class="tb-cards">
+<div class="tb-card" style="--i:2">
+<div class="tb-row tb-first"><p class="tb-l">KNN · VIZINHOS (k)</p><p class="tb-c">k = 1</p><p class="tb-c">k = 5</p><p class="tb-c">k = 100</p></div>
+<div class="tb-row"><p class="tb-l">MSE nos disponíveis</p><p class="tb-c">0,000</p><p class="tb-c">0,081</p><p class="tb-c">1,272</p></div>
+<div class="tb-row"><p class="tb-l">MSE nos não vistos</p><p class="tb-c">0,136</p><p class="tb-c tb-best">0,090</p><p class="tb-c">1,422</p></div>
+<div class="tb-row"><p class="tb-l">Diagnóstico</p><p class="tb-tag">sobreajuste</p><p class="tb-tag tb-tag-ok">equilíbrio</p><p class="tb-tag">subajuste</p></div>
+</div>
+<div class="tb-card" style="--i:3">
+<div class="tb-row tb-first"><p class="tb-l">ÁRVORE · PROFUNDIDADE</p><p class="tb-c">max_depth = 1</p><p class="tb-c">max_depth = 4</p><p class="tb-c">max_depth = 100</p></div>
+<div class="tb-row"><p class="tb-l">MSE nos disponíveis</p><p class="tb-c">0,368</p><p class="tb-c">0,057</p><p class="tb-c">0,000</p></div>
+<div class="tb-row"><p class="tb-l">MSE nos não vistos</p><p class="tb-c">0,408</p><p class="tb-c tb-best">0,110</p><p class="tb-c">0,136</p></div>
+<div class="tb-row"><p class="tb-l">Diagnóstico</p><p class="tb-tag">subajuste</p><p class="tb-tag tb-tag-ok">equilíbrio</p><p class="tb-tag">sobreajuste</p></div>
+</div>
+</div>
+<div class="foot"><p class="ft">Ciência de dados · Aprendizado de Máquina</p><p class="pg"></p></div>
+<aside>As duas tabelas resumem o experimento. MSE (Mean Squared Error) é o erro quadrático médio: quanto menor, melhor. Repare que o menor erro nos dados disponíveis (0,000, com k = 1 e com max_depth = 100) nunca é o menor erro nos dados não vistos. O melhor nos dados novos, em ciano, é o modelo do meio: k = 5 (0,090) e max_depth = 4 (0,110). Os extremos têm nome: sobreajuste, ou overfitting, quando o modelo decora os dados disponíveis, inclusive o ruído, e erra nos novos; subajuste, ou underfitting, quando o modelo é simples demais e erra nos dois. Observação: no material original, a tabela da árvore usava n = 1, 4 e 100; aqui está como max_depth, o parâmetro mostrado nos gráficos.</aside>
+</section>

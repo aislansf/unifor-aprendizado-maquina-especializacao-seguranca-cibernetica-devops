@@ -1,0 +1,34 @@
+<section id="sec-modelos" class="divider" data-transition="fade">
+<x-embed style="position:absolute;left:940px;top:120px;width:880px;height:840px"><style>html,body{margin:0;width:100%;height:100%;overflow:hidden;background:transparent}canvas{display:block;width:100%;height:100%}</style><canvas id="c"></canvas><script>var c=document.getElementById('c'),g=c.getContext('2d'),W=0,H=0,D=1;
+function rs(){D=Math.min(window.devicePixelRatio||1,2);W=c.clientWidth;H=c.clientHeight;c.width=Math.round(W*D);c.height=Math.round(H*D);g.setTransform(D,0,0,D,0,0);}
+window.addEventListener('resize',rs);rs();
+var cam={fov:40,dist:7,yaw:0,pitch:0.3,cx:0.5,cy:0.5};
+function P(x,y,z){var cy=Math.cos(cam.yaw),sy=Math.sin(cam.yaw),X=x*cy+z*sy,Z=-x*sy+z*cy;var cp=Math.cos(cam.pitch),sp=Math.sin(cam.pitch),Y=y*cp-Z*sp;Z=y*sp+Z*cp;var d=cam.dist-Z;if(0.2>d)return null;var f=(H*0.5)/Math.tan(cam.fov*Math.PI/360)/d;return [W*cam.cx+X*f,H*cam.cy-Y*f,d,f];}
+function rnd(s){return function(){s=s+0x6D2B79F5|0;var t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+function gauss(R){var u=R()||1e-6,v=R();return Math.sqrt(-2*Math.log(u))*Math.cos(6.2832*v);}
+function fog(d,a,b){var k=(d-a)/(b-a);k=Math.max(0,Math.min(1,k));return 1-0.78*k;}
+function rgba(cl,a){return 'rgba('+cl[0]+','+cl[1]+','+cl[2]+','+a.toFixed(3)+')';}
+function mix(a,b,k){return [Math.round(a[0]+(b[0]-a[0])*k),Math.round(a[1]+(b[1]-a[1])*k),Math.round(a[2]+(b[2]-a[2])*k)];}
+function sm(x){x=Math.max(0,Math.min(1,x));return x*x*(3-2*x);}
+function seg(a,b){if(a)if(b){g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke();}}
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches,t0=performance.now();
+function frame(now){var t=Math.max(0,(now-t0)/1000);g.clearRect(0,0,W,H);draw(t);requestAnimationFrame(frame);}
+function start(still){if(reduce){g.clearRect(0,0,W,H);draw(still);}else requestAnimationFrame(frame);}
+/* Superfície de previsão: alterna entre degraus (árvore) e uma superfície suave (média de muitas árvores) */
+var CYAN=[11,244,227],BLUE=[150,165,255],NX=44,NZ=24,i,j;
+cam.fov=38;cam.dist=8.6;cam.pitch=0.5;cam.cy=0.6;
+function f(x,z){return 0.5*Math.tanh(x*0.9)+0.3*Math.sin(z*1.3)+0.15*x*z*0.2;}
+function st(x,z){return f(Math.round(x*1.4)/1.4,Math.round(z*1.4)/1.4);}
+function draw(t){cam.yaw=Math.sin(t*0.09)*0.6;var a0=cam.dist-4,b0=cam.dist+4,m=sm(0.5+0.5*Math.sin(t*0.45));
+for(j=0;NZ>j;j++){var z=-2.3+j*(4.6/(NZ-1));for(i=0;NX>i;i++){var x=-3.4+i*(6.8/(NX-1)),y=(1-m)*st(x,z)+m*f(x,z),q=P(x,y,z);if(!q)continue;
+var k=Math.max(0,Math.min(1,(y+0.9)/1.6)),al=fog(q[2],a0,b0);g.fillStyle=rgba(mix(BLUE,CYAN,k),al);g.beginPath();g.arc(q[0],q[1],0.032*q[3],0,6.2832);g.fill();}}
+g.fillStyle='rgba(11,244,227,1)';g.font='600 34px Arial, sans-serif';g.fillText(m>0.5?'Muitas árvores: uma superfície suave':'Uma árvore: degraus',W*0.06,H*0.08);
+}
+start(3);
+</script></x-embed>
+<p class="divnum rise">03</p>
+<h2 class="divtitle rise" style="--i:1">Outros regressores</h2>
+<p class="divsub rise" style="--i:2">Quando a relação entre x e y não é uma reta</p>
+<div class="foot foot-dark"><p class="ft">Ciência de dados · Aprendizado de Máquina</p><p class="pg"></p></div>
+<aside>Início dos outros regressores. A superfície alterna entre degraus, que é como uma árvore de decisão prevê, e uma superfície suave, que é a média de muitas árvores: a floresta aleatória. Os modelos desta seção conseguem seguir curvas que uma reta não segue.</aside>
+</section>

@@ -1,0 +1,109 @@
+{
+  "v": 5,
+  "attachments": {},
+  "cover": "cover",
+  "createdOnFiles": {
+    "at": "2026-11-27T18:30:00Z",
+    "v": 1
+  },
+  "designSystems": [
+    {
+      "artifact": "https://claude.ai/artifact/5JqqxMM9WW2vAiT9bgQqLd",
+      "copiedAt": "2026-11-27T18:30:00Z",
+      "namespace": "agendare",
+      "title": "Agendare Design System",
+      "version": null
+    }
+  ],
+  "faces": {
+    "montserrat": {
+      "family": "Montserrat",
+      "href": "https://fonts.googleapis.com/css2?family=Montserrat:wght@300..700&display=swap"
+    }
+  },
+  "format": {
+    "shared": [
+      "project/deck.css"
+    ],
+    "v": 1
+  },
+  "lists": "css",
+  "order": [
+    "cover",
+    "crisp",
+    "fluxo-eda",
+    "agenda",
+    "sec-ida",
+    "eda-tipos",
+    "eda-f1",
+    "eda-f2",
+    "eda-u-nominal",
+    "eda-u-continua",
+    "eda-u-discreta",
+    "eda-u-temporal",
+    "eda-u-ordinal",
+    "eda-f3",
+    "eda-b01",
+    "eda-b02",
+    "eda-b03",
+    "eda-b04",
+    "eda-b05",
+    "eda-b06",
+    "eda-b07",
+    "eda-b08",
+    "eda-b09",
+    "eda-b10",
+    "eda-b11",
+    "eda-b12",
+    "eda-b13",
+    "eda-b14",
+    "eda-f4",
+    "eda-f4c",
+    "sec-volta",
+    "eda-f5",
+    "eda-f6",
+    "eda-f7",
+    "eda-f8",
+    "eda-saida",
+    "praticar",
+    "obrigado"
+  ],
+  "sections": {
+    "s1": {
+      "description": "Abertura: a capa e o mapa do fluxo da análise exploratória.",
+      "start": "cover"
+    },
+    "s2": {
+      "before": "obrigado",
+      "description": "Introdução: a análise exploratória no CRISP-DM, o cronograma de entregas, as equipes e a dinâmica.",
+      "seq": 1,
+      "start": null
+    },
+    "s3": {
+      "before": "obrigado",
+      "description": "Apresentações: as 14 equipes apresentam a Entrega #01, com intervalo.",
+      "seq": 2,
+      "start": null
+    },
+    "s4": {
+      "before": null,
+      "description": "Encerramento: plano de ação.",
+      "start": "obrigado"
+    },
+    "s5": {
+      "description": "Ida: o mapa de tipos e as fases 1 a 4 da análise exploratória, para conhecer os dados.",
+      "start": "sec-ida"
+    },
+    "s6": {
+      "description": "Volta: as fases 5 a 8, para preparar os dados, e a coleção de insights.",
+      "start": "sec-volta"
+    },
+    "s7": {
+      "before": "obrigado",
+      "description": "Roteiro da aula: a pergunta de partida e a agenda.",
+      "seq": 0,
+      "start": null
+    }
+  },
+  "title": "05 - Ciência de Dados - Análise exploratória de dados"
+}

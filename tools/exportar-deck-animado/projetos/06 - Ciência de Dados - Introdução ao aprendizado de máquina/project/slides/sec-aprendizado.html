@@ -1,0 +1,41 @@
+<section id="sec-aprendizado" class="divider" data-transition="fade">
+<x-embed style="position:absolute;left:940px;top:120px;width:880px;height:840px"><style>html,body{margin:0;width:100%;height:100%;overflow:hidden;background:transparent}canvas{display:block;width:100%;height:100%}</style><canvas id="c"></canvas><script>var c=document.getElementById('c'),g=c.getContext('2d'),W=0,H=0,D=1;
+function rs(){D=Math.min(window.devicePixelRatio||1,2);W=c.clientWidth;H=c.clientHeight;c.width=Math.round(W*D);c.height=Math.round(H*D);g.setTransform(D,0,0,D,0,0);}
+window.addEventListener('resize',rs);rs();
+var cam={fov:40,dist:7,yaw:0,pitch:0.3,cx:0.5,cy:0.5};
+function P(x,y,z){var cy=Math.cos(cam.yaw),sy=Math.sin(cam.yaw),X=x*cy+z*sy,Z=-x*sy+z*cy;var cp=Math.cos(cam.pitch),sp=Math.sin(cam.pitch),Y=y*cp-Z*sp;Z=y*sp+Z*cp;var d=cam.dist-Z;if(0.2>d)return null;var f=(H*0.5)/Math.tan(cam.fov*Math.PI/360)/d;return [W*cam.cx+X*f,H*cam.cy-Y*f,d,f];}
+function rnd(s){return function(){s=s+0x6D2B79F5|0;var t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+function gauss(R){var u=R()||1e-6,v=R();return Math.sqrt(-2*Math.log(u))*Math.cos(6.2832*v);}
+function fog(d,a,b){var k=(d-a)/(b-a);k=Math.max(0,Math.min(1,k));return 1-0.78*k;}
+function rgba(cl,a){return 'rgba('+cl[0]+','+cl[1]+','+cl[2]+','+a.toFixed(3)+')';}
+function mix(a,b,k){return [Math.round(a[0]+(b[0]-a[0])*k),Math.round(a[1]+(b[1]-a[1])*k),Math.round(a[2]+(b[2]-a[2])*k)];}
+function sm(x){x=Math.max(0,Math.min(1,x));return x*x*(3-2*x);}
+function line(a,b){if(a)if(b){g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke();}}
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches,t0=performance.now();
+function frame(now){var t=Math.max(0,(now-t0)/1000);g.clearRect(0,0,W,H);draw(t);requestAnimationFrame(frame);}
+function start(still){if(reduce){g.clearRect(0,0,W,H);draw(still);}else requestAnimationFrame(frame);}
+/* Superfície de custo em 3D (uma tigela): a bola ciano desce passo a passo até o fundo, onde o erro é mínimo */
+var i,j,k,NX=17,PATH=[],x=2.0,z=1.25,lr=0.32;
+for(k=0;14>k;k++){PATH.push([x,z]);x-=lr*0.5*x;z-=lr*1.6*z;}
+function J(x,z){return 0.11*(x*x+3.2*z*z)-1.0;}
+var BL=[120,135,255],CY=[11,244,227];
+cam.fov=36;cam.dist=11.5;cam.pitch=0.5;cam.cy=0.54;
+function draw(t){cam.yaw=0.5+Math.sin(t*0.1)*0.5;var a0=cam.dist-4,b0=cam.dist+4,q;
+g.lineWidth=1.6;
+for(i=0;NX>i;i++){var u=-2.4+i*0.3;
+for(j=0;2>j;j++){g.beginPath();var first=1;for(k=0;NX>k;k++){var v=-2.4+k*0.3,X=j?v:u,Z=j?u*0.62:v*0.62,y=Math.min(J(X,Z),1.6);q=P(X,y,Z);if(!q)continue;if(first){g.moveTo(q[0],q[1]);first=0;}else g.lineTo(q[0],q[1]);}
+var lv=Math.max(0,Math.min(1,(J(u,0)+1.0)/0.7));g.strokeStyle=rgba(mix(CY,BL,lv),0.45);g.stroke();}}
+var p=t%10,s=Math.min(PATH.length-1,Math.max(0,(p-0.8)/0.5)),n=Math.floor(s),f=sm(s-n),A=PATH[n],B=PATH[Math.min(n+1,PATH.length-1)],bx=A[0]+(B[0]-A[0])*f,bz=A[1]+(B[1]-A[1])*f;
+var fade=p>9.2?1-sm((p-9.2)/0.8):1;
+g.strokeStyle=rgba(CY,0.9*fade);g.lineWidth=3;g.beginPath();for(k=0;n>=k;k++){q=P(PATH[k][0],J(PATH[k][0],PATH[k][1])+0.05,PATH[k][1]);if(q){if(k)g.lineTo(q[0],q[1]);else g.moveTo(q[0],q[1]);}}q=P(bx,J(bx,bz)+0.05,bz);if(q)g.lineTo(q[0],q[1]);g.stroke();
+for(k=0;n>=k;k++){q=P(PATH[k][0],J(PATH[k][0],PATH[k][1])+0.05,PATH[k][1]);if(q){g.fillStyle=rgba(CY,0.7*fade);g.beginPath();g.arc(q[0],q[1],5,0,6.2832);g.fill();}}
+q=P(bx,J(bx,bz)+0.12,bz);if(q){g.fillStyle=rgba(CY,0.25*fade);g.beginPath();g.arc(q[0],q[1],0.32*q[3],0,6.2832);g.fill();g.fillStyle=rgba([255,255,255],fade);g.beginPath();g.arc(q[0],q[1],0.13*q[3],0,6.2832);g.fill();}
+}
+start(6);
+</script></x-embed>
+<p class="divnum rise">02</p>
+<h2 class="divtitle rise" style="--i:1">Aprendizado de máquina</h2>
+<p class="divsub rise" style="--i:2">Do programa com regras ao programa que aprende com exemplos</p>
+<div class="foot foot-dark"><p class="ft">Ciência de dados · Aprendizado de Máquina</p><p class="pg"></p></div>
+<aside>Início da parte de aprendizado de máquina. A tigela em 3D é a função custo: a altura de cada ponto é o erro do modelo com aqueles parâmetros. A bola ciano é o modelo aprendendo: a cada passo ela desce na direção em que o erro diminui, até chegar ao fundo. Vamos entender essa imagem até o fim da seção.</aside>
+</section>

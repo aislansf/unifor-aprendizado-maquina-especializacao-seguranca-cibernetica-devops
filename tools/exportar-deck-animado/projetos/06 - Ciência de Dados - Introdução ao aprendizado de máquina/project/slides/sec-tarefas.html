@@ -1,0 +1,37 @@
+<section id="sec-tarefas" class="divider" data-transition="fade">
+<x-embed style="position:absolute;left:940px;top:120px;width:880px;height:840px"><style>html,body{margin:0;width:100%;height:100%;overflow:hidden;background:transparent}canvas{display:block;width:100%;height:100%}</style><canvas id="c"></canvas><script>var c=document.getElementById('c'),g=c.getContext('2d'),W=0,H=0,D=1;
+function rs(){D=Math.min(window.devicePixelRatio||1,2);W=c.clientWidth;H=c.clientHeight;c.width=Math.round(W*D);c.height=Math.round(H*D);g.setTransform(D,0,0,D,0,0);}
+window.addEventListener('resize',rs);rs();
+var cam={fov:40,dist:7,yaw:0,pitch:0.3,cx:0.5,cy:0.5};
+function P(x,y,z){var cy=Math.cos(cam.yaw),sy=Math.sin(cam.yaw),X=x*cy+z*sy,Z=-x*sy+z*cy;var cp=Math.cos(cam.pitch),sp=Math.sin(cam.pitch),Y=y*cp-Z*sp;Z=y*sp+Z*cp;var d=cam.dist-Z;if(0.2>d)return null;var f=(H*0.5)/Math.tan(cam.fov*Math.PI/360)/d;return [W*cam.cx+X*f,H*cam.cy-Y*f,d,f];}
+function rnd(s){return function(){s=s+0x6D2B79F5|0;var t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+function gauss(R){var u=R()||1e-6,v=R();return Math.sqrt(-2*Math.log(u))*Math.cos(6.2832*v);}
+function fog(d,a,b){var k=(d-a)/(b-a);k=Math.max(0,Math.min(1,k));return 1-0.78*k;}
+function rgba(cl,a){return 'rgba('+cl[0]+','+cl[1]+','+cl[2]+','+a.toFixed(3)+')';}
+function mix(a,b,k){return [Math.round(a[0]+(b[0]-a[0])*k),Math.round(a[1]+(b[1]-a[1])*k),Math.round(a[2]+(b[2]-a[2])*k)];}
+function sm(x){x=Math.max(0,Math.min(1,x));return x*x*(3-2*x);}
+function line(a,b){if(a)if(b){g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke();}}
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches,t0=performance.now();
+function frame(now){var t=Math.max(0,(now-t0)/1000);g.clearRect(0,0,W,H);draw(t);requestAnimationFrame(frame);}
+function start(still){if(reduce){g.clearRect(0,0,W,H);draw(still);}else requestAnimationFrame(frame);}
+/* Duas nuvens de pontos em 3D e um plano translúcido entre elas: a fronteira que um classificador aprende para separar os rótulos */
+var R=rnd(33),pts=[],i,k,CY=[11,244,227],WH=[255,255,255],PL=[150,165,255];
+for(i=0;90>i;i++)pts.push([-1.1+gauss(R)*0.5,0.5+gauss(R)*0.45,gauss(R)*0.8,0]);
+for(i=0;90>i;i++)pts.push([1.1+gauss(R)*0.5,-0.4+gauss(R)*0.45,gauss(R)*0.8,1]);
+cam.fov=36;cam.dist=8.4;cam.pitch=0.3;
+function draw(t){cam.yaw=0.3+t*0.14;var a0=cam.dist-3.5,b0=cam.dist+3.5,L=[],q,w=0.5+0.5*Math.sin(t*0.6);
+function px(y,z){return 0.35*y+0.05*z;}
+g.lineWidth=1.5;for(k=0;8>=k;k++){var u=-2+k*0.5;g.strokeStyle=rgba(CY,0.18+0.22*w);line(P(px(u,-2),u,-2),P(px(u,2),u,2));line(P(px(-2,u),-2,u),P(px(2,u),2,u));}
+for(i=0;pts.length>i;i++){var e=pts[i];q=P(e[0],e[1]+0.05*Math.sin(t*1.3+i),e[2]);if(q)L.push([q[2],q[0],q[1],q[3],e[3]]);}
+L.sort(function(u,v){return v[0]-u[0];});
+for(i=0;L.length>i;i++){var o=L[i],r=Math.max(2,0.075*o[3]),al=fog(o[0],a0,b0);g.fillStyle=rgba(o[4]?CY:WH,al);
+if(o[4]){g.fillRect(o[1]-r,o[2]-r,2*r,2*r);}else{g.beginPath();g.arc(o[1],o[2],r,0,6.2832);g.fill();}}
+}
+start(2);
+</script></x-embed>
+<p class="divnum rise">05</p>
+<h2 class="divtitle rise" style="--i:1">Tarefas clássicas</h2>
+<p class="divsub rise" style="--i:2">Classificação, predição, regressão, agrupamento e aprendizagem por reforço</p>
+<div class="foot foot-dark"><p class="ft">Ciência de dados · Aprendizado de Máquina</p><p class="pg"></p></div>
+<aside>Início das tarefas clássicas. As duas nuvens são dados de rótulos diferentes, círculos brancos e quadrados ciano, e o plano translúcido entre elas é a fronteira que um classificador aprende. Nesta seção veremos três tarefas: prever um número (regressão), prever uma categoria (classificação) e achar grupos sem rótulo (agrupamento).</aside>
+</section>

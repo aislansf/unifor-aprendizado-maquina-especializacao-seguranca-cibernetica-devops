@@ -1,0 +1,31 @@
+<section id="obrigado" class="closing">
+<x-embed style="position:absolute;left:0px;top:0px;width:1920px;height:1080px"><style>html,body{margin:0;width:100%;height:100%;overflow:hidden;background:transparent}canvas{display:block;width:100%;height:100%}</style><canvas id="c"></canvas><script>var c=document.getElementById('c'),g=c.getContext('2d'),W=0,H=0,D=1;
+function rs(){D=Math.min(window.devicePixelRatio||1,2);W=c.clientWidth;H=c.clientHeight;c.width=Math.round(W*D);c.height=Math.round(H*D);g.setTransform(D,0,0,D,0,0);}
+window.addEventListener('resize',rs);rs();
+var cam={fov:40,dist:7,yaw:0,pitch:0.3,cx:0.5,cy:0.5};
+function P(x,y,z){var cy=Math.cos(cam.yaw),sy=Math.sin(cam.yaw),X=x*cy+z*sy,Z=-x*sy+z*cy;var cp=Math.cos(cam.pitch),sp=Math.sin(cam.pitch),Y=y*cp-Z*sp;Z=y*sp+Z*cp;var d=cam.dist-Z;if(0.2>d)return null;var f=(H*0.5)/Math.tan(cam.fov*Math.PI/360)/d;return [W*cam.cx+X*f,H*cam.cy-Y*f,d,f];}
+function camPos(){var cy=Math.cos(cam.yaw),sy=Math.sin(cam.yaw),cp=Math.cos(cam.pitch),sp=Math.sin(cam.pitch);return [-cam.dist*cp*sy,cam.dist*sp,cam.dist*cp*cy];}
+function rnd(s){return function(){s=s+0x6D2B79F5|0;var t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+function gauss(R){var u=R()||1e-6,v=R();return Math.sqrt(-2*Math.log(u))*Math.cos(6.2832*v);}
+function fog(d,a,b){var k=(d-a)/(b-a);k=Math.max(0,Math.min(1,k));return 1-0.78*k;}
+function rgba(cl,a){return 'rgba('+cl[0]+','+cl[1]+','+cl[2]+','+a.toFixed(3)+')';}
+function mix(a,b,k){return [Math.round(a[0]+(b[0]-a[0])*k),Math.round(a[1]+(b[1]-a[1])*k),Math.round(a[2]+(b[2]-a[2])*k)];}
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches,t0=performance.now();
+function frame(now){var t=Math.max(0,(now-t0)/1000);g.clearRect(0,0,W,H);draw(t);requestAnimationFrame(frame);}
+function start(still){if(reduce){g.clearRect(0,0,W,H);draw(still);}else requestAnimationFrame(frame);}
+/* Superfície em onda: malha de pontos com altura senoidal, cor por altura */
+var BLUE=[150,165,255],CYAN=[11,244,227],NX=72,NZ=34,i,j;
+cam.fov=38;cam.dist=7.5;cam.pitch=0.42;cam.cy=0.7;
+function draw(t){
+cam.yaw=Math.sin(t*0.05)*0.25;var a0=cam.dist-4,b0=cam.dist+5;
+for(j=0;NZ>j;j++){var z=-3.4+j*(6.8/(NZ-1));for(i=0;NX>i;i++){var x=-6.4+i*(12.8/(NX-1));
+var y=0.32*Math.sin(x*0.8+t*0.7)+0.22*Math.cos(z*1.25+t*0.55)+0.12*Math.sin((x+z)*1.6-t*0.9);
+var q=P(x,y,z);if(!q)continue;var k=Math.max(0,Math.min(1,(y+0.45)/0.7)),al=fog(q[2],a0,b0);
+g.fillStyle=rgba(mix(BLUE,CYAN,k),al);g.beginPath();g.arc(q[0],q[1],0.03*q[3],0,6.2832);g.fill();}}
+}
+start(4);
+</script></x-embed>
+<p class="eyebrow rise">CIÊNCIA DE DADOS · Aprendizado de Máquina</p>
+<h2 class="display rise" style="--i:1">Obrigado!</h2>
+<aside>Encerramento da aula 07, validação cruzada.</aside>
+</section>

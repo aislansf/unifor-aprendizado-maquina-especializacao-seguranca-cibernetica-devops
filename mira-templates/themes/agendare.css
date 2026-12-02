@@ -1,0 +1,21 @@
+/* MIRA THEME: agendare (gerado por /mira-image-template a partir do design system Agendare)
+   Design system reconhecido: fundo branco dominante, Palatinate blue #2942F2 como primária,
+   Fluorescent cyan #0BF4E3 como acento pontual, Rich black #121728 no texto, cards em tint #F1F3FF. */
+:root {
+    --mira-primary: #2942F2;
+    --mira-crop: #0BF4E3;
+    --mira-bg: #FFFFFF;
+    --mira-text: #121728;
+    --mira-text-soft: rgba(18, 23, 40, 0.70);
+    --mira-text-softer: rgba(18, 23, 40, 0.50);
+    --mira-card-bg: #F1F3FF;
+    --mira-card-border: rgba(18, 23, 40, 0.10);
+    --mira-glow-soft: rgba(41, 66, 242, 0.15);
+    --mira-glow-strong: rgba(41, 66, 242, 0.25);
+    --mira-icon-bg: rgba(41, 66, 242, 0.15);
+    --mira-icon-border: rgba(41, 66, 242, 0.30);
+    --mira-pill-bg: rgba(18, 23, 40, 0.04);
+    --mira-pill-border: rgba(18, 23, 40, 0.08);
+    --mira-stage-glow: rgba(41, 66, 242, 0.06);
+    --mira-accent-2: #0BF4E3;
+}

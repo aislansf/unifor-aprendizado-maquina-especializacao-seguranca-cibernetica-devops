@@ -1,0 +1,22 @@
+<section id="mediana-par" data-transition="fade">
+<div class="vz-split">
+<div class="vz-info"><h2 class="title rise">Mediana com<br><span class="hl">quantidade par</span></h2><div class="vz-block rise" style="--i:1"><p class="vz-k">IMAGINE UMA FILA</p><div class="vz-li"><div class="vz-dot"></div><p class="vz-t">Ordene as idades, da menor para a maior</p></div><div class="vz-li"><div class="vz-dot"></div><p class="vz-t">Quantidade <b>ímpar</b>: alguém fica bem no meio</p></div><div class="vz-li"><div class="vz-dot"></div><p class="vz-t">Quantidade <b>par</b>: o meio é o vão entre os dois do centro</p></div></div><div class="vz-block rise" style="--i:2"><p class="vz-k">A REGRA</p><div class="vz-li"><div class="vz-ck"><x-icon name="Check"></x-icon></div><p class="vz-t">Média dos dois do centro: <b>(3 + 5) ÷ 2 = 4</b></p></div><div class="vz-li"><div class="vz-dot"></div><p class="vz-t">O 4 não está nos dados, e tudo bem: é o ponto do meio</p></div></div><div class="vz-block rise" style="--i:3"><p class="vz-k">PRECISA SER UM VALOR DA FILA?</p><div class="vz-li"><div class="vz-dot"></div><p class="vz-t">Mediana <b>baixa</b> = 3 · mediana <b>alta</b> = 5</p></div></div></div>
+<div class="vz-chart rise" style="--i:2">
+<p class="vz-cap" style="left:40px;top:34px;width:680px">FILA DE IDADES</p>
+<div class="md-base"></div>
+<div class="md-gap"></div>
+<div class="md-ghost"></div>
+<div class="md-bar md-b1" style="left:75px;top:458px;height:42px"><p class="md-n">1</p></div><div class="md-bar md-b3" style="left:225px;top:374px;height:126px"><div class="md-hi md-hi3"></div><p class="md-n">3</p></div><div class="md-bar md-b5" style="left:425px;top:290px;height:210px"><div class="md-hi md-hi5"></div><p class="md-n">5</p></div><div class="md-bar md-b7" style="left:575px;top:206px;height:294px"><p class="md-n">7</p></div>
+<div class="md-line"></div>
+<div class="md-dot"></div>
+<p class="md-four">4</p>
+<div class="md-mark"><x-shape kind="arrow-down" class="md-arrow"></x-shape></div>
+<p class="lp-state lp-cyc4 lp-cyc4-a" style="left:60px;top:618px;width:640px"><b>1º passo</b>: ordene as idades<br>5, 7, 3, 1 → 1, 3, 5, 7</p>
+<p class="lp-state lp-cyc4 lp-cyc4-b" style="left:60px;top:618px;width:640px"><b>4 valores</b>: ninguém fica no meio<br>o meio é o vão entre o 3 e o 5</p>
+<p class="lp-state lp-cyc4 lp-cyc4-c" style="left:60px;top:618px;width:640px"><b>Mediana</b> = o meio do vão<br>(3 + 5) ÷ 2 = 4</p>
+<p class="lp-state lp-cyc4 lp-cyc4-d" style="left:60px;top:618px;width:640px">Precisa ser um valor da fila?<br>mediana <b>baixa</b> = 3 · <b>alta</b> = 5</p>
+</div>
+</div>
+<div class="foot"><p class="ft">Ciência de dados · Aprendizado de Máquina</p><p class="pg"></p></div>
+<aside>Explicação no estilo "explique como se eu tivesse cinco anos". Imagine as idades como pessoas numa fila, da mais nova para a mais velha: a animação primeiro ordena 5, 7, 3 e 1 em 1, 3, 5 e 7. A mediana é quem fica no meio da fila. Com quantidade ímpar, sempre há alguém exatamente no meio. Com quatro pessoas, ninguém está no meio: o meio é o vão entre a segunda e a terceira, o 3 e o 5. Por isso a regra é tirar a média dos dois do centro, (3 + 5) ÷ 2 = 4. O 4 não aparece nos dados, e isso é normal: a mediana marca uma posição, não precisa ser um valor observado. É o que o pandas faz em df['age'].median(), que devolve 4.0. Se o valor imputado precisar existir na amostra, como uma idade inteira ou uma categoria ordinal, existem a mediana baixa, que pega o 3, e a alta, que pega o 5: statistics.median_low e statistics.median_high no Python.</aside>
+</section>
